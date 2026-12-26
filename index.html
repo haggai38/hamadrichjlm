@@ -410,7 +410,7 @@ body.night .now{background:var(--card);color:var(--ink);border:2px solid var(--l
       <h3>יש לכם אירוע?</h3>
       <p>פרסום במדריך הוא בחינם, לאירועי תרבות לגילאי 18+. מלאו את הטופס והאירוע ייכנס לרשימות. מה שתכתבו בכותרת יופיע מילה במילה, אז כתבו קצר ומסקרן.</p>
       <p class="grow small">עד יום חמישי שלפני האירוע: נכנסים לפוסט השבועי. עד יומיים לפני: נכנסים לעדכון של יום לפני האירוע ושל יום האירוע.</p>
-      <a class="btn solid" href="https://forms.gle/JhUMBCseCkiugpTHA">לטופס שליחת אירוע</a>
+      <a class="btn solid" href="event/">לטופס שליחת אירוע</a>
     </div>
     <div class="card">
       <span class="tg">חינם</span>
@@ -809,7 +809,7 @@ function renderDay(){
  const el=document.getElementById('evlist'),src=document.getElementById('evsrc');
  if(list.length){el.className='ev';el.innerHTML=list.map(evHTML).join('');src.textContent=`${list.length===1?'אירוע אחד':list.length+' אירועים'}${cat?' · '+CATN[cat]:''} · ${DAYS[wd]} ${dm(iso)} · מתוך גיליון האירועים של המדריך`}
  else{const nx=Object.keys(E).sort().find(k=>k>iso&&evs(k).length);el.className='';
-  el.innerHTML=`<div class="empty"><p><b>${cat&&(E[iso]||[]).length?`אין ב־${DAYS[wd]} ${dm(iso)} אירועים מסוג „${CATN[cat]}”.`:`עוד אין אירועים ל־${DAYS[wd]} ${dm(iso)}.`}</b> ${cat&&(E[iso]||[]).length?`יש ביום הזה ${(E[iso]||[]).length} אירועים אחרים.`:'האירועים נכנסים לרשימה ככל שהמקומות שולחים אותם, אז כדאי לבדוק שוב קרוב יותר לתאריך.'}</p>${cat&&(E[iso]||[]).length?'<button data-all>הצגת כל האירועים ביום הזה</button>':''}${nx?`<button data-d="${nx}">האירוע הבא: ${DAYS[wdOf(nx)]} ${dm(nx)}</button>`:''}<a class="b" href="https://forms.gle/JhUMBCseCkiugpTHA">יש לכם אירוע ביום הזה? שלחו בחינם</a></div>`;
+  el.innerHTML=`<div class="empty"><p><b>${cat&&(E[iso]||[]).length?`אין ב־${DAYS[wd]} ${dm(iso)} אירועים מסוג „${CATN[cat]}”.`:`עוד אין אירועים ל־${DAYS[wd]} ${dm(iso)}.`}</b> ${cat&&(E[iso]||[]).length?`יש ביום הזה ${(E[iso]||[]).length} אירועים אחרים.`:'האירועים נכנסים לרשימה ככל שהמקומות שולחים אותם, אז כדאי לבדוק שוב קרוב יותר לתאריך.'}</p>${cat&&(E[iso]||[]).length?'<button data-all>הצגת כל האירועים ביום הזה</button>':''}${nx?`<button data-d="${nx}">האירוע הבא: ${DAYS[wdOf(nx)]} ${dm(nx)}</button>`:''}<a class="b" href="event/">יש לכם אירוע ביום הזה? שלחו בחינם</a></div>`;
   const b=el.querySelector('button[data-d]');if(b)b.onclick=()=>pick(b.dataset.d,'btn');const ba=el.querySelector('button[data-all]');if(ba)ba.onclick=()=>setCat('');src.textContent=''}
 }
 
@@ -1944,6 +1944,50 @@ form.addEventListener('submit',function(e){e.preventDefault();var x=inp.value;in
 </script>
 <script>/* המדריך לירושלמי - מילון תרגום. מפתח = הטקסט בעברית, מספרים מוחלפים ב־{0},{1}. ערך = [en, es, fr, ar] */
 var I18N_T={
+"פרסום במדריך · בחינם":["List with the Guide · free","Publica en el Guía · gratis","Publier dans le Guide · gratuit","النشر في الدليل · مجانًا"],
+"יש לכם":["Got an","¿Tienes un","Vous avez un","عندكم"],
+"אירוע?":["event?","evento?","événement ?","فعالية؟"],
+"שמח לעזור לסצנת התרבות בעיר, וכדי שזה יקרה צריך קצת סדר. מלאו את הפרטים והאירוע ייכנס לרשימות של המדריך.":["Happy to help the city's culture scene — and for that we need a bit of order. Fill in the details and your event goes into the Guide's listings.","Encantados de ayudar a la escena cultural de la ciudad, y para eso hace falta un poco de orden. Completa los datos y tu evento entrará en las listas del Guía.","Ravi d'aider la scène culturelle de la ville, et pour ça il faut un peu d'ordre. Remplissez les détails et votre événement entrera dans les listes du Guide.","يسعدنا دعم المشهد الثقافي في المدينة، ولذلك نحتاج بعض الترتيب. املؤوا التفاصيل وستدخل فعاليتكم إلى قوائم الدليل."],
+"בוואטסאפ":["on WhatsApp","en WhatsApp","sur WhatsApp","على واتساب"],
+"למי זה מתאים":["Who it's for","Para quién es","Pour qui","لمن"],
+"אירועי תרבות לגילאי {0}+.":["Cultural events for ages {0}+.","Eventos culturales para mayores de {0}.","Événements culturels {0}+.","فعاليات ثقافية لسن {0}+."],
+"מתי לשלוח":["When to send","Cuándo enviarlo","Quand l'envoyer","متى ترسلون"],
+"עד יום חמישי שלפני האירוע: נכנסים לפוסט השבועי (שבת/ראשון, בפייסבוק ובוואטסאפ). עד יומיים לפני: נכנסים לעדכון של יום לפני האירוע ושל יום האירוע. לא הספקתם? שלחו בכל זאת, אולי עוד נספיק.":["By the Thursday before the event: you're in the weekly post (Saturday/Sunday, on Facebook and WhatsApp). Up to two days before: you're in the day-before and day-of updates. Missed it? Send anyway — we might still make it.","Hasta el jueves anterior al evento: entras en la publicación semanal (sábado/domingo, en Facebook y WhatsApp). Hasta dos días antes: entras en las actualizaciones del día anterior y del mismo día. ¿Llegas tarde? Envíalo igual, quizá lleguemos.","Jusqu'au jeudi précédant l'événement : vous êtes dans le post hebdomadaire (samedi/dimanche, sur Facebook et WhatsApp). Jusqu'à deux jours avant : dans les mises à jour de la veille et du jour J. En retard ? Envoyez quand même, on y arrivera peut-être.","حتى الخميس الذي يسبق الفعالية: تدخلون في المنشور الأسبوعي (السبت/الأحد على فيسبوك وواتساب). حتى يومين قبلها: في تحديث اليوم السابق ويوم الفعالية. تأخرتم؟ أرسلوا على أي حال، ربما نلحق."],
+"מה מתפרסם":["What gets published","Qué se publica","Ce qui est publié","ماذا يُنشر"],
+"כותרת של עד {0} מילים, מילה במילה, ולינק לפרטים המלאים. ככה מי שמתעניין נכנס ללינק שלכם, ואתם אחראים על המידע. שימו לב לשגיאות כתיב.":["A title of up to {0} words, word for word, plus a link to the full details. That way anyone interested clicks through to your link, and you're responsible for the information. Watch out for typos.","Un título de hasta {0} palabras, tal cual, y un enlace con todos los detalles. Así quien se interese entra en tu enlace, y tú eres responsable de la información. Cuidado con las faltas.","Un titre de {0} mots maximum, mot pour mot, et un lien vers les détails complets. Ainsi les intéressés vont sur votre lien, et vous êtes responsables des informations. Attention aux fautes.","عنوان حتى {0} كلمات، حرفيًا، ورابط للتفاصيل الكاملة. هكذا يدخل المهتمون إلى رابطكم، وأنتم المسؤولون عن المعلومات. انتبهوا للأخطاء الإملائية."],
+"רוצים פרסום ממוקד לאירוע?":["Want targeted promotion for your event?","¿Quieres promoción dirigida para tu evento?","Envie d'une promotion ciblée ?","تريدون ترويجًا موجّهًا لفعاليتكم؟"],
+"דברו איתנו":["Talk to us","Habla con nosotros","Parlez-nous","تحدّثوا معنا"],
+", זה שירות בתשלום.":[" — it's a paid service.",", es un servicio de pago.",", c'est un service payant.","، هذه خدمة مدفوعة."],
+"טופס שליחת אירוע":["Event submission form","Formulario de envío de eventos","Formulaire d'envoi d'événement","نموذج إرسال فعالية"],
+"כותרת האירוע":["Event title","Título del evento","Titre de l'événement","عنوان الفعالية"],
+"מה שתכתבו פה יועתק מילה במילה. עד {0} מילים, שיגרו את הקהל ויסבירו מה קורה. לדוגמה: קריוקי עם אורחים מיוחדים, באות | שותות | מתבזות. הכניסה חופשית.":["What you write here is copied word for word. Up to {0} words that tease the audience and explain what's happening. For example: Karaoke with special guests, come | drink | embarrass yourselves. Free entry.","Lo que escribas aquí se copia tal cual. Hasta {0} palabras que despierten interés y expliquen qué pasa. Por ejemplo: Karaoke con invitados especiales, ven | bebe | haz el ridículo. Entrada libre.","Ce que vous écrivez ici est copié mot pour mot. {0} mots maximum, qui donnent envie et expliquent ce qui se passe. Par exemple : Karaoké avec invités spéciaux, venez | buvez | lâchez-vous. Entrée libre.","ما تكتبونه هنا يُنسخ حرفيًا. حتى {0} كلمات تشوّق الجمهور وتشرح ما يحدث. مثلًا: كاريوكي مع ضيوف مميزين، تعالوا | اشربوا | انطلقوا. الدخول مجاني."],
+"שם בית העסק":["Venue name","Nombre del local","Nom du lieu","اسم المكان"],
+"לינק למידע נוסף":["Link to more info","Enlace con más información","Lien vers plus d'infos","رابط لمزيد من المعلومات"],
+"כל לינק שמוביל למידע על האירוע ומתעדכן אם יש שינויים (אינסטגרם, פייסבוק, כרטיסים, אתר).":["Any link with information about the event that's updated if anything changes (Instagram, Facebook, tickets, website).","Cualquier enlace con información del evento que se actualice si hay cambios (Instagram, Facebook, entradas, web).","Tout lien d'information sur l'événement, mis à jour en cas de changement (Instagram, Facebook, billetterie, site).","أي رابط فيه معلومات عن الفعالية ويُحدَّث عند التغييرات (إنستغرام، فيسبوك، تذاكر، موقع)."],
+"תאריך האירוע":["Event date","Fecha del evento","Date de l'événement","تاريخ الفعالية"],
+"כניסה לאירוע":["Entry","Entrada","Entrée","الدخول"],
+"מה עושים באירוע?":["What happens at the event?","¿Qué se hace en el evento?","Qu'est-ce qu'on y fait ?","ماذا يحدث في الفعالية؟"],
+"(אפשר לסמן כמה)":["(choose any)","(puedes marcar varias)","(plusieurs choix possibles)","(يمكن اختيار أكثر من واحد)"],
+"לראות הופעה":["See a show","Ver un concierto","Voir un concert","مشاهدة عرض"],
+"אחר":["Other","Otro","Autre","أخرى"],
+"מה עוד?":["What else?","¿Qué más?","Quoi d'autre ?","ماذا أيضًا؟"],
+"שליחת האירוע":["Send the event","Enviar el evento","Envoyer l'événement","إرسال الفعالية"],
+"קיבלנו! 🎉":["Got it! 🎉","¡Recibido! 🎉","Bien reçu ! 🎉","وصلتنا! 🎉"],
+"האירוע הגיע למדריך. אחרי בדיקה הוא ייכנס לרשימות ולעדכונים לפי לוח הזמנים שלמעלה.":["Your event reached the Guide. After a check it will go into the listings and updates, following the schedule above.","Tu evento ha llegado al Guía. Tras revisarlo entrará en las listas y novedades según el calendario de arriba.","Votre événement est arrivé au Guide. Après vérification, il entrera dans les listes et mises à jour selon le calendrier ci-dessus.","وصلت الفعالية إلى الدليل. بعد المراجعة ستدخل القوائم والتحديثات حسب المواعيد أعلاه."],
+"שליחת אירוע נוסף":["Send another event","Enviar otro evento","Envoyer un autre événement","إرسال فعالية أخرى"],
+"לאתר המדריך":["The Guide's website","Web del Guía","Site du Guide","موقع الدليل"],
+"המדריך לירושלמי · אל תכתבו בטופס מספרי טלפון או כתובות מייל פרטיים.":["The Jerusalemite's Guide · Please don't write private phone numbers or emails in the form.","La Guía del Jerosolimitano · No escribas teléfonos ni correos personales en el formulario.","Le Guide du Hiérosolymitain · N'indiquez pas de téléphone ni d'e-mail personnels dans le formulaire.","دليل المقدسي · لا تكتبوا أرقام هواتف أو عناوين بريد خاصة في النموذج."],
+"{0} מילים":["{0} words","{0} palabras","{0} mots","{0} كلمات"],
+"מעל {0} מילים":["over {0} words","más de {0} palabras","plus de {0} mots","أكثر من {0} كلمات"],
+"כתבו כותרת לאירוע.":["Write a title for the event.","Escribe un título para el evento.","Écrivez un titre pour l'événement.","اكتبوا عنوانًا للفعالية."],
+"כתבו את שם בית העסק.":["Write the venue name.","Escribe el nombre del local.","Indiquez le nom du lieu.","اكتبوا اسم المكان."],
+"הדביקו לינק מלא למידע על האירוע.":["Paste a full link with info about the event.","Pega un enlace completo con información del evento.","Collez un lien complet vers les infos de l'événement.","الصقوا رابطًا كاملًا لمعلومات الفعالية."],
+"בחרו את תאריך האירוע.":["Choose the event date.","Elige la fecha del evento.","Choisissez la date de l'événement.","اختاروا تاريخ الفعالية."],
+"בחרו אם הכניסה חופשית או בתשלום.":["Choose whether entry is free or paid.","Elige si la entrada es libre o de pago.","Indiquez si l'entrée est libre ou payante.","اختاروا إن كان الدخول مجانيًا أو مدفوعًا."],
+"סמנו לפחות דבר אחד שעושים באירוע.":["Mark at least one thing that happens at the event.","Marca al menos una cosa que se haga en el evento.","Cochez au moins une activité.","اختاروا شيئًا واحدًا على الأقل يحدث في الفعالية."],
+"כתבו מה עוד עושים באירוע.":["Write what else happens at the event.","Escribe qué más se hace en el evento.","Précisez ce qu'on y fait d'autre.","اكتبوا ماذا يحدث أيضًا في الفعالية."],
+"שליחת אירוע | המדריך לירושלמי":["Submit an event | The Jerusalemite's Guide","Enviar un evento | La Guía del Jerosolimitano","Envoyer un événement | Le Guide du Hiérosolymitain","إرسال فعالية | دليل المقدسي"],
+"← לאתר המדריך":["← The Guide's website","← Web del Guía","← Site du Guide","→ موقع الدليل"],
 "בירושלים":["in Jerusalem","en Jerusalén","à Jérusalem","في القدس"],
 "מחר בלילה":["Tomorrow night","Mañana por la noche","Demain soir","ليلة الغد"],
 "הלילה!":["Tonight!","¡Esta noche!","Ce soir !","الليلة!"],
