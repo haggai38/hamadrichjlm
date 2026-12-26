@@ -1,0 +1,527 @@
+body.dk-off .tg-in{border-color:#fff;color:#111}
+body.dk-off .pin circle,body.dk-off .pin[class*=c-] circle{fill:#FF8FB8!important}
+body.dk-off .pin text,body.dk-off .pin[class*=c-] text{fill:#111!important}
+body.dk-off .places li .n,body.dk-off .places li[class*=c-] .n{background:#fff!important;color:#111!important}
+body.dk-off .founder{color:var(--ink)!important;border-top-color:var(--ink)}
+body.dk-off .sub-wa{color:#fff}
+body.dk-off .card:not(.dark){background:var(--card)!important;color:var(--ink)!important;border-color:rgba(255,255,255,.3)!important}
+body.dk-off .stats{color:var(--ink)!important}
+body.dk-off .stats .wrap>div{background:var(--card)!important;color:var(--ink)!important;border-color:rgba(255,255,255,.25)!important}
+body.dk-off .art{background:var(--card)!important;color:var(--ink);border-color:rgba(255,255,255,.3)!important}
+body.dk-off .hero .now,body.dk-off .hero .now *{color:#fff!important;opacity:1}
+body.dk-off .hero .now li a{border-color:rgba(255,255,255,.4)!important;background:transparent!important}
+.reel{padding-top:20px}
+.sp-q{display:flex;gap:8px;margin-top:14px}
+.sp-q input{flex:1 1 auto;min-width:0;font:500 15px 'Heebo',sans-serif;padding:12px 14px;border:3px solid #111;background:#fff;color:#111;border-radius:0;min-height:48px}
+.sp-q button{font:800 15px 'Heebo',sans-serif;border:3px solid #111;background:#FF6FAE;color:#111;padding:0 16px;min-height:48px;cursor:pointer;white-space:nowrap}
+.sp-m{margin:8px 0 0;font-size:14px;min-height:0}.sp-m:empty{display:none}.sp-m a{color:inherit;font-weight:800}
+/* ===== 24.12 (ב): חלקים בפסטל, לכל חלק צבע ומסגרת משלו ===== */
+.t-wa{--pb:#CBEED8;--fr:#2E6B4A;--tx:#16261D}
+.t-rl{--pb:#FBE0EA;--fr:#9A3A63;--tx:#2A1420}
+.t-ev{--pb:#E8E3F6;--fr:#4E428A;--tx:#1C1830}
+.t-mp{--pb:#DCEBF3;--fr:#2C5E7A;--tx:#14232C}
+body.dk-off .t-wa{--pb:#122A1C;--fr:#8FD6AE;--tx:#EAF7EF}
+body.dk-off .t-rl{--pb:#2E1222;--fr:#F2A6C5;--tx:#FBEAF1}
+body.dk-off .t-ev{--pb:#1A1630;--fr:#B8AAEE;--tx:#EEEAFB}
+body.dk-off .t-mp{--pb:#0F2330;--fr:#93C6E2;--tx:#E6F2F8}
+.bandf{background:var(--pb)!important;color:var(--tx)}
+.band{background:var(--pb)!important;color:var(--tx);box-shadow:0 0 0 100vmax var(--pb);clip-path:inset(0 -100vmax)}
+.band :is(button,input,a,li,div,span,label,select,figure),.bandf :is(button,input,a,li,div,span,label,select){border-color:var(--fr)!important}
+.kick{display:inline-flex;align-items:center;gap:8px;background:var(--fr,#111);color:var(--pb,#fff);font:800 14px/1 'Heebo',sans-serif;padding:8px 12px 8px 14px;margin-bottom:12px;border-radius:999px}
+.kick svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.band h2,.bandf h2{color:var(--tx)}
+.band :is(button[aria-pressed=true],[role=tab][aria-selected=true]){background:var(--fr)!important;color:var(--pb)!important}
+.band :is(button[aria-pressed=false],[role=tab][aria-selected=false]){background:transparent!important;color:var(--tx)!important}
+.hero .hlead{font-size:clamp(17px,1.6vw,21px);font-weight:500;margin:0;max-width:34ch}
+.hero>.l{flex:1 1 420px}.hero .now{flex:1 1 380px;align-self:center}
+.hero .now:before{content:'עכשיו בעיר';display:inline-block;align-self:flex-start;background:#111;color:#fff;font:800 13px/1 'Heebo',sans-serif;padding:7px 12px;margin-bottom:2px;border-radius:999px}
+body.dk-off .hero .now:before{background:#fff;color:#111!important}
+/* וואטסאפ */
+.wab-in{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;padding-block:34px}
+.wab-ic{width:76px;height:76px;border-radius:50%;background:var(--fr);display:grid;place-items:center;flex:none}
+.wab-ic svg{width:40px;height:40px;fill:var(--pb);display:block}
+.wab-t{flex:1 1 360px}.wab-t .kick{margin-bottom:8px}
+.wab-t h2{font:900 clamp(26px,3vw,40px)/1.05 'Heebo',sans-serif!important;margin:0}
+.wab-t p{margin:8px 0 0;font-size:17px;font-weight:500}
+.wab-b{background:var(--fr);color:var(--pb)!important;text-decoration:none;font:900 20px 'Heebo',sans-serif;padding:18px 30px;min-height:56px;display:inline-flex;align-items:center;border-radius:999px}
+.wab-b:hover{filter:brightness(1.1)}
+/* רולטה */
+.rl-in{display:flex;flex-wrap:wrap;gap:28px 48px;align-items:flex-start;padding-block:48px}
+.rl-t{flex:1 1 340px}.rl-t h2{font:900 clamp(32px,4vw,56px)/1 'Heebo',sans-serif!important;margin:0}
+.rl-steps{margin:22px 0 0;padding:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:12px}
+.rl-steps li{counter-increment:s;display:block;position:relative;padding-inline-start:44px;font-size:18px;line-height:1.45;min-height:32px}
+.rl-steps li:before{content:counter(s);position:absolute;inset-inline-start:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--fr);color:var(--pb);font:900 16px/32px 'Heebo',sans-serif;text-align:center}
+.rl .sp-l{margin:18px 0 0;font-weight:700;font-size:15px}
+.rl .spin,body.dk-off .rl .spin{flex:1 1 420px;max-width:600px;background:var(--fr)!important;border:0!important;color:var(--pb)!important;padding:22px;border-radius:22px}
+.rl .reel{border-radius:12px}.rl .reel b{border-color:var(--fr)!important}
+.rl .sp-btn,body.dk-off .rl .sp-btn{background:var(--pb)!important;color:var(--tx)!important;border:0!important;border-radius:999px}
+.rl .sp-q input{border:0!important;border-radius:999px;padding-inline:18px}
+.rl .sp-q button{background:var(--pb)!important;color:var(--tx)!important;border:0!important;border-radius:999px}
+.rl .sp-res{background:var(--pb);color:var(--tx)!important;border-radius:14px}.rl .sp-res span{color:var(--fr)}
+.rl .sp-m a{color:inherit}
+/* אירועים */
+.evhd{padding-top:56px}.evhd h2{font:900 clamp(34px,4.4vw,60px)/1 'Heebo',sans-serif!important;margin:0}
+.evhd p{margin:10px 0 0;font-size:18px;max-width:52ch}
+#tonight{padding-bottom:56px!important}
+.t-ev .ev a,body.dk-off .t-ev .ev a{background:rgba(255,255,255,.55)!important;color:var(--tx)!important;border-color:var(--fr)!important;border-radius:14px}
+body.dk-off .t-ev .ev a{background:rgba(255,255,255,.05)!important}
+.t-ev .ev a .p,.t-ev .ev a .cg{color:var(--fr)!important}
+.t-ev .want button{border-radius:999px}
+/* מפה */
+#where{padding-block:56px!important}
+#where .pin circle,#where .pin[class*=c-] circle{fill:var(--fr)!important}#where .pin text,#where .pin[class*=c-] text{fill:var(--pb)!important}
+#where .places li .n,#where .places li[class*=c-] .n{background:var(--fr)!important;color:var(--pb)!important}
+#where .srch input{border-radius:999px}
+@media(max-width:640px){.wab-ic{width:56px;height:56px}.wab-ic svg{width:30px;height:30px}.wab-b{width:100%;justify-content:center}.rl-in{padding-block:32px}.rl-steps li{font-size:16px}}
+t-size:18px;max-width:52ch}
+body.dk-off .kick{background:#fff;color:#111}
+body.dk-off .wab .kick,body.dk-off .rl .kick{background:#111;color:#fff}
+/* המפה – רצועה בצבע משלה */
+@media(max-width:640px){.wab-ic svg{width:44px;height:44px}.wab-b{width:100%;justify-content:center}.rl-in{padding-block:32px}.rl-steps li{font-size:16px}}
+.sp-res{flex-wrap:wrap}.sp-res b{flex:1 1 200px}
+.stats{overflow-x:clip}
+#where #lylead{margin:0 0 14px}
+.evhd{display:block!important}
+body .filt-top.band,body.dk-off .filt-top.band,body .band .filt,body.dk-off .band .filt{background:var(--pb)!important}
+/* ===== 24.12 (ג): ראש הדף בשפה של שאר החלקים ===== */
+body[data-mode=day]{--hfr:#2C5E7A}
+body[data-mode=happy]{--hfr:#8A3E66}
+body[data-mode=night],body[data-mode=late]{--hfr:#43407E}
+header nav a{color:var(--hx)}
+header .soc a{border:2px solid var(--hfr)!important;color:var(--hfr)!important;border-radius:50%;background:rgba(255,255,255,.45)}
+header .soc a:hover{background:var(--hfr)!important;color:#fff!important}
+.clock .st{background:var(--hfr)!important;color:#fff!important;border-radius:999px;padding-inline:12px}
+.hero .now{background:rgba(255,255,255,.62)!important;border:2px solid var(--hfr)!important;border-radius:20px;color:var(--hx)!important}
+.hero .now:before{background:var(--hfr)!important;color:#fff!important;border-radius:999px}
+.hero .now li a{border:2px solid var(--hfr)!important;border-radius:14px;background:rgba(255,255,255,.55)!important;color:var(--hx)!important}
+.hero .now li a:hover{background:#fff!important}
+.hero .now li span{color:var(--hfr)}
+.hero .now a{color:var(--hx)}
+.hero .now .ft a{color:var(--hfr);font-weight:700}
+/* ===== 24.12 (ד): רולטה בצורת גלגל ===== */
+.rl .wheel{position:relative;width:min(100%,380px);aspect-ratio:1;margin:0 auto}
+.rl .wheel svg{width:100%;height:100%;display:block;filter:drop-shadow(0 8px 0 rgba(0,0,0,.15))}
+.rl .wheel #whg{transform-origin:0 0;transform-box:view-box}
+.rl .wptr{position:absolute;top:-10px;left:50%;transform:translateX(-50%);width:0;height:0;border-style:solid!important;border-width:36px 18px 0!important;border-color:#fff transparent transparent!important;z-index:3;filter:drop-shadow(0 3px 0 var(--tx)) drop-shadow(0 0 1px var(--tx))}
+.rl .wheel .sp-btn,body.dk-off .rl .wheel .sp-btn{position:absolute;inset:0;margin:auto!important;width:31%;height:31%;min-height:0;padding:0!important;border-radius:50%!important;background:var(--fr)!important;color:var(--pb)!important;border:5px solid var(--pb)!important;font:900 clamp(16px,2vw,22px) 'Heebo',sans-serif;box-shadow:0 0 0 3px var(--fr)}
+.rl .wheel .sp-btn:hover{filter:brightness(1.15)}
+.rl .spin.spinning .sp-btn{pointer-events:none;opacity:.85}
+.rl .wres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:18px 0 0}
+.rl .wres div{background:var(--pb);color:var(--tx);border-radius:12px;padding:10px 12px;min-width:0}
+.rl .wres dt{font:700 12px 'Heebo',sans-serif;opacity:.75}.rl .wres dd{margin:2px 0 0;font:900 17px/1.2 'Heebo',sans-serif;overflow-wrap:anywhere}
+.rl .spin.spinning .wres,.rl .spin.spinning .sp-res{opacity:.45}
+/* ===== 24.12 (ה): ריווח הדוק בין החלקים ===== */
+section.wab,section.rl{padding:0!important}
+.wab-in{padding-block:28px!important}
+.rl-in{padding-block:40px!important}
+.hero{padding-bottom:36px!important}
+.evhd{padding-top:40px!important}
+#tonight{padding-bottom:40px!important}
+#where{padding-block:40px!important}
+@media(max-width:640px){
+ .hero{padding-bottom:24px!important}
+ .wab-in{padding-block:22px!important;gap:12px 16px}
+ .wab-ic{display:none}
+ .wab-t h2{font-size:26px!important}.wab-t p{font-size:15px}
+ .rl-in{padding-block:28px!important;gap:20px}
+ .rl-steps{margin-top:14px;gap:8px}.rl .sp-l{margin-top:10px}
+ .evhd{padding-top:28px!important}
+ #tonight{padding-bottom:28px!important}
+ #where{padding-block:28px!important}
+ #scene,#publish{padding-block:44px!important}
+}
+.filt-top.band{clip-path:inset(0 -100vmax -12px)!important}
+.evhd.band{clip-path:inset(-12px -100vmax 0)!important}
+/* ===== 25.12 (ז): נעמה + תיקוני נגישות ו-UX (בלי שינוי במראה) ===== */
+:focus-visible{outline:3px solid #4E428A!important;outline-offset:3px!important}
+header nav a,.now .ft a,.now .more a,a.go,#where .plist a,.rev a{min-height:44px;display:inline-flex;align-items:center}
+#where svg a.pin circle.hit.hit{fill:transparent!important;stroke:none!important;filter:none!important}
+.now li a span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.faq{padding-block:40px 24px}.faq details{border-top:2px solid #111;padding:6px 0}.faq details:last-of-type{border-bottom:2px solid #111}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:52px}.faq summary::-webkit-details-marker{display:none}
+.faq summary h3{font:800 20px/1.3 'Heebo',sans-serif;margin:0}.faq summary:after{content:'+';font:400 28px/1 'Heebo',sans-serif}.faq details[open] summary:after{content:'–'}
+.faq details p{margin:0 0 14px;max-width:760px;font-size:17px;line-height:1.6}.faq .upd{margin-top:18px;font-size:14px;opacity:.75}
+@media(max-width:640px){.hero{padding-top:14px!important;padding-bottom:28px!important}.hero .now{margin-top:0!important}}
+/* ===== 25.12: מפת איים חיה ===== */
+#mapsvg.islands .grid{display:none}
+#mapsvg.islands .isl{cursor:zoom-in;outline:none}
+#mapsvg.islands .isl text.area{font:800 15px 'Heebo',sans-serif;fill:var(--tx,#14232C)}
+#mapsvg.islands .pin .dot{fill:var(--fr,#2B4E6B)!important;stroke:#fff!important;stroke-width:2.5px!important}
+#mapsvg.islands .pin text{fill:#fff!important;font:800 12px 'Heebo',sans-serif;pointer-events:none}
+#mapsvg.islands .pin .halo{fill:#FF4F9A;mix-blend-mode:screen;opacity:.85;animation:mpulse 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+#mapsvg.islands .pin.live .dot{fill:#C2185B!important}
+#mapsvg.islands .pin .ring{fill:none;stroke:#C2185B;stroke-width:2.5;stroke-dasharray:4 4;animation:mspin 6s linear infinite;transform-box:fill-box;transform-origin:center}
+#mapsvg.islands .pin .star{fill:#FFC94D;stroke:#5A3A00;stroke-width:1.2}
+#mapsvg.islands .pin.dim{opacity:.25}
+@keyframes mpulse{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:.9;transform:scale(1.25)}}
+@keyframes mspin{to{transform:rotate(360deg)}}
+body[data-mode=night] #mapsvg.islands,body[data-mode=late] #mapsvg.islands{background:#2B2E5C}
+body[data-mode=night] #mapsvg.islands .isl text.area,body[data-mode=late] #mapsvg.islands .isl text.area{fill:#fff}
+body[data-mode=night] #mapsvg.islands .pin:not(.live):not(.evt) .dot,body[data-mode=late] #mapsvg.islands .pin:not(.live):not(.evt) .dot{fill:#5E5B8E!important}
+.board{position:relative}
+.mapzoom{position:absolute;top:10px;inset-inline-end:10px;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line,#111);background:#fff;font:700 14px 'Heebo',sans-serif;cursor:pointer;z-index:2}
+.maplive{margin:4px 0 10px;font-size:15px}
+.maplive b{font-weight:800}
+.mapkey .k-live{display:inline-block;width:14px;height:14px;border-radius:50%;background:#C2185B;box-shadow:0 0 0 4px rgba(255,111,174,.45);vertical-align:middle}
+.mapkey .k-soon{display:inline-block;width:14px;height:14px;border-radius:50%;border:2.5px dashed #C2185B;vertical-align:middle}
+.mapkey .k-ev{font-style:normal;color:#E0A100;font-size:17px;vertical-align:middle}
+.mapkey .k-isl{display:inline-block;width:18px;height:13px;border-radius:50% 45% 55% 50%;background:#CBEED8;border:1.5px solid rgba(0,0,0,.25);vertical-align:middle}
+.mapkey span{display:inline-flex;align-items:center;gap:6px;margin-inline-end:14px}
+#plist .lv{display:inline-block;margin-inline-start:6px;font:700 12px 'Heebo',sans-serif;padding:2px 8px;border-radius:999px;background:#FBE0EA;color:#7A1240}
+#plist .lv.on{background:#C2185B;color:#fff}#plist .lv.ev{background:#FFF1C7;color:#5A3A00}
+@media(prefers-reduced-motion:reduce){#mapsvg.islands .pin .halo,#mapsvg.islands .pin .ring{animation:none}}
+/* ===== 25.12: ים ואיים אמיתיים ===== */
+#where .board .cap{z-index:2;background:rgba(255,255,255,.75);padding:2px 8px;border-radius:999px}
+body[data-mode=night] #where .board .cap,body[data-mode=late] #where .board .cap{background:rgba(31,36,82,.8);color:#DDE0FF}
+@media(max-width:640px){#where .board .cap{font-size:11px}}
+#mapsvg.islands{background:#BFE3EF}
+#mapsvg.islands .sea1{stop-color:#CDEBF3}#mapsvg.islands .sea2{stop-color:#A9D6E6}
+#mapsvg.islands .wv{fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;opacity:.55}
+#mapsvg.islands .isl .surf{fill:none;stroke:#fff;stroke-width:1.6;stroke-dasharray:2 7;stroke-linecap:round;opacity:.9}
+#mapsvg.islands .isl .shallow{fill:#DDF3F7;opacity:.9}
+#mapsvg.islands .isl .sand{fill:#F4E6C8;stroke:#E2CFA5;stroke-width:1}
+#mapsvg.islands .isl .land{stroke:rgba(20,35,44,.18);stroke-width:1.2}
+#mapsvg.islands .isl .topo{fill:none;stroke:rgba(20,35,44,.13);stroke-width:1.2}
+#mapsvg.islands .isl path.land{transition:filter .2s}
+#mapsvg.islands .isl:hover path.land,#mapsvg.islands .isl:focus-visible path.land{filter:brightness(1.04) saturate(1.2);stroke:rgba(20,35,44,.5);stroke-width:2}
+#mapsvg.islands .isl text.area{paint-order:stroke;stroke:#DDF3F7;stroke-width:5px;stroke-linejoin:round}
+body[data-mode=night] #mapsvg.islands,body[data-mode=late] #mapsvg.islands{background:#1F2452}
+body[data-mode=night] #mapsvg.islands .sea1,body[data-mode=late] #mapsvg.islands .sea1{stop-color:#2A2F63}
+body[data-mode=night] #mapsvg.islands .sea2,body[data-mode=late] #mapsvg.islands .sea2{stop-color:#1B1F48}
+body[data-mode=night] #mapsvg.islands .wv,body[data-mode=late] #mapsvg.islands .wv{stroke:#8C93D8;opacity:.35}
+body[data-mode=night] #mapsvg.islands .isl .shallow,body[data-mode=late] #mapsvg.islands .isl .shallow{fill:#33407A}
+body[data-mode=night] #mapsvg.islands .isl .surf,body[data-mode=late] #mapsvg.islands .isl .surf{stroke:#A9B0F0;opacity:.6}
+body[data-mode=night] #mapsvg.islands .isl .sand,body[data-mode=late] #mapsvg.islands .isl .sand{fill:#7C7390;stroke:#6A6280}
+body[data-mode=night] #mapsvg.islands .isl path.land,body[data-mode=late] #mapsvg.islands .isl path.land{filter:brightness(.5) saturate(1.3)}
+body[data-mode=night] #mapsvg.islands .isl text.area,body[data-mode=late] #mapsvg.islands .isl text.area{fill:#fff;stroke:#1F2452}
+/* ===== 25.12: פלטת חיי לילה ותרבות – "חצות ותפוז" ===== */
+body.nite{--bg:#0B1830;--card:#13254A;--ink:#EEF4FF;--mute:#A9B8D6;--line:rgba(243,238,255,.18);--inv:#0B1830;--neon:#FF7A3D;--amber:#FFD27A;--teal:#7FD3FF;--lilac:#FFB36B;background:#0B1830!important;color:#EEF4FF}
+body.nite[data-mode=day]{--sky:linear-gradient(180deg,#0F2448 0%,#1E3A6A 55%,#3A4F7E 100%);--calm:#0F2448;--hx:#FFF;--hfr:#FFD27A;--sun:radial-gradient(circle,#FFD9A8 0%,#FFB37A 40%,rgba(255,179,122,0) 70%)}
+body.nite[data-mode=happy]{--sky:linear-gradient(180deg,#0F2448 0%,#5A3A6A 50%,#D9653F 85%,#FF9A4D 100%);--calm:#0F2448;--hx:#FFF;--hfr:#FFD27A;--sun:radial-gradient(circle,#FFE0B8 0%,#FF9E7A 40%,rgba(255,158,122,0) 70%)}
+body.nite[data-mode=night],body.nite[data-mode=late]{--sky:linear-gradient(180deg,#07101F 0%,#0D1C3A 55%,#152B52 100%);--calm:#07101F;--hx:#FFF;--hfr:#FFB36B;--sun:radial-gradient(circle,#FFFBEF 0%,#E9E4FF 35%,rgba(233,228,255,0) 70%)}
+body.nite .t-wa{--pb:#0F2240;--fr:#7FD3FF;--tx:#EEF4FF}
+body.nite .t-rl{--pb:#152B52;--fr:#FF7A3D;--tx:#FFF1E8}
+body.nite .t-ev{--pb:#0E1E3E;--fr:#FFB36B;--tx:#EEF4FF}
+body.nite .t-mp{--pb:#08182E;--fr:#7FD3FF;--tx:#EAF6FF}
+body.nite header{background:#0B1830!important;color:#EEF4FF;border-color:rgba(243,238,255,.12)!important}
+body.nite header a{color:#EEF4FF}
+body.nite .hero{background:var(--sky)!important;color:#fff}
+body.nite .hero h1,body.nite .hero .hlead,body.nite .hero .clock{color:#fff!important}
+body.nite .hero .now{background:rgba(21,18,58,.55)!important;border-color:rgba(243,238,255,.22)!important;color:#EEF4FF!important;backdrop-filter:blur(6px)}
+body.nite .hero .now li a{background:rgba(255,255,255,.06)!important;border-color:rgba(243,238,255,.2)!important;color:#EEF4FF!important}
+body.nite .hero .now:before{background:#FF7A3D!important;color:#0B1830!important}
+body.nite .kick,body.nite .band .kick,body.nite .bandf .kick{background:var(--fr,#FF7A3D)!important;color:#0B1830!important;border-color:transparent!important}
+body.nite .kick svg{stroke:#0B1830!important;fill:none}
+body.nite .wab-b{background:#7FD3FF!important;color:#0B1830!important;border-color:#7FD3FF!important}
+body.nite .rl .spin{background:#0E1F3C!important;border-color:rgba(255,95,162,.35)!important;color:#FFF1E8}
+body.nite .rl .sp-btn,body.nite .sp-btn,body.nite .rl .wheel .sp-btn{background:#FF7A3D!important;color:#0B1830!important;border-color:#FFF1E8!important}
+body.nite .rl .wres div,body.nite .rl .wres>*{background:#152B52!important;color:#FFF1E8!important;border-color:rgba(255,240,247,.2)!important}
+body.nite #spqi{background:#13254A!important;color:#EEF4FF!important;border-color:rgba(243,238,255,.25)!important}
+body.nite #spqi::placeholder,body.nite input::placeholder{color:#9D95C4}
+body.nite .rl-steps li:before{background:#FF7A3D!important;color:#0B1830!important}
+body.nite #whl text{fill:#FFF1E8!important}
+body.nite .wptr{border-top-color:#FF7A3D!important}
+body.nite .ev a,body.nite .t-ev .ev a{background:#1A3360!important;border-color:rgba(185,164,255,.3)!important;color:#EEF4FF!important}
+body.nite .ev a:hover{border-color:#FFB36B!important}
+body.nite .want button,body.nite .filt button{background:transparent!important;color:#EEF4FF!important;border-color:rgba(243,238,255,.35)!important}
+body.nite .want button[aria-pressed=true],body.nite .filt button[aria-pressed=true],body.nite .band [role=tab][aria-selected=true],body.nite .strip button[aria-pressed=true]{background:var(--fr)!important;color:#0B1830!important;border-color:var(--fr)!important}
+body.nite .band [role=tab],body.nite .strip button,body.nite .seg button{background:transparent!important;color:#EEF4FF!important;border-color:rgba(243,238,255,.35)!important}
+body.nite input[type=search],body.nite .srch input{background:#13254A!important;color:#EEF4FF!important;border-color:rgba(243,238,255,.3)!important}
+body.nite .hh .r,body.nite #hhl .r{border-color:rgba(243,238,255,.15)!important;color:#EEF4FF}
+body.nite .tag.on{background:#7FD3FF!important;color:#0B1830!important}
+body.nite .alc{background:rgba(255,196,107,.12)!important;border-color:rgba(255,196,107,.5)!important;color:#FFE7BF!important}
+body.nite #where .board{background:#08182E!important;border-color:rgba(95,216,224,.35)!important}
+body.nite .places li{border-color:rgba(243,238,255,.15)!important;color:#EAF6FF}
+body.nite .places li .n,body.nite .places li[class*=c-] .n{background:#7FD3FF!important;color:#08182E!important}
+body.nite .places a,body.nite .go{color:#EAF6FF!important}
+body.nite #scene,body.nite #publish,body.nite .faq,body.nite .founder,body.nite .stats,body.nite main>section:not(.band):not(.bandf){background:#0B1830!important;color:#EEF4FF!important}
+body.nite .art,body.nite .arts article,body.nite .arts>div{background:#13254A!important;border-color:rgba(243,238,255,.18)!important;color:#EEF4FF!important}
+body.nite .art a,body.nite .arts a{color:#EEF4FF!important}
+body.nite .secbar{background:#13254A!important;border-color:rgba(243,238,255,.18)!important;color:#EEF4FF!important}
+body.nite .btn.solid,body.nite .btn{background:#FF7A3D!important;color:#0B1830!important;border-color:#FF7A3D!important}
+body.nite .card{background:#0F2240!important;color:#EEF4FF!important;border-color:rgba(243,238,255,.2)!important}
+body.nite .card:nth-child(2){background:#0E1E3E!important}
+body.nite .card.dark{background:#152B52!important}
+body.nite .card .tg{background:#FFD27A!important;color:#0B1830!important}
+body.nite .stats .k{color:#FF7A3D!important}
+body.nite .faq details{border-color:rgba(243,238,255,.2)!important}
+body.nite footer{background:#07101F!important;color:#EEF4FF!important;border-color:rgba(243,238,255,.15)!important}
+body.nite footer a{color:#EEF4FF!important}
+body.nite .mq-btn,body.nite .more button,body.nite .farb{background:transparent!important;color:#EEF4FF!important;border-color:rgba(243,238,255,.4)!important}
+body.nite a{color:inherit}
+body.nite :focus-visible{outline-color:#FFD27A!important}
+body.nite .sec-lead,body.nite .sec-h + p,body.nite small{color:#A9B8D6}
+body.nite .band button:not(.sp-btn):not([aria-pressed=true]):not([aria-selected=true]):not(.mapzoom),body.nite .bandf button:not(.sp-btn):not(#spbtn):not([aria-pressed=true]):not([type=submit]){background:transparent!important;color:#EEF4FF!important;border-color:rgba(243,238,255,.35)!important}
+body.nite .tg-in{background:rgba(111,227,181,.15)!important;color:#C9F5E2!important;border-color:rgba(111,227,181,.45)!important}
+body.nite #roulette .sp-q button,body.nite #roulette form button{background:#FF7A3D!important;color:#0B1830!important;border-color:#FF7A3D!important}
+body.nite #mapsvg.islands .pin .halo{fill:#FF7A3D}
+body.nite #plist .lv{background:rgba(127,211,255,.15);color:#BFE6FF}
+body.nite #plist .lv.on{background:#FF7A3D;color:#0B1830}
+body.nite #plist .lv.ev{background:rgba(255,210,122,.18);color:#FFE3A8}
+body.nite .mapkey .k-live{background:#FF7A3D;box-shadow:0 0 0 4px rgba(255,122,61,.35)}
+body.nite .mapkey .k-soon{border-color:#FFD27A}
+/* מפת האיים בפלטת הלילה */
+body.nite #mapsvg.islands{background:#08182E}
+body.nite #mapsvg.islands .sea1{stop-color:#0F2448}body.nite #mapsvg.islands .sea2{stop-color:#061024}
+body.nite #mapsvg.islands .wv{stroke:#7FD3FF;opacity:.22}
+body.nite #mapsvg.islands .isl .shallow{fill:#173A66}
+body.nite #mapsvg.islands .isl .surf{stroke:#BFE6FF;opacity:.5}
+body.nite #mapsvg.islands .isl .sand{fill:#6A5A48;stroke:#5A4A38}
+body.nite #mapsvg.islands .isl path.land{filter:none}
+body.nite #mapsvg.islands .isl text.area{fill:#fff;stroke:#08182E}
+body.nite #mapsvg.islands .pin .dot{fill:#0B1830!important;stroke:#EAF6FF!important}
+body.nite #mapsvg.islands .pin.live .dot{fill:#FF7A3D!important}
+body.nite #mapsvg.islands .pin .ring{stroke:#FFD27A}
+body.nite .maplive,body.nite .mapkey{color:#EAF6FF}
+body.nite #where .board .cap{background:rgba(18,24,66,.85);color:#B8E9EE}
+body.nite .mapzoom{background:#0B1830;color:#EAF6FF;border-color:rgba(95,216,224,.5)}
+/* ===== 25.12: סרט האמנים – החלקה ביד ===== */
+.marq.swipe{overflow-x:auto!important;overflow-y:hidden;direction:ltr;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;cursor:grab;touch-action:pan-x pan-y}
+.marq.swipe::-webkit-scrollbar{display:none}
+.marq.swipe .arts{animation:none!important;transform:none!important;flex-direction:row-reverse;width:max-content}
+.marq.swipe .art{direction:rtl}
+.marq.swipe.drag{cursor:grabbing;user-select:none}
+.marq.swipe.drag a{pointer-events:none}
+#plist .go{flex:none;white-space:nowrap}
+@media (max-width:360px){#where .seg button{padding-inline:8px;font-size:15px}}
+/* ===== 25.12: כפתור אירוע גדול + כותרת רשימה ===== */
+.bigev{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:16px 0 4px;padding:13px 20px;border-radius:16px;background:linear-gradient(100deg,#FF7A3D,#FFB36B);color:#0B1830!important;text-decoration:none;font-weight:800;box-shadow:0 8px 24px -10px rgba(255,122,61,.7);min-height:44px;max-width:100%}
+.bigev b{font-size:20px;font-family:'Frank Ruhl Libre',serif}
+.bigev span{font-size:15px;font-weight:700}
+.bigev:hover,.bigev:focus-visible{filter:brightness(1.06);transform:translateY(-1px)}
+.bigev[hidden],.bighd[hidden]{display:none}
+.bighd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:0 0 14px;padding:12px 16px;border:1px solid rgba(255,179,107,.55);border-radius:14px;background:rgba(255,122,61,.08)}
+.bighd b{display:block;font-size:20px;color:#FFB36B}
+.bighd span{font-size:14px;color:var(--mute,#A9B8D6)}
+.bighd button{font:inherit;font-weight:700;background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;min-height:44px}
+.bighd:focus{outline:none}
+/* ===== 25.12: וואטסאפ בשורה העליונה ===== */
+.watop{display:flex;align-items:center;justify-content:center;gap:10px;min-height:40px;padding:7px 16px;background:#7FD3FF;color:#0B1830!important;text-decoration:none;font:600 15px/1.2 'Heebo',sans-serif;text-align:center}
+.watop svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:2}
+.watop b{font-weight:900;white-space:nowrap}
+.watop:hover b,.watop:focus-visible b{text-decoration:underline}
+@media(max-width:380px){.watop{font-size:14px;gap:8px;padding-inline:10px}}
+.watop i{font-style:normal}
+@media(max-width:360px){.watop span{font-size:13px}.watop svg{display:none}}
+/* ===== 25.12: ההירו = האירוע הגדול (סילבסטר) ===== */
+.bigwrap{width:100%;max-width:1160px}
+.bigwrap h2{font:900 clamp(40px,7vw,92px)/.95 'Heebo',sans-serif;margin:6px 0 6px;letter-spacing:-.02em}
+.bigwrap .bigs{font-size:18px;font-weight:700;color:#FFB36B;margin:0 0 20px}
+.bigwrap .ev{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px}
+.bigwrap .bigf{margin:18px 0 0;font-weight:700}
+.bigwrap .bigf a{color:inherit}
+.bigwrap[hidden]{display:none}
+.hero:has(.bigwrap[hidden]){padding-bottom:28px}
+#mapalc{margin-top:16px}
+#hhcount{display:inline-grid;place-items:center;min-width:20px;height:20px;margin-inline-start:6px;padding:0 5px;border-radius:10px;background:#FF7A3D;color:#0B1830;font-size:12px;font-weight:900;vertical-align:2px}#hhcount[hidden]{display:none}
+@media(max-width:420px){#where .seg button{padding-inline:9px}#hhcount{display:none!important}}
+.hhx{margin-top:22px}.hhx h3{font-size:20px;margin:0 0 10px}.hhx[hidden]{display:none}
+#nowbox[hidden]{display:none!important}
+body[data-mode=night] .hero:before,body[data-mode=late] .hero:before{left:6%;top:14px;width:90px;height:90px}
+@media(max-width:640px){body[data-mode=night] .hero:before,body[data-mode=late] .hero:before{left:-20px;top:-20px;width:80px;height:80px;opacity:.6}}
+/* ===== 25.12: קיצור העמוד ===== */
+.bigtg{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;width:100%;padding:20px 22px;border-radius:18px;background:linear-gradient(100deg,#FF7A3D,#FFB36B);color:#0B1830;box-shadow:0 10px 30px -12px rgba(255,122,61,.75)}
+.bigtg:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.bigtg .bt b{display:block;font:900 clamp(28px,5vw,52px)/1 'Heebo',sans-serif}
+.bigtg .bt small{display:block;font-size:16px;font-weight:800;margin-top:6px;color:#0B1830!important;opacity:.85}
+.bigtg .bc{font-weight:900;font-size:17px;white-space:nowrap;padding:10px 16px;border-radius:12px;background:#0B1830;color:#FFB36B}
+#bigbody{margin-top:16px}#bigbody[hidden]{display:none}
+.hhx summary{cursor:pointer;font-weight:800;font-size:18px;padding:14px 0;min-height:44px;list-style:none}
+.hhx summary::-webkit-details-marker{display:none}
+.hhx summary:after{content:' ↓'}.hhx[open] summary:after{content:' ↑'}
+@media(max-width:640px){
+ .stats .wrap{grid-template-columns:1fr 1fr!important}
+ .stats .wrap>div{min-height:0!important;padding:22px 16px!important}
+ .stats .k{font-size:44px!important}
+ .biz-cards{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}
+ .biz-cards::-webkit-scrollbar{display:none}
+ .biz-cards .card{flex:0 0 84%!important;scroll-snap-align:center}
+}
+/* ===== 25.12: האירועים בריבוע אחד מחולק ===== */
+body.nite .ev{display:flex!important;flex-direction:column;gap:0!important;background:#1A3360;border:1px solid rgba(185,164,255,.32);border-radius:18px;overflow:hidden}
+body.nite .ev>a,body.nite .t-ev .ev>a{border:0!important;border-radius:0!important;border-top:1px solid rgba(185,164,255,.22)!important;min-height:0!important;padding:16px 20px!important;gap:4px!important;background:transparent!important;outline:none!important}
+body.nite .ev>a:first-child{border-top:0!important}
+body.nite .ev>a:hover,body.nite .ev>a:focus-visible{background:rgba(255,179,107,.08)!important}
+body.nite .ev>a.spons{box-shadow:inset -4px 0 0 #FFB36B}
+body.nite .ev>a .t{font-size:19px;line-height:1.3}
+.bigwrap .ev{display:flex!important}
+@media(min-width:900px){body.nite .ev,.bigwrap .ev{display:grid!important;grid-template-columns:1fr 1fr}body.nite .ev>a{border-inline-start:1px solid rgba(185,164,255,.22)!important}body.nite .ev>a:nth-child(-n+2){border-top:0!important}body.nite .ev>a:nth-child(2n+1){border-inline-start:0!important}}
+/* ===== 25.12: רולטה קומפקטית, חיפוש למעלה ===== */
+#spin .sp-q{margin:12px 0 0}
+@media(min-width:641px){.wheel{width:min(100%,300px)!important}.rl-in{padding-block:30px!important}}
+#spin .sp-q input,#spin .sp-q button{min-height:46px}
+@media(max-width:640px){
+ .rl-in{padding-block:22px!important;gap:12px!important}
+ #roulette h2{font-size:30px!important;line-height:1.05!important;margin-bottom:0!important}
+ #roulette .kick{margin-bottom:8px}
+ #spin{padding:14px!important}
+ .wheel{width:min(74%,270px)!important}
+ .wres{gap:8px!important;margin-top:12px!important}
+ .wres>div{padding:8px 10px!important}
+ .wres dd{font-size:17px!important}
+ .sp-res{margin-top:10px!important;padding:10px 14px!important}
+}
+/* ===== 25.12: לשוניות המפה ממורכזות ===== */
+#where .seg{display:flex!important;width:100%}
+#where .seg button{flex:1 1 auto;min-width:0;display:flex;align-items:center;justify-content:center;text-align:center;white-space:nowrap;gap:4px}
+@media(max-width:480px){#hhcount{display:none!important}#where .seg button{padding-inline:6px;font-size:15px}}
+@media(max-width:360px){#where .seg button{padding-inline:4px;font-size:13.5px}}
+/* ===== 26.12: כפתורי היום/מחר – מסגרת שחורה כדי שיהיה ברור שלוחצים ===== */
+#strip button[data-d],#strip2 button[data-d]{border:2px solid #000!important;border-color:#000!important;background:#1A3360!important;box-shadow:0 3px 0 #000;cursor:pointer}
+.strip button[data-d]:hover{transform:translateY(-1px);box-shadow:0 4px 0 #000}
+#strip button[data-d][aria-pressed=true],#strip2 button[data-d][aria-pressed=true]{background:var(--fr)!important;color:#0B1830!important;border-color:#000!important}
+</style>
+
+
+<style>
+body .tg-in.uk{background:transparent!important;color:inherit!important;border:1px dashed currentColor!important;opacity:.85;font-weight:600}
+</style>
+
+<style>
+.fbproof{display:inline-block;margin-inline-start:10px;padding:2px 10px;border:2px solid currentColor;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}.fbproof b{font-weight:900}
+#plist .lv{display:inline-flex!important;align-items:center;width:auto!important;height:auto!important;vertical-align:2px;margin-inline-start:6px!important;line-height:1.3}
+html:not([lang=he]) .lx{display:none}
+.lng{display:inline-flex}.lng .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.lng select{height:44px;min-width:56px;padding:0 10px;border:3px solid currentColor;background:transparent;color:inherit;font:800 14px 'Heebo',sans-serif;cursor:pointer;appearance:none;-webkit-appearance:none;text-align:center;border-radius:0}
+.lng select option{color:#111;background:#fff}
+/* 26.12: המלצות על המדריך - פס עליון. REVIEW_URL ריק = הפס מוסתר */
+.rvtop{display:flex!important;align-items:center;justify-content:center;gap:10px;padding:6px 14px;background:#F4EBD9!important;color:#111!important;opacity:1!important;filter:none!important;font:700 14px 'Heebo',sans-serif;text-decoration:none;border-bottom:2px solid #111}
+.rvtop[hidden]{display:none!important}.rvtop span,.rvtop b{color:#111!important;opacity:1!important}.rvtop .rvst{color:#B97A06!important;letter-spacing:1px;font-size:13px}.rvtop b{font-weight:800;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:480px){.rvtop{font-size:13px;gap:7px}.rvtop .rvst{display:none}}
+</style>
+<script>(function(){var REVIEW_URL='#recf';var a=document.getElementById('rv');if(a&&REVIEW_URL){a.href=REVIEW_URL;a.hidden=false}})();</script>
+<script>/* 26.12: המלצות על המדריך. כל המלצה נכנסת רק אחרי אישור של חגי ורק אם הממליץ סימן "כן, מאשר/ת לפרסם". פורמט: [טקסט, שם או כינוי] */
+(function(){var REC=[];var w=document.getElementById('recwrap'),l=document.getElementById('recl');if(!w||!l||!REC.length)return;
+var e=function(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+l.innerHTML='<div class="revs">'+REC.map(function(r){return '<div class="rev"><p>'+e(r[0])+'</p>'+(r[1]?'<span class="by">'+e(r[1])+'</span>':'')+'</div>'}).join('')+'</div>';w.hidden=false})();</script>
+<style>
+.recf[hidden]{display:none!important}.recf{display:grid;gap:10px;max-width:560px;margin-top:18px;padding:22px;border:3px solid currentColor}
+.recf textarea,.recf input[type=text]{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:2px solid currentColor;background:transparent;color:inherit;border-radius:0}
+.recf fieldset{border:0;padding:0;margin:4px 0;display:grid;gap:6px}.recf legend{font-weight:700;margin-bottom:4px}
+.recf label{cursor:pointer}.recf .btn{justify-self:start}
+.recerr{color:#FF8A8A;font-weight:700}.recok{margin-top:18px;font-size:17px}
+</style>
+<script>(function(){var f=document.getElementById('recf');if(!f)return;var ok=document.getElementById('rec-ok'),er=document.getElementById('rec-e'),op=document.getElementById('recopen'),rv=document.getElementById('rv');
+var URL='https://docs.google.com/forms/d/e/1FAIpQLScnKUa1tzkTOpO1iAjzen8HQz1Vzgq9nbCOX5XfaacmFEob_g/formResponse';
+function show(e){if(e)e.preventDefault();ok.hidden=true;f.hidden=false;f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){document.getElementById('rec-t').focus({preventScroll:true})},400)}
+if(op)op.addEventListener('click',show);if(rv)rv.addEventListener('click',show);
+function T(s){return (window.__i18n&&__i18n.tr&&__i18n.get()!=='he'&&__i18n.tr(s))||s}
+f.addEventListener('submit',function(e){e.preventDefault();er.hidden=true;var t=f.t.value.trim(),c=f.querySelector('input[name=ok]:checked');
+ if(t.length<5){er.textContent=T('כתבו כמה מילים על מה שהמדריך נתן לכם.');er.hidden=false;f.t.focus();return}
+ if(!c){er.textContent=T('בחרו אם אפשר לפרסם את ההמלצה.');er.hidden=false;return}
+ var d=new URLSearchParams();d.append('entry.864777981',t);d.append('entry.601511363',f.n.value.trim());d.append('entry.849261711',c.value);
+ var b=f.querySelector('button');b.disabled=true;
+ fetch(URL,{method:'POST',mode:'no-cors',body:d}).then(function(){f.reset();f.hidden=true;ok.hidden=false;ok.focus&&ok.setAttribute('tabindex','-1');ok.focus()}).catch(function(){er.textContent=T('משהו השתבש בשליחה. נסו שוב בעוד רגע.');er.hidden=false}).finally(function(){b.disabled=false})})})();</script>
+<button type="button" id="askb" class="askb" aria-haspopup="dialog" aria-controls="askp" data-umami-event="שאל את המדריך - פתיחה"><img src="/logo.png" alt="" width="30" height="30"><span>שאל/י את המדריך</span></button>
+<div id="askp" class="askp" role="dialog" aria-modal="false" aria-labelledby="askt" hidden>
+ <div class="askh"><img src="/logo.png" alt="" width="38" height="38"><div><b id="askt">שאל/י את המדריך</b><small>עונה מתוך מה שיש באתר</small></div><button type="button" id="askc" class="askc" aria-label="סגירה">✕</button></div>
+ <div id="askm" class="askm" aria-live="polite"></div>
+ <div id="askq" class="askq"></div>
+ <form id="askf" class="askf" autocomplete="off"><label for="aski" class="asksr">השאלה שלך</label><input id="aski" type="text" maxlength="200" placeholder="למשל: איפה יש האפי אוור עכשיו?" enterkeyhint="send"><button type="submit" aria-label="שליחה">←</button></form>
+</div>
+<style>
+.askb{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:900;display:flex;align-items:center;gap:8px;padding:6px 14px 6px 6px;border:3px solid #111;background:#fff;color:#111;box-shadow:4px 4px 0 #111;font:700 .98rem 'Heebo',system-ui,sans-serif;cursor:pointer;border-radius:999px}
+.askb img{width:30px;height:30px;border-radius:50%;background:#F6EEE2}
+.askb:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 #111}
+.askb:focus-visible,.askp button:focus-visible,.askp input:focus-visible,.askp a:focus-visible{outline:3px solid #FF7A3D;outline-offset:2px}
+.askb[hidden]{display:none}
+.askp{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:901;width:min(390px,calc(100vw - 24px));height:min(600px,calc(100dvh - 32px));display:flex;flex-direction:column;background:#fff;color:#111;border:3px solid #111;box-shadow:6px 6px 0 #111;font-family:'Heebo',system-ui,sans-serif}
+.askp[hidden]{display:none}
+.askh{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:3px solid #111;background:#111;color:#F6EEE2}
+.askh img{border-radius:50%;background:#F6EEE2}
+.askh div{flex:1;display:flex;flex-direction:column;line-height:1.2}
+.askh b{font-size:1.08rem}.askh small{font-size:.8rem;opacity:.75}
+.askc{background:none;border:0;color:#F6EEE2;font-size:1.2rem;cursor:pointer;width:40px;height:40px}
+.askm{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:10px;background:#F3F2EE}
+.askm .m{max-width:90%;padding:9px 12px;border:2px solid #111;font-size:.95rem;line-height:1.5;word-wrap:break-word}
+.askm .u{align-self:flex-start;background:#111;color:#fff}
+.askm .b{align-self:flex-end;background:#fff}
+.askm .b ul{margin:6px 0 0;padding:0 18px 0 0}.askm .b li{margin:4px 0}
+.askm .b a{color:#111;font-weight:700}
+.askm .b .s{color:#56554F;font-size:.85rem}
+.askq{display:flex;gap:6px;overflow-x:auto;padding:8px 10px;border-top:2px solid #111;background:#fff;scrollbar-width:none}
+.askq button{flex:none;border:2px solid #111;background:#fff;padding:5px 10px;font:600 .85rem 'Heebo',system-ui,sans-serif;cursor:pointer;border-radius:999px}
+.askf{display:flex;border-top:3px solid #111}
+.askf input{flex:1;min-width:0;border:0;padding:12px;font:400 1rem 'Heebo',system-ui,sans-serif;background:#fff;color:#111}
+.askf button{width:52px;border:0;border-right:3px solid #111;background:#111;color:#fff;font-size:1.2rem;cursor:pointer}
+.asksr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:520px){.askp{right:0;left:0;bottom:0;width:100%;height:min(82dvh,640px);border-width:3px 0 0;box-shadow:none}.askb{right:12px}}
+html[dir=ltr] .askm .b ul{padding:0 0 0 18px}html[dir=ltr] .askf button{border-right:0;border-left:3px solid #111}
+</style>
+<script>
+(function(){try{
+var X=window.__ask||{},V=X.V||[],D=X.D||{},E=D.E||{},H=D.H||{},F=D.F||[],CF=D.CF||[],CH=D.CH||{},L=D.L||[];
+var $=function(i){return document.getElementById(i)},btn=$('askb'),pan=$('askp'),msgs=$('askm'),chips=$('askq'),form=$('askf'),inp=$('aski');
+var WA='https://chat.whatsapp.com/KfxllKERtTU0AI2bg52gTK';
+var NY=/hamadrichjlm\.co\.il|github\.io/.test(location.hostname)?'/newyear/':'/newyear/';
+var esc=function(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var norm=function(s){return String(s||'').toLowerCase().replace(/[\u0591-\u05C7]/g,'').replace(/[׳'`´״"]/g,'').replace(/[-־–—_.,!?;:()\/]/g,' ').replace(/\s+/g,' ').trim()};
+/* ---- שפה ---- */
+function LG(){return (window.__i18n&&__i18n.get&&__i18n.get())||'he'}
+var LI={he:0,en:1,es:2,fr:3,ar:4};
+/* [he,en,es,fr,ar] */
+var TX={
+hi:['היי! 👋 אני המדריך. שאלו אותי מה קורה הערב, איפה יש האפי אוור עכשיו, או איפה לשבת עם לפטופ.','Hi! 👋 I\'m the Guide. Ask me what\'s on tonight, where there\'s a happy hour now, or where to sit with a laptop.','¡Hola! 👋 Soy el Guía. Pregúntame qué hay esta noche, dónde hay happy hour ahora o dónde sentarte con el portátil.','Salut ! 👋 Je suis le Guide. Demandez-moi ce qui se passe ce soir, où il y a un happy hour maintenant, ou où s\'installer avec un ordi.','أهلًا! 👋 أنا الدليل. اسألوني ماذا يحدث الليلة، أين يوجد هابي أور الآن، أو أين تجلسون مع لابتوب.'],
+thx:['בכיף! תהנו, ותגידו שהמדריך שלח אתכם 😉','My pleasure! Enjoy, and tell them the Guide sent you 😉','¡Con gusto! Disfruta, y di que te envía el Guía 😉','Avec plaisir ! Profitez, et dites que c\'est le Guide qui vous envoie 😉','بكل سرور! استمتعوا، وقولوا إن الدليل أرسلكم 😉'],
+kos:['כשרות אנחנו לא בודקים, ולכן לא מסמנים מקומות ככשרים. הכי בטוח לשאול את המקום ישירות לפני שמגיעים.','We don\'t check kashrut, so we don\'t mark places as kosher. Best to ask the venue directly before you go.','No comprobamos la kashrut, así que no marcamos lugares como kosher. Lo mejor es preguntar directamente al local antes de ir.','Nous ne vérifions pas la cacheroute, donc nous n\'indiquons pas les lieux casher. Le plus sûr est de demander directement au lieu avant d\'y aller.','لا نتحقق من الكشروت، لذلك لا نصنّف الأماكن ككوشير. الأفضل أن تسألوا المكان مباشرة قبل الوصول.'],
+pub:['מעולה! את האירוע שולחים דרך הטופס בחלק <a href="#publish">״פרסמו אצלנו״</a>, ואחרי שנאשר אותו הוא יופיע באתר.','Great! Send your event through the form in the <a href="#publish">“Advertise with us”</a> section, and once we approve it, it goes up on the site.','¡Genial! Envía tu evento con el formulario de la sección <a href="#publish">«Publica con nosotros»</a>, y en cuanto lo aprobemos aparecerá en la web.','Super ! Envoyez votre événement via le formulaire de la section <a href="#publish">« Publier chez nous »</a>, et après validation il apparaîtra sur le site.','ممتاز! أرسلوا الفعالية عبر النموذج في قسم <a href="#publish">„انشر معنا“</a>، وبعد موافقتنا ستظهر في الموقع.'],
+who:['המדריך לירושלמי הוא קהילה ומדריך של תרבות, אוכל ואירועים בירושלים. אפשר להכיר אותנו ב<a href="#founder">חלק על המייסד</a> ולהצטרף <a href="{WA}" target="_blank" rel="noopener">לקהילה בוואטסאפ</a>.','The Jerusalemite\'s Guide is a community and guide to culture, food and events in Jerusalem. Meet us in the <a href="#founder">founder section</a> and join our <a href="{WA}" target="_blank" rel="noopener">WhatsApp community</a>.','La Guía del Jerosolimitano es una comunidad y guía de cultura, comida y eventos en Jerusalén. Conócenos en la <a href="#founder">sección del fundador</a> y únete a nuestra <a href="{WA}" target="_blank" rel="noopener">comunidad de WhatsApp</a>.','Le Guide du Hiérosolymitain est une communauté et un guide de la culture, de la gastronomie et des événements à Jérusalem. Découvrez-nous dans la <a href="#founder">section du fondateur</a> et rejoignez notre <a href="{WA}" target="_blank" rel="noopener">communauté WhatsApp</a>.','دليل المقدسي مجتمع ودليل للثقافة والأكل والفعاليات في القدس. تعرّفوا علينا في <a href="#founder">قسم المؤسس</a> وانضمّوا إلى <a href="{WA}" target="_blank" rel="noopener">مجتمعنا على واتساب</a>.'],
+wa:['הנה <a href="{WA}" target="_blank" rel="noopener">הקהילה שלנו בוואטסאפ</a>, שם יוצאים העדכונים הכי חמים.','Here\'s <a href="{WA}" target="_blank" rel="noopener">our WhatsApp community</a>, where the hottest updates go out.','Aquí tienes <a href="{WA}" target="_blank" rel="noopener">nuestra comunidad de WhatsApp</a>, donde salen las novedades más calientes.','Voici <a href="{WA}" target="_blank" rel="noopener">notre communauté WhatsApp</a>, là où sortent les infos les plus chaudes.','هذا <a href="{WA}" target="_blank" rel="noopener">مجتمعنا على واتساب</a>، حيث تُنشر أحدث التحديثات.'],
+hhNow:['עכשיו פעילים{0}:','On right now{0}:','Activos ahora{0}:','En cours{0} :','فعّالة الآن{0}:'],
+hhLater:['מתחילים בהמשך היום:','Starting later today:','Empiezan más tarde hoy:','Commencent plus tard aujourd\'hui :','تبدأ لاحقًا اليوم:'],
+hhNone:['כרגע אין האפי אוור פעיל{0} 🥲 רוב ההאפי אוורים מתחילים בין 16:00 ל־19:00.','No happy hour on right now{0} 🥲 Most happy hours start between 16:00 and 19:00.','Ahora no hay happy hour activo{0} 🥲 La mayoría empiezan entre las 16:00 y las 19:00.','Aucun happy hour en cours{0} 🥲 La plupart commencent entre 16h00 et 19h00.','لا يوجد هابي أور فعّال الآن{0} 🥲 معظمها يبدأ بين 16:00 و19:00.'],
+hhNote:['השעות לפי מה שהמקומות מסרו לנו. שווה לבדוק מולם לפני שיוצאים.','Hours are as the venues gave them to us. Worth checking with them before you go.','Horarios según lo que nos dieron los locales. Conviene confirmarlo antes de ir.','Horaires tels que communiqués par les lieux. Mieux vaut vérifier avant d\'y aller.','الساعات حسب ما أبلغتنا به الأماكن. يستحسن التأكد منهم قبل الخروج.'],
+inArea:[' באזור {0}',' in {0}',' en {0}',' à {0}',' في {0}'],
+places:['מקומות','places','lugares','lieux','أماكن'],
+events:['אירועים','events','eventos','événements','فعاليات'],
+cafes:['בתי קפה','cafés','cafés','cafés','مقاهٍ'],
+bars:['ברים','bars','bares','bars','حانات'],
+more:['ועוד {0} {1}','and {0} more {1}','y {0} {1} más','et {0} autres {1}','و{0} {1} أخرى'],
+price:['מחיר','Price','Precio','Prix','السعر'],
+ghours:['שעות לפי גוגל','Hours (Google)','Horario (Google)','Horaires (Google)','الساعات حسب غوغل'],
+hh:['האפי אוור','Happy hour','Happy hour','Happy hour','هابي أور'],
+hours:['שעות','Hours','Horario','Horaires','الساعات'],
+upcoming:['אירועים קרובים:','Upcoming events:','Próximos eventos:','Événements à venir :','فعاليات قادمة:'],
+today:['היום','today','hoy','aujourd\'hui','اليوم'],
+tomorrow:['מחר','tomorrow','mañana','demain','غدًا'],
+onDate:['ב־{0}','on {0}','el {0}','le {0}','يوم {0}'],
+weekend:['בסוף השבוע','this weekend','este fin de semana','ce week-end','في نهاية الأسبوع'],
+week:['השבוע','this week','esta semana','cette semaine','هذا الأسبوع'],
+freeW:['בכניسה חופשית','free entry','entrada libre','entrée libre','دخول مجاني'],
+notFound:['לא מצאתי {0} {1} 🤷 אולי ננסה יום אחר או בלי סינון?','I didn\'t find {0} {1} 🤷 Maybe try another day, or without a filter?','No encontré {0} {1} 🤷 ¿Probamos otro día o sin filtro?','Je n\'ai pas trouvé {0} {1} 🤷 On essaie un autre jour, ou sans filtre ?','لم أجد {0} {1} 🤷 ربما نجرّب يومًا آخر أو بلا تصفية؟'],
+evW:['אירועים','events','eventos','d\'événements','فعاليات'],
+found:['הנה מה שמצאתי {0}{1}:','Here\'s what I found {0}{1}:','Esto es lo que encontré {0}{1}:','Voici ce que j\'ai trouvé {0}{1} :','هذا ما وجدته {0}{1}:'],
+restEv:['אירועים. כל השאר בחלק <a href="#tonight">״מה קורה״</a>','events. The rest are in the <a href="#tonight">“Events”</a> section','eventos. El resto, en la sección <a href="#tonight">«Eventos»</a>','événements. Le reste dans la section <a href="#tonight">« Événements »</a>','فعاليات. البقية في قسم <a href="#tonight">„الفعاليات“</a>'],
+nyAll:['לכל המסיבות של 31.12','All the 31.12 parties','Todas las fiestas del 31.12','Toutes les soirées du 31.12','كل حفلات 31.12'],
+study:['מקומות טובים ללמוד ולעבוד:','Good places to study and work:','Buenos lugares para estudiar y trabajar:','De bons endroits pour étudier et travailler :','أماكن جيدة للدراسة والعمل:'],
+cafesWe:['בתי קפה שאנחנו אוהבים{0}:','Cafés we love{0}:','Cafés que nos encantan{0}:','Les cafés qu\'on aime{0} :','مقاهٍ نحبها{0}:'],
+noCafe:['לא מצאתי בית קפה באזור הזה ברשימה שלנו. אולי אזור קרוב?','I didn\'t find a café in that area on our list. Maybe a nearby area?','No encontré un café en esa zona en nuestra lista. ¿Quizá una zona cercana?','Je n\'ai pas trouvé de café dans ce quartier sur notre liste. Un quartier voisin ?','لم أجد مقهى في هذه المنطقة في قائمتنا. ربما منطقة قريبة؟'],
+eatWhere:['איפה אוכלים{0}{1}:','Where to eat{0}{1}:','Dónde comer{0}{1}:','Où manger{0}{1} :','أين نأكل{0}{1}:'],
+noFood:['לא מצאתי מקום כזה ברשימה שלנו 🍽️ נסו בלי סינון, או אזור אחר.','I didn\'t find a place like that on our list 🍽️ Try without a filter, or another area.','No encontré un lugar así en nuestra lista 🍽️ Prueba sin filtro o en otra zona.','Je n\'ai pas trouvé ce genre d\'endroit sur notre liste 🍽️ Essayez sans filtre, ou un autre quartier.','لم أجد مكانًا كهذا في قائمتنا 🍽️ جرّبوا بلا تصفية أو منطقة أخرى.'],
+barsIn:['ברים{0}:','Bars{0}:','Bares{0}:','Bars{0} :','حانات{0}:'],
+barsMore:['ברים. אפשר לשאול גם ״האפי אוור עכשיו״','bars. You can also ask “happy hour now”','bares. También puedes preguntar «happy hour ahora»','bars. Vous pouvez aussi demander « happy hour maintenant »','حانات. يمكن أيضًا السؤال „هابي أور الآن“'],
+noBar:['לא מצאתי בר באזור הזה ברשימה שלנו 🍺','I didn\'t find a bar in that area on our list 🍺','No encontré un bar en esa zona en nuestra lista 🍺','Je n\'ai pas trouvé de bar dans ce quartier sur notre liste 🍺','لم أجد حانة في هذه المنطقة في قائمتنا 🍺'],
+free:['כניסה חופשית','free entry','entrada libre','entrée libre','دخول مجاني'],
+paid:['בתשלום','paid','de pago','payant','مدفوع'],
+unk:['פרטי כניסה בקישור','entry details at the link','entrada: ver enlace','entrée : voir le lien','تفاصيل الدخول في الرابط'],
+from:['מ־{0}','from {0}','desde las {0}','dès {0}','من {0}'],
+help:['אני יודע לענות על אירועים, האפי אוורים, ברים, בתי קפה, אוכל ומקומות ללמוד בירושלים. נסו למשל: <b>{0}</b>','I can answer about events, happy hours, bars, cafés, food and places to study in Jerusalem. Try for example: <b>{0}</b>','Sé responder sobre eventos, happy hours, bares, cafés, comida y lugares para estudiar en Jerusalén. Prueba por ejemplo: <b>{0}</b>','Je réponds sur les événements, happy hours, bars, cafés, restos et lieux pour étudier à Jérusalem. Essayez par exemple : <b>{0}</b>','أستطيع الإجابة عن الفعاليات والهابي أور والحانات والمقاهي والأكل وأماكن الدراسة في القدس. جرّبوا مثلًا: <b>{0}</b>'],
+helpEx:['״מה יש הערב בחינם?״','“What\'s free tonight?”','«¿Qué hay gratis esta noche?»','« Quoi de gratuit ce soir ? »','„ما المجاني الليلة؟“'],
+miss:['חסר לנו משהו? <a href="{WA}" target="_blank" rel="noopener">ספרו לנו בקהילה בוואטסאפ</a>','Something missing? <a href="{WA}" target="_blank" rel="noopener">Tell us in the WhatsApp community</a>','¿Nos falta algo? <a href="{WA}" target="_blank" rel="noopener">Cuéntanoslo en la comunidad de WhatsApp</a>','Il nous manque quelque chose ? <a href="{WA}" target="_blank" rel="noopener">Dites-le-nous dans la communauté WhatsApp</a>','ينقصنا شيء؟ <a href="{WA}" target="_blank" rel="noopener">أخبرونا في مجتمع واتساب</a>'],
+intro:['היי! אני המדריך 👋 שאלו אותי על אירועים, האפי אוורים, ברים, בתי קפה ואוכל בירושלים.','Hi! I\'m the Guide 👋 Ask me about events, happy hours, bars, cafés and food in Jerusalem — in any language.','¡Hola! Soy el Guía 👋 Pregúntame por eventos, happy hours, bares, cafés y comida en Jerusalén.','Salut ! Je suis le Guide 👋 Posez-moi vos questions sur les événements, happy hours, bars, cafés et restos à Jérusalem.','أهلًا! أنا الدليل 👋 اسألوني عن الفعاليات والهابي أور والحانات والمقاهي والأكل في القدس.'],
+dataNote:['','Names and descriptions appear as the venues wrote them (Hebrew).','Los nombres y descripciones aparecen como los escribieron los locales (en hebreo).','Les noms et descriptions apparaissent tels que rédigés par les lieux (en hébreu).','الأسماء والأوصاف تظهر كما كتبتها الأماكن (بالعبرية).']
+};
+TX.freeW[0]='בכניסה חופשית';
+var FUN=[['את זה עוד לא למדתי. אני מדריך ירושלמי, לא נביא 😅','I haven\'t learned that one yet. I\'m a Jerusalem guide, not a prophet 😅','Eso todavía no lo he aprendido. Soy un guía de Jerusalén, no un profeta 😅','Ça, je ne l\'ai pas encore appris. Je suis un guide de Jérusalem, pas un prophète 😅','هذا لم أتعلّمه بعد. أنا دليل مقدسي، لست نبيًّا 😅'],
+['שאלה טובה. כל כך טובה שאין לי עליה תשובה.','Good question. So good I don\'t have an answer.','Buena pregunta. Tan buena que no tengo respuesta.','Bonne question. Tellement bonne que je n\'ai pas de réponse.','سؤال جيد. جيد لدرجة أنه ليس لديّ جواب عليه.'],
+['עליתי לגג, הסתכלתי לכל הכיוונים, ולא מצאתי.','I went up to the roof, looked in every direction, and found nothing.','Subí a la azotea, miré en todas direcciones y no encontré nada.','Je suis monté sur le toit, j\'ai regardé partout, et rien.','صعدت إلى السطح، ونظرت في كل الاتجاهات، ولم أجد شيئًا.'],
+['בזה אני פחות חזק. אני יותר בקטע של לדעת איפה יש 1+1 🍻','Not my strong suit. I\'m more about knowing where the 1+1 is 🍻','En eso no soy tan fuerte. Lo mío es saber dónde hay 1+1 🍻','Ce n\'est pas mon fort. Moi, c\'est plutôt savoir où il y a du 1+1 🍻','لست قويًّا في هذا. أنا أكثر في معرفة أين يوجد 1+1 🍻'],
+['חיפשתי בכל הסמטאות של נחלאות ולא מצאתי תשובה.','I searched every alley in Nachlaot and found no answer.','Busqué por todos los callejones de Najlaot y no encontré respuesta.','J\'ai fouillé toutes les ruelles de Nahlaot sans trouver de réponse.','بحثت في كل أزقّة نحلاؤوت ولم أجد جوابًا.']];
+function t(k){var r=TX[k];var s=r?(r[LI[LG()]]||r[0]):k;var a=arguments;return s.replace('{WA}',WA).replace(/\{(\d)\}/g,function(_,i){return a[+i+1]!=null?a[+i+1]:''})}
+function tra(s){if(LG()==='he'||!s)return s;try{return (window.__i18n&&__i18n.tr(s))||s}catch(_){return s}}
+/* מילות שאלה בשפות אחרות -> מילים בעברית שהמנוע מבין */
+var QMAP=[[/\b(hi|hello|hey|hola|bonjour|salut|buenas)\b|مرحبا|اهلا|أهلا|سلام/g,' היי '],[/\b(thanks|thank you|thx|gracias|merci)\b|شكرا|شكرًا/g,' תודה '],
+[/\bkosher|kasher|casher|كوشير|كاشير/g,' כשר '],[/\b(advertise|publish|submit|publicar|publier|promote)\b|انشر|نشر/g,' לפרסם '],[/\bwho are you|what is this|qui[eé]n(es)? (sois|eres)|qui (êtes|etes)|من انتم|من أنتم/g,' מי אתם '],[/\bwhatsapp|واتساب|واتس/g,' וואטסאפ '],
+[/happy ?hour|هابي|هابي اور/g,' האפי '],[/\b(new year|nye|a[ñn]o nuevo|nouvel an|r[ée]veillon|nochevieja|sylvester)\b|رأس السنة|راس السنة/g,' סילבסטר '],
+[/\b(tonight|tonite|this evening|esta noche|ce soir)\b|الليلة|الليله/g,' הערב '],[/\b(today|hoy|aujourd ?hui)\b|اليوم/g,' היום '],[/\b(tomorrow|ma[ñn]ana|demain)\b|غدا|غدًا|بكرة|بكره/g,' מחר '],
+[/\b(this week|esta semana|cette semaine)\b|هذا الأسبوع|هالأس
