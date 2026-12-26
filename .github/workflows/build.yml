@@ -27,6 +27,17 @@ jobs:
             git rm -q --cached _build/ny1.html _build/ny2.html || true
             rm -f _build/ny1.html _build/ny2.html
           fi
+          for c in _build/*.count; do
+            [ -f "$c" ] || continue
+            b="${c%.count}"; n=$(cat "$c"); ok=1
+            for i in $(seq 1 "$n"); do [ -f "$b.$i" ] || ok=0; done
+            if [ "$ok" = 1 ]; then
+              dest=$(cat "$b.dest"); mkdir -p "$(dirname "$dest")"; : > "$dest"
+              for i in $(seq 1 "$n"); do cat "$b.$i" >> "$dest"; done
+              git rm -q --cached "$b".* || true
+              rm -f "$b".*
+            fi
+          done
           while read -r f; do
             [ -z "$f" ] && continue
             if [ ! -f "$f" ]; then
