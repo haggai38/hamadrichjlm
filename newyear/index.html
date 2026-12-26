@@ -119,6 +119,7 @@ try{const mq=document.getElementById('film'),tr=document.getElementById('track')
 try{const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Jerusalem'})),d0=new Date(now.getFullYear(),now.getMonth(),now.getDate()),t=new Date(2026,11,31),dd=Math.round((t-d0)/864e5),cd=document.getElementById('cd');
  if(dd>1)cd.textContent='עוד '+dd+' ימים · כל המסיבות של הלילה במקום אחד';else if(dd===1)cd.textContent='מחר בלילה · כל המסיבות במקום אחד';else if(dd===0)cd.textContent='הלילה! · כל המסיבות במקום אחד'}catch(_){}
 })();
+</script><script>/*h1fix*/(function(){var h=document.querySelector('h1');if(!h)return;h.setAttribute('data-i18n-skip','');var HE=h.innerHTML;var M={en:'<span class="en">New Years</span>Parties in Jerusalem',es:'Fiestas<span class="en">New Year</span>en Jerusalén',fr:'Soirées<span class="en">New Year</span>à Jérusalem',ar:'حفلات<span class="en">New Year</span>في القدس'};function f(){var l=document.documentElement.lang;h.innerHTML=M[l]||HE}f();new MutationObserver(f).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();
 </script><script>/* המדריך לירושלמי - מילון תרגום. מפתח = הטקסט בעברית, מספרים מוחלפים ב־{0},{1}. ערך = [en, es, fr, ar] */
 var I18N_T={
 "בירושלים":["in Jerusalem","en Jerusalén","à Jérusalem","في القدس"],
