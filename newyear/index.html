@@ -75,9 +75,9 @@ li.first .t{font-size:24px}
 footer{margin:40px 0 0;padding:22px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 @media(max-width:640px){li a{grid-template-columns:1fr;padding:16px 18px}li .go{grid-column:1;grid-row:auto;margin-top:4px}.share{margin-inline-start:0}h1{margin-top:12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style><style>.lng{display:inline-flex;margin-inline-start:auto;margin-inline-end:10px}.lng .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.lng select{height:40px;min-width:54px;padding:0 8px;border:2px solid currentColor;background:transparent;color:inherit;font:800 14px Heebo,sans-serif;cursor:pointer;appearance:none;-webkit-appearance:none;text-align:center;border-radius:0}.lng select option{color:#111;background:#fff}</style></head><body>
+</style><style>.backs{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:flex-end}</style><style>.lng{display:inline-flex;margin-inline-start:auto;margin-inline-end:10px}.lng .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.lng select{height:40px;min-width:54px;padding:0 8px;border:2px solid currentColor;background:transparent;color:inherit;font:800 14px Heebo,sans-serif;cursor:pointer;appearance:none;-webkit-appearance:none;text-align:center;border-radius:0}.lng select option{color:#111;background:#fff}</style></head><body>
 <div class="wrap">
-<header class="top"><a href="/" aria-label="המדריך לירושלמי – לדף הבית"><img src="/logo.png" alt="המדריך לירושלמי" width="216" height="72"></a><a class="back" href="https://chat.whatsapp.com/KfxllKERtTU0AI2bg52gTK" target="_blank" rel="noopener">← לקהילה בוואטסאפ</a><label class="lng" data-i18n-skip><span class="sr">שפה / Language</span><select id="lang" aria-label="שפה / Language"><option value="he">עב</option><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option><option value="ar">ع</option></select></label></header>
+<header class="top"><a href="/" aria-label="המדריך לירושלמי – לדף הבית"><img src="/logo.png" alt="המדריך לירושלמי" width="216" height="72"></a><span class="backs"><a class="back" href="/" data-umami-event="ניו ייר - לאתר המדריך">← לאתר המדריך</a><a class="back" href="https://chat.whatsapp.com/KfxllKERtTU0AI2bg52gTK" target="_blank" rel="noopener">← לקהילה בוואטסאפ</a></span><label class="lng" data-i18n-skip><span class="sr">שפה / Language</span><select id="lang" aria-label="שפה / Language"><option value="he">עב</option><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option><option value="ar">ع</option></select></label></header>
 <main>
 <section class="hero">
 <span class="kick">המדריך לירושלמי · New Year 2027</span>
@@ -122,6 +122,7 @@ try{const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Jerusal
 </script><script>/*h1fix*/(function(){var h=document.querySelector('h1');if(!h)return;h.setAttribute('data-i18n-skip','');var HE=h.innerHTML;var M={en:'<span class="en">New Years</span>Parties in Jerusalem',es:'Fiestas<span class="en">New Year</span>en Jerusalén',fr:'Soirées<span class="en">New Year</span>à Jérusalem',ar:'حفلات<span class="en">New Year</span>في القدس'};function f(){var l=document.documentElement.lang;h.innerHTML=M[l]||HE}f();new MutationObserver(f).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();
 </script><script>/* המדריך לירושלמי - מילון תרגום. מפתח = הטקסט בעברית, מספרים מוחלפים ב־{0},{1}. ערך = [en, es, fr, ar] */
 var I18N_T={
+"← לאתר המדריך":["← The Guide's website","← Web del Guía","← Site du Guide","→ موقع الدليل"],
 "בירושלים":["in Jerusalem","en Jerusalén","à Jérusalem","في القدس"],
 "מחר בלילה":["Tomorrow night","Mañana por la noche","Demain soir","ليلة الغد"],
 "הלילה!":["Tonight!","¡Esta noche!","Ce soir !","الليلة!"],
