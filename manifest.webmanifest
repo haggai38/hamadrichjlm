@@ -4,7 +4,7 @@
   "description": "כל המסיבות, ההאפי אוורים והאירועים בירושלים במקום אחד",
   "lang": "he",
   "dir": "rtl",
-  "start_url": "/newyear/?src=homescreen",
+  "start_url": "/?src=homescreen",
   "scope": "/",
   "display": "standalone",
   "background_color": "#0B1830",
