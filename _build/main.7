@@ -1,0 +1,331 @@
+بوع|الاسبوع/g,' השבוע '],[/\b(weekend|fin de semana|week ?end)\b|نهاية الأسبوع|الويكند|عطلة/g,' סופש '],
+[/\b(sunday|domingo|dimanche)\b|الأحد|الاحد/g,' ראשון '],[/\b(monday|lunes|lundi)\b|الاثنين|الإثنين/g,' יום שני '],[/\b(tuesday|martes|mardi)\b|الثلاثاء/g,' שלישי '],[/\b(wednesday|mi[ée]rcoles|mercredi)\b|الأربعاء|الاربعاء/g,' רביעי '],[/\b(thursday|jueves|jeudi)\b|الخميس/g,' חמישי '],[/\b(friday|viernes|vendredi)\b|الجمعة/g,' שישי '],[/\b(saturday|s[áa]bado|samedi)\b|السبت/g,' שבת '],
+[/\b(free|gratis|gratuit|gratuite|no cost)\b|مجان|مجاني|ببلاش/g,' חינם '],[/\b(cheap|barato|pas cher|budget)\b|رخيص/g,' זול '],
+[/\b(party|parties|fiesta|fiestas|soir[ée]es?|club|clubbing)\b|حفلة|حفلات|سهرة/g,' מסיבה '],[/\b(events?|eventos?|[ée]v[ée]nements?|what.?s on|whats on|what to do|qu[ée] hacer|que faire|things to do)\b|فعالية|فعاليات|شو في|ماذا يحدث/g,' מה קורה '],
+[/\b(dance|dancing|bailar|danser|techno|trance)\b|رقص/g,' לרקוד '],[/\b(live music|concerts?|gigs?|shows?|conciertos?|m[úu]sica|musique)\b|موسيقى|عرض|حفل موسيقي/g,' הופעה '],[/\b(stand ?up|comedy|comedia|com[ée]die)\b|ستاند ?اب|كوميديا/g,' סטנדאפ '],[/\bjazz\b|جاز/g,' גאז '],[/\bkaraok[eé]\b|كاريوكي/g,' קריוקי '],[/\b(poetry|poes[íi]a|po[ée]sie)\b|شعر/g,' שירה '],[/\b(workshop|taller|atelier)\b|ورشة/g,' סדנה '],[/\b(tour|walk|visita|balade)\b|جولة/g,' סיור '],[/\b(lecture|talk|charla|conf[ée]rence)\b|محاضرة/g,' הרצאה '],
+[/\b(study|studying|work|working|laptop|wifi|estudiar|trabajar|[ée]tudier|travailler|quiet)\b|دراسة|ادرس|أدرس|لابتوب|هادئ/g,' ללמוד '],
+[/\b(coffee|caf[ée]s?|cafeter[íi]a|espresso|cappuccino)\b|قهوة|مقهى|كافيه/g,' קפה '],
+[/\b(eat|food|restaurants?|dinner|lunch|hungry|comer|comida|cenar|restaurante|manger|resto|d[îi]ner|d[ée]jeuner)\b|أكل|اكل|مطعم|مطاعم|عشاء|غداء/g,' לאכול '],
+[/\bsushi\b|سوشي/g,' סושי '],[/\bpizza\b|بيتزا/g,' פיצה '],[/\bburgers?|hamburguesa\b|برغر|همبرغر/g,' המבורגר '],[/\bvegan|vegano|v[ée]g[ée]talien\b|نباتي صرف/g,' טבעוני '],[/\bvegetarian|vegetariano|v[ée]g[ée]tarien\b|نباتي/g,' צמחוני '],[/\bitalian|italiano|italien\b|ايطالي|إيطالي/g,' איטלקי '],[/\basian|asi[áa]tico|asiatique\b|آسيوي|اسيوي/g,' אסיאתי '],[/\bgeorgian|georgiano|g[ée]orgien\b|جورجي/g,' גרוזיני '],[/\bindian|indio|indien\b|هندي/g,' הודי '],[/\bmexican|mexicano|mexicain\b|مكسيكي/g,' מקסיקני '],[/\bhummus|houmous\b|حمص/g,' חומוס '],[/\bfalafel\b|فلافل/g,' פלאפל '],[/\byemeni\b|يمني/g,' תימני '],[/\blebanese|liban[ée]s\b|لبناني/g,' לבנוני '],
+[/\b(bars?|pubs?|bares|drinks?|beers?|wine|cocktails?|whisky|cerveza|vino|c[óo]ctel|bi[èe]re|vin)\b|حانة|حانات|بار|بيرة|نبيذ|كوكتيل|مشروب/g,' בר '],
+[/\b(mahane yehuda|machane yehuda|the market|shuk|souk|mercado|march[ée])\b|محانيه يهودا|سوق/g,' מחנה יהודה '],[/\b(city cent(er|re)|downtown|centro|centre[ -]ville|ben yehuda|jaffa st)\b|مركز المدينة|وسط البلد/g,' מרכז העיר '],[/\bnach?laot\b|نحلاؤوت/g,' נחלאות '],[/\brehavia|talbiy?e?h?\b|رحافيا|الطالبية/g,' רחביה '],[/\btalpiot\b|تلبيوت/g,' תלפיות '],[/\bgerman colony|colonia alemana|colonie allemande|emek refaim\b|الحي الألماني|الكولونية الألمانية/g,' המושבה '],[/\bbaka\b|البقعة/g,' בקעה '],[/\bhebron road\b|طريق الخليل/g,' דרך חברון '],[/\bein kare[mn]\b|عين كارم/g,' עין כרם '],[/\bold city|ciudad vieja|vieille ville\b|البلدة القديمة/g,' העיר העתיקה '],[/\bkiryat yovel\b|كريات يوفال/g,' קריית יובל '],[/\bmamill?a\b|ماميلا/g,' ממילא ']];
+function toHe(raw){var s=' '+String(raw||'').toLowerCase().replace(/[’']/g,"'")+' ';QMAP.forEach(function(m){s=s.replace(m[0],m[1])});return s}
+var DAYN=['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'];
+function jnow(d){var f=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23',weekday:'short'}).formatToParts(d||new Date());var g=function(x){return(f.find(function(p){return p.type===x})||{}).value};
+ return{ymd:g('year')+'-'+g('month')+'-'+g('day'),dow:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),min:(+g('hour'))*60+(+g('minute'))}}
+function addDays(ymd,n){var p=ymd.split('-').map(Number),d=new Date(Date.UTC(p[0],p[1]-1,p[2]+n));return d.toISOString().slice(0,10)}
+function dowOf(ymd){var p=ymd.split('-').map(Number);return new Date(Date.UTC(p[0],p[1]-1,p[2])).getUTCDay()}
+function fmtD(ymd){var p=ymd.split('-');return (+p[2])+'.'+(+p[1])}
+function tm(x){if(x==null)return null;var p=String(x).split(':');return(+p[0])*60+(+(p[1]||0))}
+var place={};V.forEach(function(v){place[norm(v[0])]=v});
+function findPlace(name){var n=norm(name);if(place[n])return place[n];for(var k in place){if(k.length>2&&(n.indexOf(k)>-1||k.indexOf(n)>-1))return place[k]}return null}
+function area(name){var p=findPlace(name);return p?p[3]:''}
+var AREAS=[['מרכז העיר',/מרכז העיר|מרכז|בן יהודה|יפו/],['מחנה יהודה',/מחנה יהודה|השוק|שוק/],['נחלאות',/נחלאות/],['רחביה',/רחביה|טלביה/],['תלפיות',/תלפיות/],['המושבה הגרמנית',/המושבה|עמק רפאים/],['בקעה',/בקעה/],['דרך חברון',/דרך חברון/],['עין כרם',/עין כרם/],['העיר העתיקה',/העיר העתיקה|עיר העתיקה/],['קריית יובל',/קריית יובל|קרית יובל/],['ממילא',/ממילא/]];
+function areaQ(q){for(var i=0;i<AREAS.length;i++)if(AREAS[i][1].test(q))return AREAS[i][0];return null}
+function inArea(a,want){if(!want)return true;a=a||'';return a.indexOf(want)>-1||(want==='רחביה'&&/טלביה|רחביה/.test(a))||(want==='נחלאות'&&/נחלאות/.test(a))}
+function dateQ(q,n){
+ if(/סילבסטר|new year|ניו ?יי?ר|נובי|ny|31 ?12|31\/12|ערב השנה|שנה החדשה|שנה אזרחית/.test(q))return{d:['2026-12-31'],ny:1};
+ if(/מחרתיים/.test(q))return{d:[addDays(n.ymd,2)]};
+ if(/(^| )מחר( |$)/.test(q))return{d:[addDays(n.ymd,1)]};
+ if(/סופש|סוף ה?שבוע|סופ"ש/.test(q)){var o=[];for(var i=0;i<7;i++){var y=addDays(n.ymd,i),w=dowOf(y);if(w===4||w===5||w===6)o.push(y);if(w===6)break}return{d:o,lbl:'weekend'}}
+ var m=q.match(/(^| )(\d{1,2})[\.\/](\d{1,2})( |$)/);if(m){var y2=(+m[3]<n.ymd.slice(5,7)*1-2?'2027':n.ymd.slice(0,4));return{d:[y2+'-'+('0'+m[3]).slice(-2)+'-'+('0'+m[2]).slice(-2)]}}
+ for(var j=0;j<7;j++){var re=new RegExp('(^| )(ב?יום )?(ב)?'+DAYN[j]+'( הקרוב| הזה|$| )');if((j!==1||/יום שני|ביום שני|בשני /.test(q+' '))&&re.test(q)){for(var k=0;k<7;k++){var yy=addDays(n.ymd,k);if(dowOf(yy)===j)return{d:[yy]}}}}
+ if(/השבוע/.test(q)){var o2=[];for(var x=0;x<7;x++)o2.push(addDays(n.ymd,x));return{d:o2,lbl:'week'}}
+ return null}
+var CATS=[['לרקוד',/לרקוד|ריקוד|לרקד|דאנס|טכנו|טראנס/],['הופעה',/הופעה|הופעות|מופע|להקה|מוזיקה|לייב|live|קונצרט/],['סטנדאפ',/סטנדאפ|סטנד אפ|לצחוק|קומדיה|מצחיק/],['ג׳אז',/גאז|jazz/],['קריוקי',/קריוקי|לזייף/],['שירה',/שירה|ספוקן|משורר/],['סדנה',/סדנה|סדנת|ליצור/],['סיור',/סיור|לשוטט/],['הרצאה',/הרצאה|לחשוב|דיבייט/]];
+var CATN={'לרקוד':['Dance','Bailar','Danser','رقص'],'הופעה':['Live show','Concierto','Concert','عرض حي'],'סטנדאפ':['Stand-up','Stand-up','Stand-up','ستاند أب'],'ג׳אז':['Jazz','Jazz','Jazz','جاز'],'קריוקי':['Karaoke','Karaoke','Karaoké','كاريوكي'],'שירה':['Poetry','Poesía','Poésie','شعر'],'סדנה':['Workshop','Taller','Atelier','ورشة'],'סיור':['Tour','Visita','Balade','جولة'],'הרצאה':['Talk','Charla','Conférence','محاضرة']};
+function catName(c){var l=LG();return l==='he'?c:(CATN[c]||[c,c,c,c])[LI[l]-1]}
+function catQ(q){for(var i=0;i<CATS.length;i++)if(CATS[i][1].test(q))return CATS[i];return null}
+function evMatch(e,c){if(!c)return true;var s=norm(e[1]+' '+(e[3]||''));return c[1].test(s)||s.indexOf(norm(c[0]))>-1}
+function isFree(e){return /שושנה/.test(e[0])||e[4]==='כניסה חופשית'||/כניסה חופשית|הכניסה חופשית|כניסה חינם|בחינם/.test(e[1])}
+function evLine(e,d,showD){var a=area(e[0]),bits=[];if(showD)bits.push(fmtD(d));if(e[5])bits.push(t('from',e[5]));if(a)bits.push(tra(a));if(isFree(e))bits.push(t('free'));else if(e[4]==='בתשלום')bits.push(t('paid'));else if(e[4])bits.push(tra(e[4]));else bits.push(t('unk'));
+ return '<li><a href="'+esc(e[2])+'" target="_blank" rel="noopener">'+esc(e[0])+'</a>: '+esc(e[1])+(bits.length?' <span class="s">('+esc(bits.join(' · '))+')</span>':'')+'</li>'}
+var OWNRE=/^<li>(<a [^>]*>|<b>)(שושנה|ברוך)/;
+function own(items){var O=[],R=[],keep={};items.forEach(function(it,i){if(OWNRE.test(it)){if(i<3)keep[i]=it;else O.push(it)}else R.push(it)});if(!O.length)return items;var out=[],slots=[1,2,0].filter(function(p){return !(p in keep)}),fixed={};for(var k in keep)fixed[k]=keep[k];O.forEach(function(it){var p=slots.shift();if(p==null)p=Object.keys(fixed).length;while(p in fixed)p++;fixed[p]=it});var n=items.length,ri=0;for(var i=0;i<n;i++)out.push(i in fixed?fixed[i]:R[ri++]);return out.filter(function(x){return x!=null})}
+function list(items,max,more){items=own(items);var o='<ul>'+items.slice(0,max).join('')+'</ul>';if(items.length>max)o+='<span class="s">'+t('more',items.length-max,more||'')+'</span>';return o}
+function hhOn(h,n){return(h.w||[]).some(function(w){var days=w[0];if(days&&days.indexOf(n.dow)<0)return false;var s=w[1]==null?0:tm(w[1]),e=w[2]==null?1440:tm(w[2]);return n.min>=s&&n.min<e})}
+function hhLater(h,n){return(h.w||[]).some(function(w){var days=w[0];if(days&&days.indexOf(n.dow)<0)return false;return w[1]!=null&&tm(w[1])>n.min})}
+function hhLine(k,h){var a=h.a||area(k);return '<li><b>'+esc(k)+'</b>: '+esc(h.d)+' <span class="s">('+esc(tra(h.t))+(a?' · '+esc(tra(a)):'')+')</span></li>'}
+function pLink(name,url){return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(name)+'</a>':'<b>'+esc(name)+'</b>'}
+function ar(a){return a?t('inArea',esc(tra(a))):''}
+var fi=Math.floor(Math.random()*FUN.length);
+function note(){return LG()==='he'?'':'<br><span class="s">'+t('dataNote')+'</span>'}
+function fallback(){var f=FUN[fi++%FUN.length][LI[LG()]];return f+'<br>'+t('help',t('helpEx'))+'<br><span class="s">'+t('miss')+'</span>'}
+function answer(raw){var q=norm(LG()==='he'&&/[\u0590-\u05FF]/.test(raw)?raw:toHe(raw)),n=jnow();if(!q)return fallback();
+ if(/^(היי|הי|שלום|אהלן|הלו|יו|מה נשמע|מה המצב|ערב טוב|בוקר טוב|היי מה נשמע|שלום מה נשמע)$/.test(q))return t('hi');
+ if(/^(תודה|תנקס|thanks|אחלה|מעולה|יופי|סבבה)/.test(q))return t('thx');
+ if(/כשר/.test(q))return t('kos');
+ if(/לפרסם|פרסום|להוסיף אירוע|יש לי אירוע|לשלוח אירוע|איך מפרסמים/.test(q))return t('pub');
+ if(/מי אתם|מה זה המדריך|מי זה המדריך|מי עומד/.test(q))return t('who');
+ if(/וואטסאפ|ווטסאפ|קהילה|קבוצה/.test(q))return t('wa');
+ var aq=areaQ(q),cq=catQ(q),dq=dateQ(q,n),free=/חינם|בחינם|חופשי|חופשית|בלי כסף|לא עולה/.test(q);
+ if(/האפי|הפי|happy|1\+1|אחד פלוס אחד|מבצע/.test(q)){var on=[],later=[];for(var k in H){var h=H[k];if(!inArea(h.a||area(k),aq))continue;if(hhOn(h,n))on.push(hhLine(k,h));else if(hhLater(h,n))later.push(hhLine(k,h))}
+  var o='';if(on.length)o+=t('hhNow',ar(aq))+list(on,6,t('places'));if(later.length)o+=(on.length?'<br>':'')+t('hhLater')+list(later,4,t('places'));
+  if(!o)o=t('hhNone',ar(aq));return o+'<br><span class="s">'+t('hhNote')+'</span>'+note()}
+ var names=[];V.forEach(function(v){names.push([v[0],'v',v])});F.forEach(function(f){names.push([f[0],'f',f])});L.forEach(function(l){names.push([l[0],'l',l])});for(var hk in H)names.push([hk,'h',H[hk]]);
+ var rq=norm(raw),best=null;names.forEach(function(x){var k=norm(x[0]);if(k.length>2&&(q.indexOf(k)>-1||rq.indexOf(k)>-1)&&(!best||k.length>norm(best[0]).length))best=x});
+ if(best&&!dq&&!cq){var nm=best[0],o2='',v=findPlace(nm),hh=H[nm];
+  if(best[1]==='f'){var f=best[2];o2=pLink(f[0],f[4])+': '+esc(tra(f[1]))+', '+esc(f[2])+' ('+esc(tra(f[3]))+')'+(f[8]?'<br>'+t('price')+': '+esc(f[8]):'')+(f[9]?'<br>'+t('ghours')+': '+esc(f[9]):'')}
+  else if(best[1]==='l'){var l=best[2];o2='<b>'+esc(l[0])+'</b>, '+esc(l[2])+'<br>'+esc((l[3]||[]).join(' · '))+'<br>'+esc(l[4]||'')}
+  else if(v){o2=pLink(v[0],v[4])+': '+esc(tra(v[1]))+', '+esc(v[2])+' ('+esc(tra(v[3]))+')'}else o2='<b>'+esc(nm)+'</b>';
+  if(!hh){for(var hk2 in H)if(norm(hk2)===norm(nm))hh=H[hk2]}
+  if(hh)o2+='<br>'+t('hh')+': '+esc(hh.d)+' <span class="s">('+esc(tra(hh.t))+')</span>';
+  if(CH[nm])o2+='<br>'+t('hours')+': '+esc(CH[nm]);
+  var up=[];Object.keys(E).sort().forEach(function(d){if(d<n.ymd)return;(E[d]||[]).forEach(function(e){if(norm(e[0]).indexOf(norm(nm))>-1||norm(nm).indexOf(norm(e[0]))>-1)up.push(evLine(e,d,1))})});
+  if(up.length)o2+='<br>'+t('upcoming')+list(up,4,t('events'));return o2+note()}
+ if(dq||cq||free&&!/לאכול|קפה/.test(q)||/אירוע|מסיב|מה יש|מה קורה|מה עושים|לאן לצאת|איפה יוצאים|הערב|הלילה|היום|לצאת|הופע|סטנדאפ|לרקוד/.test(q)){
+  var days=dq?dq.d:[n.ymd],items=[];days.forEach(function(d){(E[d]||[]).forEach(function(e){if(!evMatch(e,cq))return;if(free&&!isFree(e))return;if(!inArea(area(e[0]),aq))return;items.push(evLine(e,d,days.length>1))})});
+  var when=dq&&dq.ny?t('onDate','31.12'):dq&&dq.lbl?t(dq.lbl):days[0]===n.ymd?t('today'):days[0]===addDays(n.ymd,1)?t('tomorrow'):t('onDate',fmtD(days[0]));
+  var bits=[];if(cq)bits.push(catName(cq[0]));if(free)bits.push(t('freeW'));if(aq)bits.push(t('inArea',tra(aq)).trim());var what=bits.join(', ');
+  if(!items.length)return t('notFound',what?esc(what):t('evW'),esc(when))+(dq&&dq.ny?'<br><a href="'+NY+'">'+t('nyAll')+'</a>':'');
+  return t('found',esc(when),what?' ('+esc(what)+')':'')+list(items,7,t('restEv'))+(dq&&dq.ny?'<a href="'+NY+'">'+t('nyAll')+' ←</a>':'')+note()}
+ if(/ללמוד|לימוד|לעבוד|לפטופ|מחשב|שקט|wifi|וויפי/.test(q)){var it=L.filter(function(l){return inArea(l[2]+' '+(l[1]||''),aq)||!aq}).map(function(l){return '<li><b>'+esc(l[0])+'</b>: '+esc(l[2])+(l[4]?' <span class="s">('+esc(tra(l[4]))+')</span>':'')+'</li>'});
+  return it.length?t('study')+list(it,6,t('places'))+note():fallback()}
+ if(/קפה|קפוצינו|הפוך|אספרסו|בית קפה/.test(q)){var it2=CF.filter(function(c){return inArea(area(c),aq)}).map(function(c){var v=findPlace(c);return '<li>'+pLink(c,v&&v[4])+(v?' <span class="s">('+esc(v[2]+' · '+tra(v[3]))+')</span>':'')+(CH[c]?'<br><span class="s">'+esc(CH[c])+'</span>':'')+'</li>'});
+  return it2.length?t('cafesWe',ar(aq))+list(it2,6,t('cafes'))+note():t('noCafe')}
+ if(/לאכול|אוכל|מסעד|רעב|ארוחה|חומוס|סושי|פיצה|המבורגר|טבעוני|צמחוני|גרוזיני|אסיאתי|תימני|מקסיקני|איטלקי|הודי|שווארמה|פלאפל/.test(q)){var ty=null;['חומוס','סושי','פיצה','גרוזיני','אסיאתי','תימני','מקסיקני','איטלקי','הודי','צמחוני','טבעוני','לבנוני','ים תיכוני','מזרח תיכוני','ישראלי','גורמה'].forEach(function(x){if(q.indexOf(norm(x))>-1)ty=x});
+  var cheap=/זול|תקציב|לא יקר/.test(q),it3=F.filter(function(f){return inArea(f[3],aq)&&(!ty||norm(f[1]+' '+f[0]).indexOf(norm(ty))>-1)&&(!cheap||/^(0|50)/.test(f[8]||''))}).map(function(f){return '<li>'+pLink(f[0],f[4])+': '+esc(tra(f[1]))+' <span class="s">('+esc(tra(f[3])+(f[8]?' · '+f[8]:''))+')</span></li>'});
+  return it3.length?t('eatWhere',ar(aq),ty?' ('+esc(tra(ty))+')':'')+list(it3,6,t('places'))+note():t('noFood')}
+ if(/בר|ברים|פאב|לשתות|בירה|יין|קוקטייל|וויסקי|שתייה/.test(q)){var it4=V.filter(function(v){return /בר|פאב/.test(v[1])&&inArea(v[3],aq)}).map(function(v){var h=H[v[0]];return '<li>'+pLink(v[0],v[4])+' <span class="s">('+esc(v[2]+' · '+tra(v[3]))+')</span>'+(h?'<br><span class="s">'+t('hh')+': '+esc(h.d+' · '+tra(h.t))+'</span>':'')+'</li>'});
+  return it4.length?t('barsIn',ar(aq))+list(it4,6,t('barsMore'))+note():t('noBar')}
+ return fallback()}
+function add(html,who){var d=document.createElement('div');d.className='m '+who;if(who==='u'){d.textContent=html;d.setAttribute('data-i18n-skip','')}else{d.innerHTML=html.replace(/(\d{1,2}:\d{2})\s*[–-]\s*(\d{1,2}:\d{2})/g,'<bdi dir="ltr">$1–$2</bdi>');if(LG()!=='he')d.setAttribute('data-i18n-skip','')}msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight}
+function ask(x){x=String(x||'').trim().slice(0,200);if(!x)return;add(x,'u');var a;try{a=answer(x)}catch(_){a=fallback()}setTimeout(function(){add(a,'b')},250);try{if(window.umami)umami.track('שאל את המדריך - שאלה',{lang:LG()})}catch(_){}}
+var SUG=['מה קורה הערב?','האפי אוור עכשיו','מסיבות 31.12','מה יש בחינם הערב?','בית קפה לעבוד ממנו','איפה אוכלים במחנה יהודה?','סטנדאפ השבוע'];
+/* הצ'יפ מוצג בשפת הממשק, השאלה שנשלחת היא הנוסח העברי שהמנוע מבין */
+SUG.forEach(function(s){var b=document.createElement('button');b.type='button';b.textContent=s;b.addEventListener('click',function(){var shown=b.textContent;add(shown,'u');var a;try{a=answer(s)}catch(_){a=fallback()}setTimeout(function(){add(a,'b')},250)});chips.appendChild(b)});
+var started=false;
+function open(){pan.hidden=false;btn.hidden=true;if(!started){started=true;add(t('intro'),'b')}inp.focus()}
+function close(){pan.hidden=true;btn.hidden=false;btn.focus()}
+btn.addEventListener('click',open);$('askc').addEventListener('click',close);
+pan.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+form.addEventListener('submit',function(e){e.preventDefault();var x=inp.value;inp.value='';ask(x)});
+}catch(_){}})();
+</script>
+<div id="a2hs" class="a2hs" role="dialog" aria-modal="true" aria-labelledby="a2t" aria-describedby="a2s" hidden>
+ <div class="a2c">
+  <span class="a2r" aria-hidden="true"></span><img class="a2l" src="/logo.png" alt="" width="150" height="151">
+  <div class="a2b">
+   <h2 id="a2t">המדריך כמו אפליקציה על המסך בנייד</h2>
+   <ol id="a2s" data-i18n-skip></ol>
+   <button type="button" id="a2i" class="a2p" hidden data-umami-event="מסך הבית - התקנה">הוספה למסך הבית</button>
+   <button type="button" id="a2x" class="a2n" data-umami-event="מסך הבית - לא עכשיו">לא עכשיו</button>
+  </div>
+ </div>
+</div>
+<style>
+.a2hs{position:fixed;inset:0;z-index:999;display:flex;align-items:flex-end;justify-content:center;padding:16px 16px calc(16px + env(safe-area-inset-bottom));background:rgba(5,10,22,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.a2hs[hidden]{display:none}
+.a2c{position:relative;width:min(380px,100%);padding-top:122px;animation:a2in .45s cubic-bezier(.2,.8,.2,1)}
+.a2l{position:absolute;z-index:2;top:0;left:50%;transform:translateX(-50%);width:150px;height:auto}
+.a2r{position:absolute;z-index:1;top:-4px;left:50%;transform:translateX(-50%);width:136px;height:136px;border-radius:50%;background:#F6EEE2;box-shadow:0 0 0 3px #111,0 12px 30px rgba(0,0,0,.5)}
+.a2b{background:#111;color:#F6EEE2;border:3px solid #F6EEE2;outline:3px solid #111;border-radius:6px;padding:44px 20px 18px;text-align:right;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.a2b h2{margin:0 0 6px;font:800 1.32rem/1.2 'Heebo',system-ui,sans-serif;letter-spacing:-.01em;text-align:center}
+.a2b p{margin:0 0 12px;font:400 .98rem/1.5 'Heebo',system-ui,sans-serif;color:#D9D2C6;text-align:center}
+.a2b ol{margin:0 0 14px;padding:12px 30px 12px 12px;border:1px dashed rgba(246,238,226,.35);border-radius:4px;font:500 .95rem/1.6 'Heebo',system-ui,sans-serif}
+.a2b ol:empty{display:none}
+.a2b li{margin:2px 0}
+.a2b kbd{display:inline-block;min-width:1.4em;padding:0 .35em;border:1px solid rgba(246,238,226,.6);border-radius:4px;font:inherit;text-align:center}
+.a2b button[hidden]{display:none}
+.a2b button{display:block;width:100%;min-height:46px;border-radius:4px;font:700 1rem 'Heebo',system-ui,sans-serif;cursor:pointer}
+.a2p{background:#F6EEE2;color:#111;border:0;margin-bottom:8px}
+.a2n{background:transparent;color:#F6EEE2;border:1px solid rgba(246,238,226,.4)}
+.a2b button:focus-visible{outline:3px solid #FFB36B;outline-offset:2px}
+@keyframes a2in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.a2c{animation:none}}
+</style>
+<script>
+(function(){try{
+ var ua=navigator.userAgent||'',KEY='a2hs_seen',D=14*864e5;
+ var ios=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),and=/Android/i.test(ua);
+ var inapp=/Instagram|FBAN|FBAV|FB_IAB|FBIOS|Line\//i.test(ua);
+ var standalone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
+ if(standalone||!(ios||and))return;
+ var seen=0;try{seen=+localStorage.getItem(KEY)||0}catch(_){}
+ if(Date.now()-seen<D)return;
+ var dlg=document.getElementById('a2hs'),ol=document.getElementById('a2s'),bi=document.getElementById('a2i'),bx=document.getElementById('a2x'),evt=null,last=null;
+ addEventListener('beforeinstallprompt',function(e){e.preventDefault();evt=e;if(!dlg.hidden)fill()});
+ function li(h){var x=document.createElement('li');x.innerHTML=h;ol.appendChild(x)}
+ var ST={he:{a1:'לחצו על <kbd>⋯</kbd> בפינה ובחרו <b>״פתיחה בדפדפן החיצוני״</b>',a2:'לחצו על <kbd>⋮</kbd> בפינה ובחרו <b>״פתיחה ב־Chrome״</b>',a3:'בדפדפן שנפתח, החלון הזה יופיע שוב עם ההוראות להוספה',i1:'לחצו על כפתור השיתוף <kbd>⬆︎</kbd> בסרגל הדפדפן',i2:'גללו ובחרו <b>״הוספה למסך הבית״</b>',i3:'לחצו <b>״הוספה״</b>, וזהו',d1:'לחצו על <kbd>⋮</kbd> בפינת הדפדפן',d2:'בחרו <b>״הוספה למסך הבית״</b> או <b>״התקנת אפליקציה״</b>'},
+ en:{a1:'Tap <kbd>⋯</kbd> in the corner and choose <b>“Open in external browser”</b>',a2:'Tap <kbd>⋮</kbd> in the corner and choose <b>“Open in Chrome”</b>',a3:'In the browser that opens, this window will appear again with the steps',i1:'Tap the share button <kbd>⬆︎</kbd> in the browser bar',i2:'Scroll down and choose <b>“Add to Home Screen”</b>',i3:'Tap <b>“Add”</b> — done',d1:'Tap <kbd>⋮</kbd> in the browser corner',d2:'Choose <b>“Add to Home screen”</b> or <b>“Install app”</b>'},
+ es:{a1:'Toca <kbd>⋯</kbd> en la esquina y elige <b>«Abrir en el navegador»</b>',a2:'Toca <kbd>⋮</kbd> en la esquina y elige <b>«Abrir en Chrome»</b>',a3:'En el navegador que se abre, esta ventana volverá a aparecer con los pasos',i1:'Toca el botón de compartir <kbd>⬆︎</kbd> en la barra del navegador',i2:'Desliza y elige <b>«Añadir a pantalla de inicio»</b>',i3:'Toca <b>«Añadir»</b>, y listo',d1:'Toca <kbd>⋮</kbd> en la esquina del navegador',d2:'Elige <b>«Añadir a pantalla de inicio»</b> o <b>«Instalar aplicación»</b>'},
+ fr:{a1:'Touchez <kbd>⋯</kbd> dans le coin et choisissez <b>« Ouvrir dans le navigateur »</b>',a2:'Touchez <kbd>⋮</kbd> dans le coin et choisissez <b>« Ouvrir dans Chrome »</b>',a3:'Dans le navigateur qui s\'ouvre, cette fenêtre réapparaîtra avec les étapes',i1:'Touchez le bouton de partage <kbd>⬆︎</kbd> dans la barre du navigateur',i2:'Faites défiler et choisissez <b>« Sur l\'écran d\'accueil »</b>',i3:'Touchez <b>« Ajouter »</b>, c\'est tout',d1:'Touchez <kbd>⋮</kbd> dans le coin du navigateur',d2:'Choisissez <b>« Ajouter à l\'écran d\'accueil »</b> ou <b>« Installer l\'application »</b>'},
+ ar:{a1:'اضغطوا على <kbd>⋯</kbd> في الزاوية واختاروا <b>„فتح في المتصفح الخارجي“</b>',a2:'اضغطوا على <kbd>⋮</kbd> في الزاوية واختاروا <b>„فتح في Chrome“</b>',a3:'في المتصفح الذي سيفتح، ستظهر هذه النافذة مجددًا مع الخطوات',i1:'اضغطوا على زر المشاركة <kbd>⬆︎</kbd> في شريط المتصفح',i2:'مرّروا واختاروا <b>„إضافة إلى الشاشة الرئيسية“</b>',i3:'اضغطوا <b>„إضافة“</b>، وهذا كل شيء',d1:'اضغطوا على <kbd>⋮</kbd> في زاوية المتصفح',d2:'اختاروا <b>„إضافة إلى الشاشة الرئيسية“</b> أو <b>„تثبيت التطبيق“</b>'}};
+ function S(k){var l=(window.__i18n&&__i18n.get())||'he';return (ST[l]||ST.he)[k]}
+ function fill(){ol.innerHTML='';bi.hidden=true;
+  if(inapp){li(S(ios?'a1':'a2'));li(S('a3'));return}
+  if(ios){li(S('i1'));li(S('i2'));li(S('i3'));return}
+  if(evt){bi.hidden=false;return}
+  li(S('d1'));li(S('d2'))}
+ function close(){dlg.hidden=true;try{localStorage.setItem(KEY,Date.now())}catch(_){}if(last&&last.focus)last.focus()}
+ bx.addEventListener('click',close);
+ dlg.addEventListener('click',function(e){if(e.target===dlg)close()});
+ addEventListener('keydown',function(e){if(!dlg.hidden&&e.key==='Escape')close()});
+ bi.addEventListener('click',function(){if(!evt)return;evt.prompt();evt.userChoice.then(function(){evt=null;close()})});
+ addEventListener('appinstalled',close);
+ setTimeout(function(){if(document.hidden)return;last=document.activeElement;fill();dlg.hidden=false;(bi.hidden?bx:bi).focus()},60000); /* 26.12: לבקשת חגי - אחרי דקה */
+}catch(_){}})();
+</script>
+<script>/* המדריך לירושלמי - מילון תרגום. מפתח = הטקסט בעברית, מספרים מוחלפים ב־{0},{1}. ערך = [en, es, fr, ar] */
+var I18N_T={
+"פרסום במדריך · בחינם":["List with the Guide · free","Publica en el Guía · gratis","Publier dans le Guide · gratuit","النشر في الدليل · مجانًا"],
+"יש לכם":["Got an","¿Tienes un","Vous avez un","عندكم"],
+"אירוע?":["event?","evento?","événement ?","فعالية؟"],
+"שמח לעזור לסצנת התרבות בעיר, וכדי שזה יקרה צריך קצת סדר. מלאו את הפרטים והאירוע ייכנס לרשימות של המדריך.":["Happy to help the city's culture scene — and for that we need a bit of order. Fill in the details and your event goes into the Guide's listings.","Encantados de ayudar a la escena cultural de la ciudad, y para eso hace falta un poco de orden. Completa los datos y tu evento entrará en las listas del Guía.","Ravi d'aider la scène culturelle de la ville, et pour ça il faut un peu d'ordre. Remplissez les détails et votre événement entrera dans les listes du Guide.","يسعدنا دعم المشهد الثقافي في المدينة، ولذلك نحتاج بعض الترتيب. املؤوا التفاصيل وستدخل فعاليتكم إلى قوائم الدليل."],
+"בוואטסאפ":["on WhatsApp","en WhatsApp","sur WhatsApp","على واتساب"],
+"למי זה מתאים":["Who it's for","Para quién es","Pour qui","لمن"],
+"אירועי תרבות לגילאי {0}+.":["Cultural events for ages {0}+.","Eventos culturales para mayores de {0}.","Événements culturels {0}+.","فعاليات ثقافية لسن {0}+."],
+"מתי לשלוח":["When to send","Cuándo enviarlo","Quand l'envoyer","متى ترسلون"],
+"עד יום חמישי שלפני האירוע: נכנסים לפוסט השבועי (שבת/ראשון, בפייסבוק ובוואטסאפ). עד יומיים לפני: נכנסים לעדכון של יום לפני האירוע ושל יום האירוע. לא הספקתם? שלחו בכל זאת, אולי עוד נספיק.":["By the Thursday before the event: you're in the weekly post (Saturday/Sunday, on Facebook and WhatsApp). Up to two days before: you're in the day-before and day-of updates. Missed it? Send anyway — we might still make it.","Hasta el jueves anterior al evento: entras en la publicación semanal (sábado/domingo, en Facebook y WhatsApp). Hasta dos días antes: entras en las actualizaciones del día anterior y del mismo día. ¿Llegas tarde? Envíalo igual, quizá lleguemos.","Jusqu'au jeudi précédant l'événement : vous êtes dans le post hebdomadaire (samedi/dimanche, sur Facebook et WhatsApp). Jusqu'à deux jours avant : dans les mises à jour de la veille et du jour J. En retard ? Envoyez quand même, on y arrivera peut-être.","حتى الخميس الذي يسبق الفعالية: تدخلون في المنشور الأسبوعي (السبت/الأحد على فيسبوك وواتساب). حتى يومين قبلها: في تحديث اليوم السابق ويوم الفعالية. تأخرتم؟ أرسلوا على أي حال، ربما نلحق."],
+"מה מתפרסם":["What gets published","Qué se publica","Ce qui est publié","ماذا يُنشر"],
+"כותרת של עד {0} מילים, מילה במילה, ולינק לפרטים המלאים. ככה מי שמתעניין נכנס ללינק שלכם, ואתם אחראים על המידע. שימו לב לשגיאות כתיב.":["A title of up to {0} words, word for word, plus a link to the full details. That way anyone interested clicks through to your link, and you're responsible for the information. Watch out for typos.","Un título de hasta {0} palabras, tal cual, y un enlace con todos los detalles. Así quien se interese entra en tu enlace, y tú eres responsable de la información. Cuidado con las faltas.","Un titre de {0} mots maximum, mot pour mot, et un lien vers les détails complets. Ainsi les intéressés vont sur votre lien, et vous êtes responsables des informations. Attention aux fautes.","عنوان حتى {0} كلمات، حرفيًا، ورابط للتفاصيل الكاملة. هكذا يدخل المهتمون إلى رابطكم، وأنتم المسؤولون عن المعلومات. انتبهوا للأخطاء الإملائية."],
+"רוצים פרסום ממוקד לאירוע?":["Want targeted promotion for your event?","¿Quieres promoción dirigida para tu evento?","Envie d'une promotion ciblée ?","تريدون ترويجًا موجّهًا لفعاليتكم؟"],
+"דברו איתנו":["Talk to us","Habla con nosotros","Parlez-nous","تحدّثوا معنا"],
+", זה שירות בתשלום.":[" — it's a paid service.",", es un servicio de pago.",", c'est un service payant.","، هذه خدمة مدفوعة."],
+"טופס שליחת אירוע":["Event submission form","Formulario de envío de eventos","Formulaire d'envoi d'événement","نموذج إرسال فعالية"],
+"כותרת האירוע":["Event title","Título del evento","Titre de l'événement","عنوان الفعالية"],
+"מה שתכתבו פה יועתק מילה במילה. עד {0} מילים, שיגרו את הקהל ויסבירו מה קורה. לדוגמה: קריוקי עם אורחים מיוחדים, באות | שותות | מתבזות. הכניסה חופשית.":["What you write here is copied word for word. Up to {0} words that tease the audience and explain what's happening. For example: Karaoke with special guests, come | drink | embarrass yourselves. Free entry.","Lo que escribas aquí se copia tal cual. Hasta {0} palabras que despierten interés y expliquen qué pasa. Por ejemplo: Karaoke con invitados especiales, ven | bebe | haz el ridículo. Entrada libre.","Ce que vous écrivez ici est copié mot pour mot. {0} mots maximum, qui donnent envie et expliquent ce qui se passe. Par exemple : Karaoké avec invités spéciaux, venez | buvez | lâchez-vous. Entrée libre.","ما تكتبونه هنا يُنسخ حرفيًا. حتى {0} كلمات تشوّق الجمهور وتشرح ما يحدث. مثلًا: كاريوكي مع ضيوف مميزين، تعالوا | اشربوا | انطلقوا. الدخول مجاني."],
+"שם בית העסק":["Venue name","Nombre del local","Nom du lieu","اسم المكان"],
+"לינק למידע נוסף":["Link to more info","Enlace con más información","Lien vers plus d'infos","رابط لمزيد من المعلومات"],
+"כל לינק שמוביל למידע על האירוע ומתעדכן אם יש שינויים (אינסטגרם, פייסבוק, כרטיסים, אתר).":["Any link with information about the event that's updated if anything changes (Instagram, Facebook, tickets, website).","Cualquier enlace con información del evento que se actualice si hay cambios (Instagram, Facebook, entradas, web).","Tout lien d'information sur l'événement, mis à jour en cas de changement (Instagram, Facebook, billetterie, site).","أي رابط فيه معلومات عن الفعالية ويُحدَّث عند التغييرات (إنستغرام، فيسبوك، تذاكر، موقع)."],
+"תאריך האירוע":["Event date","Fecha del evento","Date de l'événement","تاريخ الفعالية"],
+"כניסה לאירוע":["Entry","Entrada","Entrée","الدخول"],
+"מה עושים באירוע?":["What happens at the event?","¿Qué se hace en el evento?","Qu'est-ce qu'on y fait ?","ماذا يحدث في الفعالية؟"],
+"(אפשר לסמן כמה)":["(choose any)","(puedes marcar varias)","(plusieurs choix possibles)","(يمكن اختيار أكثر من واحد)"],
+"לראות הופעה":["See a show","Ver un concierto","Voir un concert","مشاهدة عرض"],
+"אחר":["Other","Otro","Autre","أخرى"],
+"מה עוד?":["What else?","¿Qué más?","Quoi d'autre ?","ماذا أيضًا؟"],
+"שליחת האירוע":["Send the event","Enviar el evento","Envoyer l'événement","إرسال الفعالية"],
+"קיבלנו! 🎉":["Got it! 🎉","¡Recibido! 🎉","Bien reçu ! 🎉","وصلتنا! 🎉"],
+"האירוע הגיע למדריך. אחרי בדיקה הוא ייכנס לרשימות ולעדכונים לפי לוח הזמנים שלמעלה.":["Your event reached the Guide. After a check it will go into the listings and updates, following the schedule above.","Tu evento ha llegado al Guía. Tras revisarlo entrará en las listas y novedades según el calendario de arriba.","Votre événement est arrivé au Guide. Après vérification, il entrera dans les listes et mises à jour selon le calendrier ci-dessus.","وصلت الفعالية إلى الدليل. بعد المراجعة ستدخل القوائم والتحديثات حسب المواعيد أعلاه."],
+"שליחת אירוע נוסף":["Send another event","Enviar otro evento","Envoyer un autre événement","إرسال فعالية أخرى"],
+"לאתר המדריך":["The Guide's website","Web del Guía","Site du Guide","موقع الدليل"],
+"המדריך לירושלמי · אל תכתבו בטופס מספרי טלפון או כתובות מייל פרטיים.":["The Jerusalemite's Guide · Please don't write private phone numbers or emails in the form.","La Guía del Jerosolimitano · No escribas teléfonos ni correos personales en el formulario.","Le Guide du Hiérosolymitain · N'indiquez pas de téléphone ni d'e-mail personnels dans le formulaire.","دليل المقدسي · لا تكتبوا أرقام هواتف أو عناوين بريد خاصة في النموذج."],
+"{0} מילים":["{0} words","{0} palabras","{0} mots","{0} كلمات"],
+"מעל {0} מילים":["over {0} words","más de {0} palabras","plus de {0} mots","أكثر من {0} كلمات"],
+"כתבו כותרת לאירוע.":["Write a title for the event.","Escribe un título para el evento.","Écrivez un titre pour l'événement.","اكتبوا عنوانًا للفعالية."],
+"כתבו את שם בית העסק.":["Write the venue name.","Escribe el nombre del local.","Indiquez le nom du lieu.","اكتبوا اسم المكان."],
+"הדביקו לינק מלא למידע על האירוע.":["Paste a full link with info about the event.","Pega un enlace completo con información del evento.","Collez un lien complet vers les infos de l'événement.","الصقوا رابطًا كاملًا لمعلومات الفعالية."],
+"בחרו את תאריך האירוע.":["Choose the event date.","Elige la fecha del evento.","Choisissez la date de l'événement.","اختاروا تاريخ الفعالية."],
+"בחרו אם הכניסה חופשית או בתשלום.":["Choose whether entry is free or paid.","Elige si la entrada es libre o de pago.","Indiquez si l'entrée est libre ou payante.","اختاروا إن كان الدخول مجانيًا أو مدفوعًا."],
+"סמנו לפחות דבר אחד שעושים באירוע.":["Mark at least one thing that happens at the event.","Marca al menos una cosa que se haga en el evento.","Cochez au moins une activité.","اختاروا شيئًا واحدًا على الأقل يحدث في الفعالية."],
+"כתבו מה עוד עושים באירוע.":["Write what else happens at the event.","Escribe qué más se hace en el evento.","Précisez ce qu'on y fait d'autre.","اكتبوا ماذا يحدث أيضًا في الفعالية."],
+"שליחת אירוע | המדריך לירושלמי":["Submit an event | The Jerusalemite's Guide","Enviar un evento | La Guía del Jerosolimitano","Envoyer un événement | Le Guide du Hiérosolymitain","إرسال فعالية | دليل المقدسي"],
+"← לאתר המדריך":["← The Guide's website","← Web del Guía","← Site du Guide","→ موقع الدليل"],
+"בירושלים":["in Jerusalem","en Jerusalén","à Jérusalem","في القدس"],
+"מחר בלילה":["Tomorrow night","Mañana por la noche","Demain soir","ليلة الغد"],
+"הלילה!":["Tonight!","¡Esta noche!","Ce soir !","الليلة!"],
+"כל המסיבות במקום אחד":["All the parties in one place","Todas las fiestas en un solo lugar","Toutes les soirées au même endroit","كل الحفلات في مكان واحد"],
+"{0} מסיבות מתאימות":["{0} matching parties","{0} fiestas","{0} soirées correspondantes","{0} حفلة مناسبة"],
+"מסיבות":["Parties","Fiestas","Soirées","حفلات"],
+"המדריך לירושלמי":["The Jerusalemite's Guide","La Guía del Jerosolimitano","Le Guide du Hiérosolymitain","دليل المقدسي"],
+"המדריך לירושלמי – לדף הבית":["The Jerusalemite's Guide – home","La Guía del Jerosolimitano – inicio","Le Guide du Hiérosolymitain – accueil","دليل المقدسي – الصفحة الرئيسية"],
+"המידע מגיע מהמקומות ומהטופס של המדריך ומתעדכן לפני האירוע. כדאי לבדוק פרטים ושעות בקישור של כל מסיבה.":["The information comes from the venues and the Guide's form and is updated before the event. Check details and times at each party's link.","La información viene de los locales y del formulario del Guía y se actualiza antes del evento. Comprueba detalles y horarios en el enlace de cada fiesta.","Les informations viennent des lieux et du formulaire du Guide et sont mises à jour avant l'événement. Vérifiez détails et horaires via le lien de chaque soirée.","المعلومات تأتي من الأماكن ومن نموذج الدليل وتُحدَّث قبل الفعالية. تحقّقوا من التفاصيل والمواعيد في رابط كل حفلة."],
+"המסיבות בסרט נע – אפשר להחליק":["The parties in a moving strip – you can swipe","Las fiestas en una cinta – puedes deslizar","Les soirées en bandeau défilant – vous pouvez faire glisser","الحفلات في شريط متحرك – يمكن السحب"],
+"יש לכם מסיבת New Year בירושלים?":["Throwing a New Year party in Jerusalem?","¿Organizas una fiesta de Año Nuevo en Jerusalén?","Vous organisez une soirée du Nouvel An à Jérusalem ?","عندكم حفلة رأس السنة في القدس؟"],
+"ליל חמישי, {0}":["Thursday night, {0}","Jueves por la noche, {0}","Jeudi soir, {0}","ليلة الخميس، {0}"],
+"לפרטים ↖":["Details ↗","Detalles ↗","Détails ↗","التفاصيل ↖"],
+"מ־{0}":["from {0}","desde las {0}","dès {0}","من {0}"],
+"סינון לפי מה בא לכם":["Filter by what you're up for","Filtra según lo que te apetece","Filtrer selon vos envies","صفّوا حسب ما يناسبكم"],
+"עוד {0} ימים":["{0} days to go","Faltan {0} días","Encore {0} jours","بعد {0} أيام"],
+"עוד יום אחד":["One day to go","Falta un día","Encore un jour","بعد يوم واحد"],
+"כל המסיבות של הלילה במקום אחד":["All of the night's parties in one place","Todas las fiestas de la noche en un solo lugar","Toutes les soirées de la nuit au même endroit","كل حفلات الليلة في مكان واحد"],
+"שלחו לחברים בוואטסאפ":["Send to friends on WhatsApp","Envíalo a tus amigos por WhatsApp","Envoyer aux amis sur WhatsApp","أرسلوا للأصدقاء على واتساب"],
+"שלחו לנו אותה ←":["Send it to us →","Envíanosla →","Envoyez-la-nous →","أرسلوها لنا ←"],
+"שתייה מגיל 18 בלבד. אל תנהגו אחרי שתייה – הזמינו מונית או סעו בתחבורה ציבורית.":["Drinking from age 18 only. Don't drink and drive – take a taxi or public transport.","Alcohol solo para mayores de 18. No conduzcas si has bebido: pide un taxi o usa el transporte público.","Alcool à partir de 18 ans uniquement. Ne conduisez pas après avoir bu : prenez un taxi ou les transports en commun.","الشرب من سن 18 فقط. لا تقودوا بعد الشرب – اطلبوا تاكسي أو استخدموا المواصلات العامة."],
+"← לקהילה בוואטסאפ":["← WhatsApp community","← Comunidad de WhatsApp","← Communauté WhatsApp","→ مجتمع واتساب"],
+"כל הכרטיסים נמכרו":["Sold out","Agotado","Complet","نفدت التذاكر"],
+"אזל":["Sold out","Agotado","Complet","نفدت"],
+"שם או כינוי לפרסום":["Name or nickname to show","Nombre o apodo para mostrar","Nom ou pseudo à afficher","الاسم أو اللقب للنشر"],
+"(לא חובה)":["(optional)","(opcional)","(facultatif)","(اختياري)"],
+"מה המדריך נתן לך?":["What did the Guide give you?","¿Qué te ha aportado el Guía?","Qu'est-ce que le Guide vous a apporté ?","ماذا أعطاك الدليل؟"],
+"אפשר לפרסם את ההמלצה באתר?":["May we publish your recommendation on the site?","¿Podemos publicar tu recomendación en la web?","Pouvons-nous publier votre recommandation sur le site ?","هل يمكن نشر توصيتك في الموقع؟"],
+"כן, מאשר/ת לפרסם":["Yes, you may publish it","Sí, podéis publicarla","Oui, vous pouvez la publier","نعم، أوافق على النشر"],
+"לא, רק לעיני המדריך":["No, it's just for the Guide","No, solo para el Guía","Non, c'est juste pour le Guide","لا، للدليل فقط"],
+"בבקשה לא לכתוב טלפון או מייל.":["Please don't include a phone number or email.","Por favor, no incluyas teléfono ni correo.","Merci de ne pas indiquer de téléphone ni d'e-mail.","يرجى عدم كتابة رقم هاتف أو بريد إلكتروني."],
+"שליחת ההמלצה":["Send recommendation","Enviar recomendación","Envoyer la recommandation","إرسال التوصية"],
+"תודה! 🙏":["Thank you! 🙏","¡Gracias! 🙏","Merci ! 🙏","شكرًا! 🙏"],
+"ההמלצה הגיעה אלינו. נקרא אותה ונעלה אותה לאתר אם אישרת.":["Your recommendation reached us. We'll read it and post it if you allowed it.","Hemos recibido tu recomendación. La leeremos y la publicaremos si lo has permitido.","Votre recommandation nous est parvenue. Nous la lirons et la publierons si vous l'avez autorisé.","وصلتنا توصيتك. سنقرؤها وننشرها إن وافقت."],
+"כתבו כמה מילים על מה שהמדריך נתן לכם.":["Write a few words about what the Guide gave you.","Escribe unas palabras sobre lo que te ha aportado el Guía.","Écrivez quelques mots sur ce que le Guide vous a apporté.","اكتبوا بضع كلمات عمّا أعطاكم الدليل."],
+"בחרו אם אפשר לפרסם את ההמלצה.":["Choose whether we may publish it.","Elige si podemos publicarla.","Indiquez si nous pouvons la publier.","اختاروا إن كان يمكن نشرها."],
+"משהו השתבש בשליחה. נסו שוב בעוד רגע.":["Something went wrong. Please try again in a moment.","Algo ha fallado. Inténtalo de nuevo en un momento.","Un problème est survenu. Réessayez dans un instant.","حدث خطأ في الإرسال. حاولوا مجددًا بعد قليل."],
+"המדריך כמו אפליקציה על המסך בנייד":["The Guide as an app on your phone's screen","El Guía como una app en la pantalla de tu móvil","Le Guide comme une appli sur l'écran de votre téléphone","الدليل كتطبيق على شاشة هاتفك"],
+"חינם":["Free","Gratis","Gratuit","مجانًا"],
+"שנה":["years","años","ans","عامًا"],
+"לשבת":["Drinks","Tomar algo","Un verre","جلسة وشرب"],
+"וואטסאפ:":["WhatsApp:","WhatsApp:","WhatsApp :","واتساب:"],
+"בר":["Bar","Bar","Bar","حانة"],
+"פסטיבלים ואירועי תרבות":["Festivals and cultural events","Festivales y eventos culturales","Festivals et événements culturels","مهرجانات وفعاليات ثقافية"],
+"דלגו לתוכן הראשי":["Skip to main content","Saltar al contenido principal","Aller au contenu principal","انتقل إلى المحتوى الرئيسي"],
+"כל מה שקורה בעיר":["Everything happening in the city","Todo lo que pasa en la ciudad","Tout ce qui se passe en ville","كل ما يحدث في المدينة"],
+"ישר לוואטסאפ":["straight to WhatsApp","directo a WhatsApp","directement sur WhatsApp","مباشرةً على واتساب"],
+"להצטרפות ←":["Join →","Únete →","Rejoindre →","انضمّوا ←"],
+"הודרכת? יאללה לפרגן בהמלצה ;)":["Did we guide you well? Leave us a recommendation ;)","¿Te guiamos bien? Déjanos una recomendación ;)","On vous a bien guidé ? Laissez-nous une recommandation ;)","أرشدناك جيدًا؟ اترك لنا توصية ;)"],
+"לכתיבת המלצה ←":["Write a recommendation →","Escribir una recomendación →","Écrire une recommandation →","اكتب توصية ←"],
+"כתבו המלצה ←":["Write a recommendation →","Escribe una recomendación →","Écrire une recommandation →","اكتبوا توصية ←"],
+"מה אומרים על המדריך":["What people say about the Guide","Lo que dicen del Guía","Ce qu'on dit du Guide","ماذا يقولون عن الدليل"],
+"כל המלצה נקראת לפני שהיא עולה, ועולה רק באישור שלכם.":["Every recommendation is read before it goes up, and only with your permission.","Cada recomendación se lee antes de publicarse, y solo con tu permiso.","Chaque recommandation est lue avant publication, et seulement avec votre accord.","نقرأ كل توصية قبل نشرها، ولا ننشرها إلا بموافقتكم."],
+"עוקבים בפייסבוק ↗":["followers on Facebook ↗","seguidores en Facebook ↗","abonnés sur Facebook ↗","متابع على فيسبوك ↗"],
+"אירועים":["Events","Eventos","Événements","فعاليات"],
+"מפת עסקים":["Places map","Mapa de lugares","Carte des lieux","خريطة الأماكن"],
+"הסצנה המקומית":["Local scene","Escena local","Scène locale","المشهد المحلي"],
+"פרסום במדריך":["Advertise with us","Publica con nosotros","Publier chez nous","انشر معنا"],
+"הלילה":["Tonight","Esta noche","Ce soir","الليلة"],
+"קליק ומתחילים":["One click and we're on","Un clic y empezamos","Un clic et c'est parti","نقرة ونبدأ"],
+"יאללה, התחלנו":["Here we go","¡Allá vamos!","C'est parti","يلّا، بلّشنا"],
+"ירושלים":["Jerusalem","Jerusalén","Jérusalem","القدس"],
+"המדריך לירושלמי – אירועים, האפי אוור, ברים ובתי קפה בירושלים":["The Jerusalemite's Guide – events, happy hours, bars and cafés in Jerusalem","La Guía del Jerosolimitano – eventos, happy hours, bares y cafés en Jerusalén","Le Guide du Hiérosolymitain – événements, happy hours, bars et cafés à Jérusalem","دليل المقدسي – فعاليات، هابي أور، حانات ومقاهٍ في القدس"],
+"מסיבות New Year בירושלים":["New Year parties in Jerusalem","Fiestas de Año Nuevo en Jerusalén","Soirées du Nouvel An à Jérusalem","حفلات رأس السنة في القدس"],
+"ליל חמישי {0}":["Thursday night {0}","Jueves por la noche {0}","Jeudi soir {0}","ليلة الخميس {0}"],
+"לכל המסיבות ←":["All the parties →","Todas las fiestas →","Toutes les soirées →","كل الحفلات ←"],
+"לכל האירועים בעיר ←":["All events in the city →","Todos los eventos de la ciudad →","Tous les événements en ville →","كل فعاليات المدينة ←"],
+"מה קורה עכשיו בעיר. ברים עצמאיים, הופעות ומסיבות.":["What's on in the city right now. Independent bars, gigs and parties.","Lo que pasa ahora en la ciudad. Bares independientes, conciertos y fiestas.","Ce qui se passe en ville en ce moment. Bars indépendants, concerts et soirées.","ما يحدث في المدينة الآن. حانات مستقلة وحفلات وعروض."],
+"מתוך ההודעה של הבוקר":["From this morning's update","De la actualización de esta mañana","D'après la mise à jour de ce matin","من تحديث هذا الصباح"],
+"ועוד {0} אירועים ברשימה המלאה.":["And {0} more events in the full list.","Y {0} eventos más en la lista completa.","Et {0} autres événements dans la liste complète.","و{0} فعاليات أخرى في القائمة الكاملة."],
+"האירועים":["Events","Eventos","Événements","الفعاليات"],
+"המלצות על האירועים":["Event picks","Eventos recomendados","Événements recommandés","فعاليات مختارة"],
+"בחרו מה בא לכם ובאיזה יום.":["Pick what you're in the mood for, and which day.","Elige qué te apetece y qué día.","Choisissez ce qui vous tente, et quel jour.","اختاروا ما يناسب مزاجكم وأي يوم."],
+"מה בא לך?":["What are you up for?","¿Qué te apetece?","Qu'est-ce qui vous tente ?","شو جاي عبالك؟"],
+"הכל":["All","Todo","Tout","الكل"],
+"ממומן":["Sponsored","Patrocinado","Sponsorisé","مُموَّل"],
+"זרקור השבוע":["Spotlight of the week","Destacado de la semana","À la une cette semaine","أضواء الأسبوع"],
+"לפרטים ←":["Details →","Detalles →","Détails →","التفاصيل ←"],
+"היום":["Today","Hoy","Aujourd'hui","اليوم"],
+"מחר":["Tomorrow","Mañana","Demain","غدًا"],
+"עוד ימים ←":["More days →","Más días →","Plus de jours →","أيام أخرى ←"],
+"עוד ימים":["More days","Más días","Plus de jours","أيام أخرى"],
+"בחירת תאריך":["Pick a date","Elegir fecha","Choisir une date","اختيار تاريخ"],
+"בחירת יום":["Pick a day","Elegir día","Choisir un jour","اختيار يوم"],
+"החודש הקודם":["Previous month","Mes anterior","Mois précédent","الشهر السابق"],
+"החודש הבא":["Next month","Mes siguiente","Mois suivant","الشهر التالي"],
+"יש אירועים ביום הזה":["Events on this day","Hay eventos este día","Des événements ce jour-là","هناك فعاليات في هذا اليوم"],
+"הצגת כל האירועים ביום הזה":["Show all events on this day","Ver todos los eventos de este día","Voir tous les événements de ce jour","عرض كل فعاليات هذا اليوم"],
+"לכל האירועים ↓":["All events ↓","Todos los eventos ↓","Tous les événements ↓","كل الفعاليات ↓"],
+"מתוך גיליון האירועים של המדריך":["from the Guide's events sheet","de la lista de eventos del Guía","d'après la liste d'événements du Guide","من جدول فعاليات الدليل"],
+"{0} אירועים":["{0} events","{0} eventos","{0} événements","{0} فعاليات"],
+"אירוע אחד":["One event","Un evento","Un événement","فعالية واحدة"],
+"פרטי כניסה בקישור":["Entry details at the link","Entrada: ver enlace","Entrée : voir le lien","تفاصيل الدخول في الرابط"],
+"כניסה חופשית":["Free entry","Entrada libre","Entrée libre","دخول مجاني"],
+"בתשלום":["Paid","De pago","Payant","مدفوع"],
+"יש ביום הזה {0} אירועים אחרים.":["There are {0} other events on this day.","Hay otros {0} eventos este día.","Il y a {0} autres événements ce jour-là.","هناك {0} فعاليات أخرى في هذا اليوم."],
+"יש לכם אירוע ביום הזה? שלחו בחינם":["Got an event on this day? Submit it for free","¿Tienes un evento este día? Envíalo gratis","Un événement ce jour-là ? Envoyez-le gratuitement","عندكم فعالية في هذا اليوم؟ أرسلوها مجانًا"],
+"האירועים נכנסים לרשימה ככל שהמקומות שולחים אותם, אז כדאי לבדוק שוב קרוב יותר לתאריך.":["Events are added as venues send them in, so check again closer to the date.","Los eventos se añaden a medida que los locales los envían, así que vuelve a mirar más cerca de la fecha.","Les événements sont ajoutés au fur et à mesure que les lieux les envoient : revenez plus près de la date.","تُضاف الفعاليات كلما أرسلتها الأماكن، لذا تحقّقوا مجددًا قرب الموعد."],
+"עוד אין ביקורות.":["No reviews yet.","Aún no hay reseñas.","Pas encore d'avis.","لا توجد مراجعات بعد."],
+"הראשונים לכתוב יופיעו כאן.":["The first ones to write will appear here.","Las primeras aparecerán aquí.","Les premiers avis apparaîtront ici.","أول من يكتب سيظهر هنا."],
+"עד {0}":["until {0}","hasta las {0}","jusqu'à {0}","حتى {0}"],
+"מאומת מאתר המקום":["verified on the venue's website","verificado en la web del local","vérifié sur le site du lieu","تم التحقق من موقع المكان"],
+"מאומת מהאינסטגרם של המקום":["verified on the venue's Instagram","verificado en el Instagram del local","vérifié sur l'Instagram du lieu","تم التحقق من إنستغرام المكان"],
+"אומת מול המקום, {0}":["confirmed with the venue, {0}","confirmado con el local, {0}","confirmé auprès du lieu, {0}","تم التأكيد مع المكان، {0}"],
+"תשובת המקום, {0}":["venue's reply, {0}","respuesta del local, {0}","réponse du lieu, {0}","ردّ المكان، {0}"],
+"תשובה מחשבון בירתנו, {0}":["reply from Biratenu's account, {0}","respuesta de la cuenta de Biratenu, {0}","réponse du compte de Biratenu, {0}","ردّ من حساب بيراتنو، {0}"],
+"ביו באינסטגרם + תשובת המקום, {0}":["Instagram bio + venue's reply, {0}","bio de Instagram + respuesta del local, {0}","bio Instagram + réponse du lieu, {0}","نبذة إنستغرام + ردّ المكان، {0}"],
+"בימי אירועים אין שעה שמחה":["no happy hour on event nights","sin happy hour en noches de evento","pas de happy hour les soirs d'événement","لا هابي أور في أيام الفعاليات"],
+"שישי סגור":["closed Friday","viernes cerrado","fermé le vendredi","مغلق يوم الجمعة"],
+"מחירים קבועים, בלי שעות":["fixed prices, no set hours","precios fijos, sin horario","prix fixes, sans horaires","أسعار ثابتة، بلا ساعات"],
+"ההנחה בשעה הראשונה":["discount in the first hour","descuento en la primera hora","réduction la première heure","الخصم في الساعة الأولى"],
+"(ימים לא צוינו)":["(days not specified)","(días sin especificar)","(jours non précisés)","(الأيام غير محددة)"],
+"הצגת כל הרשימה ({0})":["Show the full list ({0})","Ver la lista completa ({0})","Voir toute la liste ({0})","عرض القائمة كاملة ({0})"],
+"סגירת הרשימה":["Close the list","Cerrar la lista","Fermer la liste","إغلاق القائمة"],
+"אזהרה: צריכה מופרזת של אלכוהול מסכנת חיים ומזיקה לבריאות!":["Warning: excessive alcohol consumption endangers life and harms your health!","Advertencia: el consumo excesivo de alcohol pone en peligro la vida y perjudica la salud.","Attention : l'abus d'alcool met la vie en danger et nuit à la santé !","تحذير: الإفراط في شرب الكحول يعرّض الحياة للخطر ويضر بالصحة!"],
+"ההאפי אוורים מיועדים לגילאי {0} ומעלה בלבד. אל תנהגו אחרי שתייה.":["Happy hours are for ages {0}+ only. Don't drink and drive.","Los happy hours son solo para mayores de {0}. No conduzcas si has bebido.","Les happy hours sont réservés aux {0} ans et plus. Ne conduisez pas après avoir bu.","الهابي أور لمن هم في سن {0} فما فوق فقط. لا تقودوا بعد الشرب."],
+"ליד כל מקום שאומת כתוב מאיפה. שאר המקומות: לפי פוסט ההאפי אוור של המדריך באינסטגרם, אפריל {0}, ובבדיקה מול המקומות. „פרטים חלקיים” = חסר מידע, בבדיקה.":["Each verified place shows its source. The rest: from the Guide's happy hour post on Instagram, April {0}, checked with the venues. “Partial details” = information missing, being checked.","Cada lugar verificado indica su fuente. El resto: según la publicación de happy hours del Guía en Instagram, abril de {0}, comprobada con los locales. «Detalles parciales» = falta información, en revisión.","Chaque lieu vérifié indique sa source. Les autres : d'après le post happy hour du Guide sur Instagram, avril {0}, vérifié auprès des lieux. « Détails partiels » = information manquante, en cours de vérification.","بجانب كل مكان تم التحقق منه مكتوب مصدره. باقي الأماكن: حسب منشور الهابي أور للدليل ع
