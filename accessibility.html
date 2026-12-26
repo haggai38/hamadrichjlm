@@ -1,1 +1,77 @@
-<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>הצהרת נגישות – המדריך לירושלמי</title><meta http-equiv="refresh" content="0;url=https://hamadrichjlm.netlify.app/accessibility.html"><meta name="robots" content="noindex"></head><body><p><a href="https://hamadrichjlm.netlify.app/accessibility.html">להצהרת הנגישות של המדריך לירושלמי</a></p></body></html>
+<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>הצהרת נגישות – המדריך לירושלמי</title><link rel="icon" href="favicon.png"><meta name="robots" content="noindex"><style>
+@font-face{font-family:'Heebo';src:url(fonts/heebo.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Frank Ruhl Libre';src:url(fonts/frank.woff2) format('woff2');font-weight:300 900;font-display:swap}
+:root{--bg:#0B1830;--card:#13254A;--line:rgba(185,164,255,.22);--ink:#EEF4FF;--mute:#A9B8D6;--or:#FF7A3D;--am:#FFB36B;--sky:#7FD3FF}
+*{box-sizing:border-box}html,body{margin:0;overflow-x:clip}
+body{background:radial-gradient(55% 380px at 72% 120px,rgba(255,122,61,.26),transparent 75%) no-repeat,radial-gradient(40% 320px at 12% 260px,rgba(127,211,255,.12),transparent 75%) no-repeat,var(--bg);color:var(--ink);font:400 17px/1.55 'Heebo',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
+.top img{height:44px;width:auto;display:block}
+.top a.back{font-weight:700;font-size:15px;text-decoration:none;color:var(--mute)}
+.top a.back:hover{color:var(--ink)}
+.hero{position:relative;padding:34px 0 30px;isolation:isolate}
+.kick{display:inline-block;font-weight:800;font-size:14px;letter-spacing:.02em;padding:6px 14px;border-radius:99px;background:rgba(255,179,107,.14);color:var(--am);border:1px solid rgba(255,179,107,.35)}
+h1{margin:16px 0 6px;font:900 clamp(46px,10vw,112px)/.92 'Heebo',sans-serif;letter-spacing:-.025em}
+h1 .en{display:block;background:linear-gradient(95deg,var(--or),var(--am) 60%,#FFE2B8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.date{font:700 clamp(20px,3vw,26px)/1.3 'Frank Ruhl Libre',serif;color:var(--ink);margin:12px 0 0}
+.date small{display:block;font:500 16px/1.4 'Heebo',sans-serif;color:var(--mute);margin-top:4px}
+.film{position:relative;margin:6px calc(50% - 50vw) 4px;padding:26px 0;background:#05080F;overflow-x:auto;overflow-y:hidden;direction:ltr;scrollbar-width:none;touch-action:pan-x pan-y;cursor:grab;-webkit-overflow-scrolling:touch}
+.film::-webkit-scrollbar{display:none}
+.film:before,.film:after{content:'';position:sticky;display:block;left:0;width:100%;height:14px;pointer-events:none}
+.film{background-image:repeating-linear-gradient(90deg,transparent 0 10px,rgba(238,244,255,.16) 10px 22px,transparent 22px 34px),repeating-linear-gradient(90deg,transparent 0 10px,rgba(238,244,255,.16) 10px 22px,transparent 22px 34px);background-size:34px 10px,34px 10px;background-repeat:repeat-x;background-position:0 8px,0 calc(100% - 8px);background-attachment:local}
+.track{display:flex;flex-direction:row-reverse;gap:12px;width:max-content;padding:0 12px}
+.frm{direction:rtl;flex:none;width:220px;text-decoration:none;color:var(--ink);background:#0A0F1A;border:1px solid rgba(238,244,255,.08);padding:8px;border-radius:4px}
+.frm .ph{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:#05080F;padding:10px}
+.frm img{display:block;width:100%;height:100%;object-fit:contain}
+.post{border-radius:2px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;height:100%;padding:16px;background:radial-gradient(120% 90% at 85% 10%,var(--a),transparent 60%),linear-gradient(160deg,var(--b),#0B1830 80%)}
+.post b{font:900 28px/1 'Frank Ruhl Libre',serif;color:#fff}
+.post b.lg{font-size:21px;line-height:1.05;overflow-wrap:anywhere}
+.sold{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-14deg);font:900 26px/1 'Heebo',sans-serif;letter-spacing:.06em;color:#FF3B30;border:4px solid #FF3B30;padding:8px 12px;background:rgba(5,8,15,.82);white-space:nowrap;pointer-events:none}
+.sotag{display:inline-block;margin-inline-start:6px;font:900 11px 'Heebo',sans-serif;letter-spacing:.06em;color:#FF3B30;border:2px solid #FF3B30;padding:1px 6px;transform:rotate(-3deg)}
+.post i{font-style:normal;font-size:14px;line-height:1.35;color:rgba(255,255,255,.88);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.post em{font-style:normal;font:800 13px 'Heebo',sans-serif;letter-spacing:.08em;color:rgba(255,255,255,.7)}
+.frm .cap{display:block;padding:8px 2px 0;font-size:13px;color:var(--mute)}
+.frm .cap b{display:block;font-size:15px;color:var(--ink)}
+.frm[hidden]{display:none}
+.frm:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+.film.drag{cursor:grabbing;user-select:none}.film.drag a{pointer-events:none}
+@media(max-width:640px){.frm{width:180px}.post b{font-size:24px}.post b.lg{font-size:19px}.sold{font-size:21px}}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:26px 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:700 15px 'Heebo',sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:99px;padding:9px 16px;min-height:44px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--sky);color:var(--bg);border-color:var(--sky)}
+.chips button:focus-visible,.share:focus-visible,li a:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+.share{margin-inline-start:auto;font:800 15px 'Heebo',sans-serif;color:var(--bg);background:var(--am);border:0;border-radius:99px;padding:10px 18px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.count{color:var(--mute);font-size:15px;margin:0 0 10px}
+ul.list{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid rgba(185,164,255,.32);border-radius:20px;overflow:hidden}
+ul.list li+li{border-top:1px solid var(--line)}
+ul.list li[hidden]{display:none}
+li a{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:18px 22px;text-decoration:none}
+li a:hover{background:rgba(255,179,107,.07)}
+li .v{grid-column:1;font-size:15px;font-weight:700;color:var(--mute)}
+li .t{grid-column:1;font:800 21px/1.3 'Heebo',sans-serif}
+li .m{grid-column:1;font-size:15px;color:var(--mute)}
+li .go{grid-column:2;grid-row:1/4;align-self:center;font-weight:800;font-size:15px;color:var(--am);white-space:nowrap}
+li.first a{box-shadow:inset -4px 0 0 var(--or)}
+li.first .t{font-size:24px}
+.in{display:inline-block;margin-inline-start:6px;font-size:13px;font-weight:800;padding:2px 9px;border-radius:6px;border:1px solid}
+.in.fr{color:#9FE3C8;border-color:rgba(159,227,200,.5)}.in.pd{color:var(--mute);border-color:var(--line)}
+.empty{padding:22px;color:var(--mute)}
+.hero .add{margin:14px 0 0;}.add{margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:16px;color:var(--mute)}
+.add a{font-weight:800;color:var(--ink)}
+.alc{margin:34px 0 0;padding:16px 18px;border:2px solid #C9A86A;border-radius:12px;font-weight:800;font-size:17px;line-height:1.4}
+.alc small{display:block;font-weight:500;font-size:14px;color:var(--mute);margin-top:4px}
+footer{margin:40px 0 0;padding:22px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+@media(max-width:640px){li a{grid-template-columns:1fr;padding:16px 18px}li .go{grid-column:1;grid-row:auto;margin-top:4px}.share{margin-inline-start:0}h1{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.st{max-width:720px;margin:0 auto;padding:32px 20px 64px;line-height:1.7;font-size:17px}.st h1{font-size:34px;margin:0 0 18px}.st a{color:var(--ink)}</style></head><body><main class="st"><p><a href="/newyear">← חזרה למסיבות New Year</a></p><h1>הצהרת נגישות</h1>
+        <p>אנחנו רוצים שכל אחד ואחת יוכלו להשתמש באתר. האתר נבנה בהתאם לתקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע״ג–2013, ולפי התקן הישראלי ת״י 5568, המבוסס על הנחיות WCAG 2.0 ברמה AA.</p>
+        <p><b>מה עשינו:</b> ניווט מלא במקלדת עם סימון פוקוס ברור, ניגודיות צבעים לפי הדרישות, אזורי לחיצה גדולים, טקסט שאפשר להגדיל עד 200% בלי לאבד תוכן, כותרות מסודרות, וכפתורים וקישורים עם שמות שקוראי מסך מזהים. מספר המסיבות שמוצגות אחרי סינון מוקרא לקוראי מסך.</p>
+        <p><b>מגבלות ידועות:</b> הפלאיירים בסרט הנע הם תמונות שהמקומות יצרו. שם המקום, שם האירוע ומצב הכרטיסים של כל אחד מהם מופיעים גם במילים, וכל המסיבות מופיעות גם ברשימה טקסטואלית מתחת לסרט. הסרט נעצר כשנוגעים בו, כשמעבירים עליו את העכבר וכשמגיעים אליו במקלדת, ומי שבחר במערכת ההפעלה להפחית תנועה יראה אותו סטטי. הטופס לשליחת מסיבה הוא טופס Google, והנגישות שלו באחריות Google. הקישורים לכל מסיבה מובילים לאתרים חיצוניים שאינם באחריותנו.</p>
+        <p><b>רכז הנגישות:</b> חגי הירשמן · טלפון: <a href="tel:+972547665455">054-7665455</a> · וואטסאפ: <a href="https://wa.me/972547665455?text=%D7%94%D7%99%D7%99%2C%20%D7%A0%D7%AA%D7%A7%D7%9C%D7%AA%D7%99%20%D7%91%D7%91%D7%A2%D7%99%D7%99%D7%AA%20%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA%20%D7%91%D7%90%D7%AA%D7%A8">שליחת הודעה</a> · מייל: <a href="mailto:haggaihirshman@gmail.com">haggaihirshman@gmail.com</a></p>
+        <p>נתקלתם בבעיית נגישות או שחסר לכם משהו? פנו אלינו, ספרו באיזה עמוד ובאיזה רכיב, ונטפל בזה.</p>
+        <p>עדכון אחרון של ההצהרה: 25.12.2026.</p>
+      </main></body></html>
