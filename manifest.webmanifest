@@ -1,0 +1,16 @@
+{
+  "name": "המדריך לירושלמי",
+  "short_name": "המדריך",
+  "description": "כל המסיבות, ההאפי אוורים והאירועים בירושלים במקום אחד",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/newyear/?src=homescreen",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B1830",
+  "theme_color": "#0B1830",
+  "icons": [
+    {"src": "https://lh3.googleusercontent.com/d/1Nm829AiLqjVNVGEAZUyKvytjv3vvKlxS", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "https://lh3.googleusercontent.com/d/1RvA_e7F8dFqzYMnpFXGNV1A3P2j6tow2", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
