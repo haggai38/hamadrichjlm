@@ -1,0 +1,46 @@
+name: build-and-deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.dep.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble page and fetch missing assets
+        run: |
+          set -e
+          if [ -f _build/ny1.html ]; then
+            mkdir -p newyear
+            cat _build/ny1.html _build/ny2.html > newyear/index.html
+            git rm -q --cached _build/ny1.html _build/ny2.html || true
+            rm -f _build/ny1.html _build/ny2.html
+          fi
+          while read -r f; do
+            [ -z "$f" ] && continue
+            if [ ! -f "$f" ]; then
+              mkdir -p "$(dirname "$f")"
+              curl -fsSL "https://hamadrichjlm.netlify.app/$f" -o "$f"
+            fi
+          done < _build/assets.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "assemble site files" && git push || true
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: dep
+        uses: actions/deploy-pages@v4
