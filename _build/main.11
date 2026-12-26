@@ -1,0 +1,275 @@
+color:#EEF4FF!important;border-color:rgba(243,238,255,.35)!important}
+body.nite .tg-in{background:rgba(111,227,181,.15)!important;color:#C9F5E2!important;border-color:rgba(111,227,181,.45)!important}
+body.nite #roulette .sp-q button,body.nite #roulette form button{background:#FF7A3D!important;color:#0B1830!important;border-color:#FF7A3D!important}
+body.nite #mapsvg.islands .pin .halo{fill:#FF7A3D}
+body.nite #plist .lv{background:rgba(127,211,255,.15);color:#BFE6FF}
+body.nite #plist .lv.on{background:#FF7A3D;color:#0B1830}
+body.nite #plist .lv.ev{background:rgba(255,210,122,.18);color:#FFE3A8}
+body.nite .mapkey .k-live{background:#FF7A3D;box-shadow:0 0 0 4px rgba(255,122,61,.35)}
+body.nite .mapkey .k-soon{border-color:#FFD27A}
+/* מפת האיים בפלטת הלילה */
+body.nite #mapsvg.islands{background:#08182E}
+body.nite #mapsvg.islands .sea1{stop-color:#0F2448}body.nite #mapsvg.islands .sea2{stop-color:#061024}
+body.nite #mapsvg.islands .wv{stroke:#7FD3FF;opacity:.22}
+body.nite #mapsvg.islands .isl .shallow{fill:#173A66}
+body.nite #mapsvg.islands .isl .surf{stroke:#BFE6FF;opacity:.5}
+body.nite #mapsvg.islands .isl .sand{fill:#6A5A48;stroke:#5A4A38}
+body.nite #mapsvg.islands .isl path.land{filter:none}
+body.nite #mapsvg.islands .isl text.area{fill:#fff;stroke:#08182E}
+body.nite #mapsvg.islands .pin .dot{fill:#0B1830!important;stroke:#EAF6FF!important}
+body.nite #mapsvg.islands .pin.live .dot{fill:#FF7A3D!important}
+body.nite #mapsvg.islands .pin .ring{stroke:#FFD27A}
+body.nite .maplive,body.nite .mapkey{color:#EAF6FF}
+body.nite #where .board .cap{background:rgba(18,24,66,.85);color:#B8E9EE}
+body.nite .mapzoom{background:#0B1830;color:#EAF6FF;border-color:rgba(95,216,224,.5)}
+/* ===== 25.12: סרט האמנים – החלקה ביד ===== */
+.marq.swipe{overflow-x:auto!important;overflow-y:hidden;direction:ltr;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;cursor:grab;touch-action:pan-x pan-y}
+.marq.swipe::-webkit-scrollbar{display:none}
+.marq.swipe .arts{animation:none!important;transform:none!important;flex-direction:row-reverse;width:max-content}
+.marq.swipe .art{direction:rtl}
+.marq.swipe.drag{cursor:grabbing;user-select:none}
+.marq.swipe.drag a{pointer-events:none}
+#plist .go{flex:none;white-space:nowrap}
+@media (max-width:360px){#where .seg button{padding-inline:8px;font-size:15px}}
+/* ===== 25.12: כפתור אירוע גדול + כותרת רשימה ===== */
+.bigev{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:16px 0 4px;padding:13px 20px;border-radius:16px;background:linear-gradient(100deg,#FF7A3D,#FFB36B);color:#0B1830!important;text-decoration:none;font-weight:800;box-shadow:0 8px 24px -10px rgba(255,122,61,.7);min-height:44px;max-width:100%}
+.bigev b{font-size:20px;font-family:'Frank Ruhl Libre',serif}
+.bigev span{font-size:15px;font-weight:700}
+.bigev:hover,.bigev:focus-visible{filter:brightness(1.06);transform:translateY(-1px)}
+.bigev[hidden],.bighd[hidden]{display:none}
+.bighd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:0 0 14px;padding:12px 16px;border:1px solid rgba(255,179,107,.55);border-radius:14px;background:rgba(255,122,61,.08)}
+.bighd b{display:block;font-size:20px;color:#FFB36B}
+.bighd span{font-size:14px;color:var(--mute,#A9B8D6)}
+.bighd button{font:inherit;font-weight:700;background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;min-height:44px}
+.bighd:focus{outline:none}
+/* ===== 25.12: וואטסאפ בשורה העליונה ===== */
+.watop{display:flex;align-items:center;justify-content:center;gap:10px;min-height:40px;padding:7px 16px;background:#7FD3FF;color:#0B1830!important;text-decoration:none;font:600 15px/1.2 'Heebo',sans-serif;text-align:center}
+.watop svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:2}
+.watop b{font-weight:900;white-space:nowrap}
+.watop:hover b,.watop:focus-visible b{text-decoration:underline}
+@media(max-width:380px){.watop{font-size:14px;gap:8px;padding-inline:10px}}
+.watop i{font-style:normal}
+@media(max-width:360px){.watop span{font-size:13px}.watop svg{display:none}}
+/* ===== 25.12: ההירו = האירוע הגדול (סילבסטר) ===== */
+.bigwrap{width:100%;max-width:1160px}
+.bigwrap h2{font:900 clamp(40px,7vw,92px)/.95 'Heebo',sans-serif;margin:6px 0 6px;letter-spacing:-.02em}
+.bigwrap .bigs{font-size:18px;font-weight:700;color:#FFB36B;margin:0 0 20px}
+.bigwrap .ev{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px}
+.bigwrap .bigf{margin:18px 0 0;font-weight:700}
+.bigwrap .bigf a{color:inherit}
+.bigwrap[hidden]{display:none}
+.hero:has(.bigwrap[hidden]){padding-bottom:28px}
+#mapalc{margin-top:16px}
+#hhcount{display:inline-grid;place-items:center;min-width:20px;height:20px;margin-inline-start:6px;padding:0 5px;border-radius:10px;background:#FF7A3D;color:#0B1830;font-size:12px;font-weight:900;vertical-align:2px}#hhcount[hidden]{display:none}
+@media(max-width:420px){#where .seg button{padding-inline:9px}#hhcount{display:none!important}}
+.hhx{margin-top:22px}.hhx h3{font-size:20px;margin:0 0 10px}.hhx[hidden]{display:none}
+#nowbox[hidden]{display:none!important}
+body[data-mode=night] .hero:before,body[data-mode=late] .hero:before{left:6%;top:14px;width:90px;height:90px}
+@media(max-width:640px){body[data-mode=night] .hero:before,body[data-mode=late] .hero:before{left:-20px;top:-20px;width:80px;height:80px;opacity:.6}}
+/* ===== 25.12: קיצור העמוד ===== */
+.bigtg{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;width:100%;padding:20px 22px;border-radius:18px;background:linear-gradient(100deg,#FF7A3D,#FFB36B);color:#0B1830;box-shadow:0 10px 30px -12px rgba(255,122,61,.75)}
+.bigtg:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.bigtg .bt b{display:block;font:900 clamp(28px,5vw,52px)/1 'Heebo',sans-serif}
+.bigtg .bt small{display:block;font-size:16px;font-weight:800;margin-top:6px;color:#0B1830!important;opacity:.85}
+.bigtg .bc{font-weight:900;font-size:17px;white-space:nowrap;padding:10px 16px;border-radius:12px;background:#0B1830;color:#FFB36B}
+#bigbody{margin-top:16px}#bigbody[hidden]{display:none}
+.hhx summary{cursor:pointer;font-weight:800;font-size:18px;padding:14px 0;min-height:44px;list-style:none}
+.hhx summary::-webkit-details-marker{display:none}
+.hhx summary:after{content:' ↓'}.hhx[open] summary:after{content:' ↑'}
+@media(max-width:640px){
+ .stats .wrap{grid-template-columns:1fr 1fr!important}
+ .stats .wrap>div{min-height:0!important;padding:22px 16px!important}
+ .stats .k{font-size:44px!important}
+ .biz-cards{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}
+ .biz-cards::-webkit-scrollbar{display:none}
+ .biz-cards .card{flex:0 0 84%!important;scroll-snap-align:center}
+}
+/* ===== 25.12: האירועים בריבוע אחד מחולק ===== */
+body.nite .ev{display:flex!important;flex-direction:column;gap:0!important;background:#1A3360;border:1px solid rgba(185,164,255,.32);border-radius:18px;overflow:hidden}
+body.nite .ev>a,body.nite .t-ev .ev>a{border:0!important;border-radius:0!important;border-top:1px solid rgba(185,164,255,.22)!important;min-height:0!important;padding:16px 20px!important;gap:4px!important;background:transparent!important;outline:none!important}
+body.nite .ev>a:first-child{border-top:0!important}
+body.nite .ev>a:hover,body.nite .ev>a:focus-visible{background:rgba(255,179,107,.08)!important}
+body.nite .ev>a.spons{box-shadow:inset -4px 0 0 #FFB36B}
+body.nite .ev>a .t{font-size:19px;line-height:1.3}
+.bigwrap .ev{display:flex!important}
+@media(min-width:900px){body.nite .ev,.bigwrap .ev{display:grid!important;grid-template-columns:1fr 1fr}body.nite .ev>a{border-inline-start:1px solid rgba(185,164,255,.22)!important}body.nite .ev>a:nth-child(-n+2){border-top:0!important}body.nite .ev>a:nth-child(2n+1){border-inline-start:0!important}}
+/* ===== 25.12: רולטה קומפקטית, חיפוש למעלה ===== */
+#spin .sp-q{margin:12px 0 0}
+@media(min-width:641px){.wheel{width:min(100%,300px)!important}.rl-in{padding-block:30px!important}}
+#spin .sp-q input,#spin .sp-q button{min-height:46px}
+@media(max-width:640px){
+ .rl-in{padding-block:22px!important;gap:12px!important}
+ #roulette h2{font-size:30px!important;line-height:1.05!important;margin-bottom:0!important}
+ #roulette .kick{margin-bottom:8px}
+ #spin{padding:14px!important}
+ .wheel{width:min(74%,270px)!important}
+ .wres{gap:8px!important;margin-top:12px!important}
+ .wres>div{padding:8px 10px!important}
+ .wres dd{font-size:17px!important}
+ .sp-res{margin-top:10px!important;padding:10px 14px!important}
+}
+/* ===== 25.12: לשוניות המפה ממורכזות ===== */
+#where .seg{display:flex!important;width:100%}
+#where .seg button{flex:1 1 auto;min-width:0;display:flex;align-items:center;justify-content:center;text-align:center;white-space:nowrap;gap:4px}
+@media(max-width:480px){#hhcount{display:none!important}#where .seg button{padding-inline:6px;font-size:15px}}
+@media(max-width:360px){#where .seg button{padding-inline:4px;font-size:13.5px}}
+/* ===== 26.12: כפתורי היום/מחר – מסגרת שחורה כדי שיהיה ברור שלוחצים ===== */
+#strip button[data-d],#strip2 button[data-d]{border:2px solid #000!important;border-color:#000!important;background:#1A3360!important;box-shadow:0 3px 0 #000;cursor:pointer}
+.strip button[data-d]:hover{transform:translateY(-1px);box-shadow:0 4px 0 #000}
+#strip button[data-d][aria-pressed=true],#strip2 button[data-d][aria-pressed=true]{background:var(--fr)!important;color:#0B1830!important;border-color:#000!important}
+</style>
+
+<button type="button" id="askb" class="askb" aria-haspopup="dialog" aria-controls="askp" data-umami-event="שאל את המדריך - פתיחה"><img src="/logo.png" alt="" width="30" height="30"><span>שאל/י את המדריך</span></button>
+<div id="askp" class="askp" role="dialog" aria-modal="false" aria-labelledby="askt" hidden>
+ <div class="askh"><img src="/logo.png" alt="" width="38" height="38"><div><b id="askt">שאל/י את המדריך</b><small>עונה מתוך מה שיש באתר</small></div><button type="button" id="askc" class="askc" aria-label="סגירה">✕</button></div>
+ <div id="askm" class="askm" aria-live="polite"></div>
+ <div id="askq" class="askq"></div>
+ <form id="askf" class="askf" autocomplete="off"><label for="aski" class="asksr">השאלה שלך</label><input id="aski" type="text" maxlength="200" placeholder="למשל: איפה יש האפי אוור עכשיו?" enterkeyhint="send"><button type="submit" aria-label="שליחה">←</button></form>
+</div>
+<style>
+.askb{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:900;display:flex;align-items:center;gap:8px;padding:6px 14px 6px 6px;border:3px solid #111;background:#fff;color:#111;box-shadow:4px 4px 0 #111;font:700 .98rem 'Heebo',system-ui,sans-serif;cursor:pointer;border-radius:999px}
+.askb img{width:30px;height:30px;border-radius:50%;background:#F6EEE2}
+.askb:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 #111}
+.askb:focus-visible,.askp button:focus-visible,.askp input:focus-visible,.askp a:focus-visible{outline:3px solid #FF7A3D;outline-offset:2px}
+.askb[hidden]{display:none}
+.askp{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:901;width:min(390px,calc(100vw - 24px));height:min(600px,calc(100dvh - 32px));display:flex;flex-direction:column;background:#fff;color:#111;border:3px solid #111;box-shadow:6px 6px 0 #111;font-family:'Heebo',system-ui,sans-serif}
+.askp[hidden]{display:none}
+.askh{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:3px solid #111;background:#111;color:#F6EEE2}
+.askh img{border-radius:50%;background:#F6EEE2}
+.askh div{flex:1;display:flex;flex-direction:column;line-height:1.2}
+.askh b{font-size:1.08rem}.askh small{font-size:.8rem;opacity:.75}
+.askc{background:none;border:0;color:#F6EEE2;font-size:1.2rem;cursor:pointer;width:40px;height:40px}
+.askm{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:10px;background:#F3F2EE}
+.askm .m{max-width:90%;padding:9px 12px;border:2px solid #111;font-size:.95rem;line-height:1.5;word-wrap:break-word}
+.askm .u{align-self:flex-start;background:#111;color:#fff}
+.askm .b{align-self:flex-end;background:#fff}
+.askm .b ul{margin:6px 0 0;padding:0 18px 0 0}.askm .b li{margin:4px 0}
+.askm .b a{color:#111;font-weight:700}
+.askm .b .s{color:#56554F;font-size:.85rem}
+.askq{display:flex;gap:6px;overflow-x:auto;padding:8px 10px;border-top:2px solid #111;background:#fff;scrollbar-width:none}
+.askq button{flex:none;border:2px solid #111;background:#fff;padding:5px 10px;font:600 .85rem 'Heebo',system-ui,sans-serif;cursor:pointer;border-radius:999px}
+.askf{display:flex;border-top:3px solid #111}
+.askf input{flex:1;min-width:0;border:0;padding:12px;font:400 1rem 'Heebo',system-ui,sans-serif;background:#fff;color:#111}
+.askf button{width:52px;border:0;border-right:3px solid #111;background:#111;color:#fff;font-size:1.2rem;cursor:pointer}
+.asksr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:520px){.askp{right:0;left:0;bottom:0;width:100%;height:min(82dvh,640px);border-width:3px 0 0;box-shadow:none}.askb{right:12px}}
+</style>
+<script>
+(function(){try{
+var X=window.__ask||{},V=X.V||[],D=X.D||{},E=D.E||{},H=D.H||{},F=D.F||[],CF=D.CF||[],CH=D.CH||{},L=D.L||[];
+var $=function(i){return document.getElementById(i)},btn=$('askb'),pan=$('askp'),msgs=$('askm'),chips=$('askq'),form=$('askf'),inp=$('aski');
+var WA='https://chat.whatsapp.com/KfxllKERtTU0AI2bg52gTK';
+var NY=/hamadrichjlm\.co\.il|github\.io/.test(location.hostname)?'/newyear/':'/newyear/';
+var esc=function(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var norm=function(s){return String(s||'').toLowerCase().replace(/[\u0591-\u05C7]/g,'').replace(/[׳'`´״"]/g,'').replace(/[-־–—_.,!?;:()\/]/g,' ').replace(/\s+/g,' ').trim()};
+var has=function(q,re){return re.test(q)};
+var DAYN=['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'];
+function jnow(d){var f=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23',weekday:'short'}).formatToParts(d||new Date());var g=function(t){return(f.find(function(p){return p.type===t})||{}).value};
+ return{ymd:g('year')+'-'+g('month')+'-'+g('day'),dow:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),min:(+g('hour'))*60+(+g('minute'))}}
+function addDays(ymd,n){var p=ymd.split('-').map(Number),d=new Date(Date.UTC(p[0],p[1]-1,p[2]+n));return d.toISOString().slice(0,10)}
+function dowOf(ymd){var p=ymd.split('-').map(Number);return new Date(Date.UTC(p[0],p[1]-1,p[2])).getUTCDay()}
+function fmtD(ymd){var p=ymd.split('-');return (+p[2])+'.'+(+p[1])}
+function tm(t){if(t==null)return null;var p=String(t).split(':');return(+p[0])*60+(+(p[1]||0))}
+var place={};V.forEach(function(v){place[norm(v[0])]=v});
+function findPlace(name){var n=norm(name);if(place[n])return place[n];for(var k in place){if(k.length>2&&(n.indexOf(k)>-1||k.indexOf(n)>-1))return place[k]}return null}
+function area(name){var p=findPlace(name);return p?p[3]:''}
+var AREAS=[['מרכז העיר',/מרכז העיר|מרכז|בן יהודה|יפו/],['מחנה יהודה',/מחנה יהודה|השוק|שוק/],['נחלאות',/נחלאות/],['רחביה',/רחביה|טלביה/],['תלפיות',/תלפיות/],['המושבה הגרמנית',/המושבה|עמק רפאים/],['בקעה',/בקעה/],['דרך חברון',/דרך חברון/],['עין כרם',/עין כרם/],['העיר העתיקה',/העיר העתיקה|עיר העתיקה/],['קריית יובל',/קריית יובל|קרית יובל/],['ממילא',/ממילא/]];
+function areaQ(q){for(var i=0;i<AREAS.length;i++)if(AREAS[i][1].test(q))return AREAS[i][0];return null}
+function inArea(a,want){if(!want)return true;a=a||'';return a.indexOf(want)>-1||(want==='רחביה'&&/טלביה|רחביה/.test(a))||(want==='נחלאות'&&/נחלאות/.test(a))}
+function dateQ(q,n){
+ if(/סילבסטר|new year|ניו ?יי?ר|נובי|ny|31 ?12|31\/12|ערב השנה|שנה החדשה|שנה אזרחית/.test(q))return{d:['2026-12-31'],ny:1};
+ if(/מחרתיים/.test(q))return{d:[addDays(n.ymd,2)]};
+ if(/(^| )מחר( |$)/.test(q))return{d:[addDays(n.ymd,1)]};
+ if(/סופש|סוף ה?שבוע|סופ"ש/.test(q)){var o=[];for(var i=0;i<7;i++){var y=addDays(n.ymd,i),w=dowOf(y);if(w===4||w===5||w===6)o.push(y);if(w===6)break}return{d:o,lbl:'בסוף השבוע'}}
+ var m=q.match(/(^| )(\d{1,2})[\.\/](\d{1,2})( |$)/);if(m){var y2=(+m[3]<n.ymd.slice(5,7)*1-2?'2027':n.ymd.slice(0,4));return{d:[y2+'-'+('0'+m[3]).slice(-2)+'-'+('0'+m[2]).slice(-2)]}}
+ for(var j=0;j<7;j++){var re=new RegExp('(^| )(ב?יום )?(ב)?'+DAYN[j]+'( הקרוב| הזה|$| )');if((j!==1||/יום שני|ביום שני|בשני /.test(q+' '))&&re.test(q)){for(var k=0;k<7;k++){var yy=addDays(n.ymd,k);if(dowOf(yy)===j)return{d:[yy]}}}}
+ if(/השבוע/.test(q)){var o2=[];for(var t=0;t<7;t++)o2.push(addDays(n.ymd,t));return{d:o2,lbl:'השבוע'}}
+ return null}
+var CATS=[['לרקוד',/לרקוד|ריקוד|לרקד|דאנס|טכנו|טראנס/],['הופעה',/הופעה|הופעות|מופע|להקה|מוזיקה|לייב|live|קונצרט/],['סטנדאפ',/סטנדאפ|סטנד אפ|לצחוק|קומדיה|מצחיק/],['ג׳אז',/גאז|jazz/],['קריוקי',/קריוקי|לזייף/],['שירה',/שירה|ספוקן|משורר/],['סדנה',/סדנה|סדנת|ליצור/],['סיור',/סיור|לשוטט/],['הרצאה',/הרצאה|לחשוב|דיבייט/]];
+function catQ(q){for(var i=0;i<CATS.length;i++)if(CATS[i][1].test(q))return CATS[i];return null}
+function evMatch(e,c){if(!c)return true;var s=norm(e[1]+' '+(e[3]||''));return c[1].test(s)||s.indexOf(norm(c[0]))>-1}
+function isFree(e){return /שושנה/.test(e[0])||e[4]==='כניסה חופשית'||/כניסה חופשית|הכניסה חופשית|כניסה חינם|בחינם/.test(e[1])}
+function evLine(e,d,showD){var a=area(e[0]),bits=[];if(showD)bits.push(fmtD(d));if(e[5])bits.push('מ־'+e[5]);if(a)bits.push(a);if(isFree(e))bits.push('כניסה חופשית');else if(e[4])bits.push(e[4]);
+ return '<li><a href="'+esc(e[2])+'" target="_blank" rel="noopener">'+esc(e[0])+'</a>: '+esc(e[1])+(bits.length?' <span class="s">('+esc(bits.join(' · '))+')</span>':'')+'</li>'}
+function list(items,max,more){var o='<ul>'+items.slice(0,max).join('')+'</ul>';if(items.length>max)o+='<span class="s">ועוד '+(items.length-max)+' '+(more||'')+'</span>';return o}
+function hhOn(h,n){return(h.w||[]).some(function(w){var days=w[0];if(days&&days.indexOf(n.dow)<0)return false;var s=w[1]==null?0:tm(w[1]),e=w[2]==null?1440:tm(w[2]);return n.min>=s&&n.min<e})}
+function hhLater(h,n){return(h.w||[]).some(function(w){var days=w[0];if(days&&days.indexOf(n.dow)<0)return false;return w[1]!=null&&tm(w[1])>n.min})}
+function hhLine(k,h){var a=h.a||area(k);return '<li><b>'+esc(k)+'</b>: '+esc(h.d)+' <span class="s">('+esc(h.t)+(a?' · '+esc(a):'')+')</span></li>'}
+function pLink(name,url){return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(name)+'</a>':'<b>'+esc(name)+'</b>'}
+var FUN=['את זה עוד לא למדתי. אני מדריך ירושלמי, לא נביא 😅','שאלה טובה. כל כך טובה שאין לי עליה תשובה.','עליתי לגג, הסתכלתי לכל הכיוונים, ולא מצאתי.','בזה אני פחות חזק. אני יותר בקטע של לדעת איפה יש 1+1 🍻','חיפשתי בכל הסמטאות של נחלאות ולא מצאתי תשובה.'];
+var fi=Math.floor(Math.random()*FUN.length);
+function fallback(){var f=FUN[fi++%FUN.length];return f+'<br>אני יודע לענות על אירועים, האפי אוורים, ברים, בתי קפה, אוכל ומקומות ללמוד בירושלים. נסו למשל: <b>״מה יש הערב בחינם?״</b><br><span class="s">חסר לנו משהו? <a href="'+WA+'" target="_blank" rel="noopener">ספרו לנו בקהילה בוואטסאפ</a></span>'}
+function answer(raw){var q=norm(raw),n=jnow();if(!q)return fallback();
+ if(/^(היי|הי|שלום|אהלן|הלו|יו|מה נשמע|מה המצב|ערב טוב|בוקר טוב|היי מה נשמע|שלום מה נשמע)$/.test(q))return 'היי! 👋 אני המדריך. שאלו אותי מה קורה הערב, איפה יש האפי אוור עכשיו, או איפה לשבת עם לפטופ.';
+ if(/^(תודה|תנקס|thanks|אחלה|מעולה|יופי|סבבה)/.test(q))return 'בכיף! תהנו, ותגידו שהמדריך שלח אתכם 😉';
+ if(/כשר/.test(q))return 'כשרות אנחנו לא בודקים, ולכן לא מסמנים מקומות ככשרים. הכי בטוח לשאול את המקום ישירות לפני שמגיעים.';
+ if(/לפרסם|פרסום|להוסיף אירוע|יש לי אירוע|לשלוח אירוע|איך מפרסמים/.test(q))return 'מעולה! את האירוע שולחים דרך הטופס בחלק <a href="#publish">״פרסמו אצלנו״</a>, ואחרי שנאשר אותו הוא יופיע באתר.';
+ if(/מי אתם|מה זה המדריך|מי זה המדריך|מי עומד/.test(q))return 'המדריך לירושלמי הוא קהילה ומדריך של תרבות, אוכל ואירועים בירושלים. אפשר להכיר אותנו ב<a href="#founder">חלק על המייסד</a> ולהצטרף <a href="'+WA+'" target="_blank" rel="noopener">לקהילה בוואטסאפ</a>.';
+ if(/וואטסאפ|ווטסאפ|קהילה|קבוצה/.test(q))return 'הנה <a href="'+WA+'" target="_blank" rel="noopener">הקהילה שלנו בוואטסאפ</a>, שם יוצאים העדכונים הכי חמים.';
+ var aq=areaQ(q),cq=catQ(q),dq=dateQ(q,n),free=/חינם|בחינם|חופשי|חופשית|בלי כסף|לא עולה/.test(q);
+ // happy hour
+ if(/האפי|הפי|happy|1\+1|אחד פלוס אחד|מבצע/.test(q)){var on=[],later=[];for(var k in H){var h=H[k];if(!inArea(h.a||area(k),aq))continue;if(hhOn(h,n))on.push(hhLine(k,h));else if(hhLater(h,n))later.push(hhLine(k,h))}
+  var o='';if(on.length)o+='עכשיו פעילים'+(aq?' באזור '+esc(aq):'')+':'+list(on,6,'מקומות');if(later.length)o+=(on.length?'<br>':'')+'מתחילים בהמשך היום:'+list(later,4,'מקומות');
+  if(!o)o='כרגע אין האפי אוור פעיל'+(aq?' באזור '+esc(aq):'')+' 🥲 רוב ההאפי אוורים מתחילים בין 16:00 ל־19:00.';return o+'<br><span class="s">השעות לפי מה שהמקומות מסרו לנו. שווה לבדוק מולם לפני שיוצאים.</span>'}
+ // named place
+ var names=[];V.forEach(function(v){names.push([v[0],'v',v])});F.forEach(function(f){names.push([f[0],'f',f])});L.forEach(function(l){names.push([l[0],'l',l])});for(var hk in H)names.push([hk,'h',H[hk]]);
+ var best=null;names.forEach(function(x){var k=norm(x[0]);if(k.length>2&&q.indexOf(k)>-1&&(!best||k.length>norm(best[0]).length))best=x});
+ if(best&&!dq&&!cq){var nm=best[0],o2='',v=findPlace(nm),hh=H[nm];
+  if(best[1]==='f'){var f=best[2];o2=pLink(f[0],f[4])+': '+esc(f[1])+', '+esc(f[2])+' ('+esc(f[3])+')'+(f[8]?'<br>מחיר: '+esc(f[8]):'')+(f[9]?'<br>שעות לפי גוגל: '+esc(f[9]):'')}
+  else if(best[1]==='l'){var l=best[2];o2='<b>'+esc(l[0])+'</b>, '+esc(l[2])+'<br>'+esc((l[3]||[]).join(' · '))+'<br>'+esc(l[4]||'')}
+  else if(v){o2=pLink(v[0],v[4])+': '+esc(v[1])+', '+esc(v[2])+' ('+esc(v[3])+')'}else o2='<b>'+esc(nm)+'</b>';
+  if(!hh){for(var hk2 in H)if(norm(hk2)===norm(nm))hh=H[hk2]}
+  if(hh)o2+='<br>האפי אוור: '+esc(hh.d)+' <span class="s">('+esc(hh.t)+')</span>';
+  if(CH[nm])o2+='<br>שעות: '+esc(CH[nm]);
+  var up=[];Object.keys(E).sort().forEach(function(d){if(d<n.ymd)return;(E[d]||[]).forEach(function(e){if(norm(e[0]).indexOf(norm(nm))>-1||norm(nm).indexOf(norm(e[0]))>-1)up.push(evLine(e,d,1))})});
+  if(up.length)o2+='<br>אירועים קרובים:'+list(up,4,'אירועים');return o2}
+ // events
+ if(dq||cq||free&&!/לאכול|קפה/.test(q)||/אירוע|מסיב|מה יש|מה קורה|מה עושים|לאן לצאת|איפה יוצאים|הערב|הלילה|היום|לצאת|הופע|סטנדאפ|לרקוד/.test(q)){
+  var days=dq?dq.d:[n.ymd],items=[];days.forEach(function(d){(E[d]||[]).forEach(function(e){if(!evMatch(e,cq))return;if(free&&!isFree(e))return;if(!inArea(area(e[0]),aq))return;items.push(evLine(e,d,days.length>1))})});
+  var when=dq&&dq.ny?'ב־31.12':dq&&dq.lbl?dq.lbl:days[0]===n.ymd?'היום':days[0]===addDays(n.ymd,1)?'מחר':'ב־'+fmtD(days[0]);
+  var what=(cq?cq[0]+' ':'')+(free?'בכניסה חופשית ':'')+(aq?'באזור '+aq+' ':'');
+  if(!items.length)return 'לא מצאתי '+(what?esc(what.trim())+' ':'אירועים ')+esc(when)+' 🤷 אולי ננסה יום אחר או בלי סינון?'+(dq&&dq.ny?'<br><a href="'+NY+'">לכל המסיבות של 31.12</a>':'');
+  return 'הנה מה שמצאתי '+esc(when)+(what?' ('+esc(what.trim())+')':'')+':'+list(items,7,'אירועים. כל השאר בחלק <a href="#tonight">״מה קורה״</a>')+(dq&&dq.ny?'<a href="'+NY+'">לכל המסיבות של 31.12 ←</a>':'')}
+ // study / work
+ if(/ללמוד|לימוד|לעבוד|לפטופ|מחשב|שקט|wifi|וויפי/.test(q)){var it=L.filter(function(l){return inArea(l[2]+' '+(l[1]||''),aq)||!aq}).map(function(l){return '<li><b>'+esc(l[0])+'</b>: '+esc(l[2])+(l[4]?' <span class="s">('+esc(l[4])+')</span>':'')+'</li>'});
+  return it.length?'מקומות טובים ללמוד ולעבוד:'+list(it,6,'מקומות'):fallback()}
+ // cafes
+ if(/קפה|קפוצינו|הפוך|אספרסו|בית קפה/.test(q)){var it2=CF.filter(function(c){return inArea(area(c),aq)}).map(function(c){var v=findPlace(c);return '<li>'+pLink(c,v&&v[4])+(v?' <span class="s">('+esc(v[2]+' · '+v[3])+')</span>':'')+(CH[c]?'<br><span class="s">'+esc(CH[c])+'</span>':'')+'</li>'});
+  return it2.length?'בתי קפה שאנחנו אוהבים'+(aq?' באזור '+esc(aq):'')+':'+list(it2,6,'בתי קפה'):'לא מצאתי בית קפה באזור הזה ברשימה שלנו. אולי אזור קרוב?'}
+ // food
+ if(/לאכול|אוכל|מסעד|רעב|ארוחה|חומוס|סושי|פיצה|המבורגר|טבעוני|צמחוני|גרוזיני|אסיאתי|תימני|מקסיקני|איטלקי|הודי|שווארמה|פלאפל/.test(q)){var t=null;['חומוס','סושי','פיצה','גרוזיני','אסיאתי','תימני','מקסיקני','איטלקי','הודי','צמחוני','טבעוני','לבנוני','ים תיכוני','מזרח תיכוני','ישראלי','גורמה'].forEach(function(x){if(q.indexOf(norm(x))>-1)t=x});
+  var cheap=/זול|תקציב|לא יקר/.test(q),it3=F.filter(function(f){return inArea(f[3],aq)&&(!t||norm(f[1]+' '+f[0]).indexOf(norm(t))>-1)&&(!cheap||/^(0|50)/.test(f[8]||''))}).map(function(f){return '<li>'+pLink(f[0],f[4])+': '+esc(f[1])+' <span class="s">('+esc(f[3]+(f[8]?' · '+f[8]:''))+')</span></li>'});
+  return it3.length?'איפה אוכלים'+(aq?' באזור '+esc(aq):'')+(t?' ('+esc(t)+')':'')+':'+list(it3,6,'מקומות'):'לא מצאתי מקום כזה ברשימה שלנו 🍽️ נסו בלי סינון, או אזור אחר.'}
+ // bars
+ if(/בר|ברים|פאב|לשתות|בירה|יין|קוקטייל|וויסקי|שתייה/.test(q)){var it4=V.filter(function(v){return /בר|פאב/.test(v[1])&&inArea(v[3],aq)}).map(function(v){var h=H[v[0]];return '<li>'+pLink(v[0],v[4])+' <span class="s">('+esc(v[2]+' · '+v[3])+')</span>'+(h?'<br><span class="s">האפי אוור: '+esc(h.d+' · '+h.t)+'</span>':'')+'</li>'});
+  return it4.length?'ברים'+(aq?' באזור '+esc(aq):'')+':'+list(it4,6,'ברים. אפשר לשאול גם ״האפי אוור עכשיו״'):'לא מצאתי בר באזור הזה ברשימה שלנו 🍺'}
+ return fallback()}
+function add(html,who){var d=document.createElement('div');d.className='m '+who;if(who==='u')d.textContent=html;else d.innerHTML=html.replace(/(\d{1,2}:\d{2})\s*[–-]\s*(\d{1,2}:\d{2})/g,'<bdi dir="ltr">$1–$2</bdi>');msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight}
+function ask(t){t=String(t||'').trim().slice(0,200);if(!t)return;add(t,'u');var a;try{a=answer(t)}catch(_){a=fallback()}setTimeout(function(){add(a,'b')},250);try{if(window.umami)umami.track('שאל את המדריך - שאלה')}catch(_){}}
+var SUG=['מה קורה הערב?','האפי אוור עכשיו','מסיבות 31.12','מה יש בחינם הערב?','בית קפה לעבוד ממנו','איפה אוכלים במחנה יהודה?','סטנדאפ השבוע'];
+SUG.forEach(function(s){var b=document.createElement('button');b.type='button';b.textContent=s;b.addEventListener('click',function(){ask(s)});chips.appendChild(b)});
+var started=false;
+function open(){pan.hidden=false;btn.hidden=true;if(!started){started=true;add('היי! אני המדריך 👋 שאלו אותי על אירועים, האפי אוורים, ברים, בתי קפה ואוכל בירושלים.','b')}inp.focus()}
+function close(){pan.hidden=true;btn.hidden=false;btn.focus()}
+btn.addEventListener('click',open);$('askc').addEventListener('click',close);
+pan.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+form.addEventListener('submit',function(e){e.preventDefault();var t=inp.value;inp.value='';ask(t)});
+}catch(_){}})();
+</script>
+<div id="a2hs" class="a2hs" role="dialog" aria-modal="true" aria-labelledby="a2t" aria-describedby="a2d" hidden>
+ <div class="a2c">
+  <span class="a2r" aria-hidden="true"></span><img class="a2l" src="/logo.png" alt="" width="150" height="151">
+  <div class="a2b">
+   <h2 id="a2t">המדריך לירושלמי במסך הבית</h2>
+   <p id="a2d">כל המסיבות, ההאפי אוורים והאירועים בעיר, בלחיצה אחת מהטלפון.</p>
+   <ol id="a2s"></ol>
+   <button type="button" id="a2i" class="a2p" hidden data-umami-event="מסך הבית - התקנה">הוספה למסך הבית</button>
+   <button type="button" id="a2x" class="a2n" data-umami-event="מסך הבית - לא עכשיו">לא עכשיו</button>
+  </div>
+ </div>
+</div>
+<style>
+.a2hs{position:fixed;inset:0;z-index:999;display:flex;align-items:flex-end;justify-content:center;padding:16px 16px calc(16px + env(safe-area-inset-bottom));background:rgba(5,10,22,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.a2hs[hidden]{display:none}
+.a2c{position:relative;width:min(380px,100%);padding-top:122px;animation:a2in .45s cubic-bezier(.2,.8,.2,1)}
+.a2l{position:absolute;z-index:2;top:0;left:50%;transform:translateX(-50%);width:150
