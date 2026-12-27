@@ -1,0 +1,58 @@
+e. Zoom in','un lugar. Ampliar','un lieu. Agrandir','مكان واحد. تكبير'],
+ evn:['{0} events','{0} eventos','{0} événements','{0} فعاليات'],none:['No {1} events on {0}.','No hay eventos de «{1}» el {0}.','Aucun événement « {1} » le {0}.','لا توجد فعاليات من نوع „{1}“ يوم {0}.'],
+ noyet:['No events yet for {0}.','Aún no hay eventos para el {0}.','Pas encore d\'événements pour le {0}.','لا توجد فعاليات بعد ليوم {0}.'],next:['Next event: {0}','Próximo evento: {0}','Prochain événement : {0}','الفعالية القادمة: {0}'],
+ ev:['Events','Eventos','Événements','فعاليات']};
+function w(k,a){var t=W[k][li()];return t.replace(/\{(\d)\}/g,function(_,i){return a[+i]})}
+function day(d){return fr(d)||d}
+function tpl(s){var m;
+ if(m=s.match(/^(.+), (\d+) מקומות\. הגדלה$/))return (seg(m[1])||m[1])+', '+w('places',[m[2]]);
+ if(m=s.match(/^(.+), מקום אחד\. הגדלה$/))return (seg(m[1])||m[1])+', '+w('place1',[]);
+ if(m=s.match(/^(.+?)((?:, (?:האפי אוור עכשיו|אירוע היום))+)$/))return m[1]+m[2].replace(/האפי אוור עכשיו|אירוע היום/g,function(x){return ex(x)||x});
+ if(m=s.match(new RegExp('^(\\d+) ב('+MONS+')(?:, (\\d+) אירועים)?$')))return m[1]+' '+fr(m[2])+(m[3]?', '+w('evn',[m[3]]):'');
+ if(m=s.match(new RegExp('^('+MONS+') (\\d{4})$')))return fr(m[1])+' '+m[2];
+ if(m=s.match(new RegExp('^(?:יום )?('+DAYS+')(?: (\\d+\\.\\d+))?$')))return day(m[1])+(m[2]?' '+m[2]:'');
+ if(m=s.match(/^מחר (\d+\.\d+)$/))return ex('מחר')+' '+m[1];
+ if(m=s.match(new RegExp('^אין ב־('+DAYS+') (\\d+\\.\\d+) אירועים מסוג „(.+)”\\.$')))return w('none',[day(m[1])+' '+m[2],ex(m[3])||m[3]]);
+ if(m=s.match(new RegExp('^עוד אין אירועים ל־('+DAYS+') (\\d+\\.\\d+)\\.$')))return w('noyet',[day(m[1])+' '+m[2]]);
+ if(m=s.match(new RegExp('^האירוע הבא: ('+DAYS+') (\\d+\\.\\d+)$')))return w('next',[day(m[1])+' '+m[2]]);
+ if(m=s.match(/^צילום: (.+)$/))return ex('צילום:')+' '+m[1];
+ if(m=s.match(/^(.+) – כל הכרטיסים נמכרו$/))return m[1]+' – '+ex('כל הכרטיסים נמכרו');
+ return null}
+/* מקטע בודד (בין נקודות הפרדה) */
+function seg(p){if(!HE.test(p))return null;var r=ex(p);if(r!=null)return r;r=tpl(p);if(r!=null)return r;
+ /* שעות וימים: "א׳–ה׳ 17:00–20:00", "מוצ״ש עד 21:00" */
+ if(/^[\s\d:–\-,()א-ת׳״]+$/.test(p)&&/\d/.test(p)){var c=false,o=p.replace(/(מוצ״ש|כל יום|כל ערב|ושבת|ראשון|שני|שלישי|רביעי|חמישי|שישי|שבת|[אבגדהוש]׳|עד)/g,function(x){var y=x==='עד'?(ex('עד {0}')||'').replace(' {0}','').replace('{0}',''):fr(x);if(y){c=true;return y}return x});if(c)return o}
+ return null}
+function tr(s){if(!s||!HE.test(s))return null;var lead=s.match(/^\s*/)[0],trail=s.match(/\s*$/)[0],b=s.trim();if(!b)return null;
+ var r=ex(b);if(r==null)r=tpl(b);
+ if(r==null&&b.indexOf('·')>-1){var parts=b.split(/(\s*·\s*)/),ch=false;for(var i=0;i<parts.length;i+=2){var x=seg(parts[i].trim());if(x!=null){parts[i]=x;ch=true}}if(ch)r=parts.join('')}
+ if(r==null)r=seg(b);
+ return r==null?null:lead+r+trail}
+var ATTR=['aria-label','placeholder','title','alt'];
+function skip(el){return !el||/^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA)$/.test(el.tagName)||el.closest('[data-i18n-skip]')}
+function doText(n){var v=n.nodeValue;if(!(n.__trv!==undefined&&v===n.__trv)){n.__he=v;n.__trv=undefined}
+ var want=n.__he;if(lang!=='he'){var r=tr(n.__he);if(r!=null)want=r}
+ if(v!==want){n.__trv=lang==='he'?undefined:want;n.nodeValue=want}}
+function doEl(el){if(!el.getAttribute)return;el.__heA=el.__heA||{};el.__trA=el.__trA||{};ATTR.forEach(function(a){var v=el.getAttribute(a);if(v==null)return;
+ if(!(el.__trA[a]!==undefined&&v===el.__trA[a])){el.__heA[a]=v;el.__trA[a]=undefined}
+ var want=el.__heA[a];if(lang!=='he'){var r=tr(want);if(r!=null)want=r}
+ if(v!==want){el.__trA[a]=lang==='he'?undefined:want;el.setAttribute(a,want)}})}
+function walk(root){if(root.nodeType===3){if(!skip(root.parentElement))doText(root);return}
+ if(root.nodeType!==1||skip(root))return;doEl(root);
+ var tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT,{acceptNode:function(n){if(n.nodeType===1)return skip(n)?2:1;return 1}});
+ var n;while(n=tw.nextNode()){if(n.nodeType===3)doText(n);else doEl(n)}}
+var busy=false,pend=[];
+var mo=new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='characterData')pend.push(m.target);else if(m.type==='attributes')pend.push(m.target);else m.addedNodes.forEach(function(x){pend.push(x)})});
+ if(!busy){busy=true;requestAnimationFrame(function(){var p=pend;pend=[];p.forEach(walk);busy=false})}});
+function applyDir(){var h=document.documentElement;h.lang=lang;h.dir=(lang==='he'||lang==='ar')?'rtl':'ltr';document.body.classList.toggle('ltr',h.dir==='ltr');
+ var s=document.getElementById('lang');if(s)s.value=lang}
+function set(l){lang=l;try{localStorage.setItem('lang',l)}catch(_){}applyDir();walk(document.body);
+ try{var u=new URL(location.href);if(l==='he')u.searchParams.delete('lang');else u.searchParams.set('lang',l);history.replaceState(null,'',u)}catch(_){}
+ if(window.umami&&umami.track)try{umami.track('שפה',{lang:l})}catch(_){}}
+window.__i18n={set:set,get:function(){return lang},tr:tr};
+function init(){var s=document.getElementById('lang');if(s){s.value=lang;s.addEventListener('change',function(){set(s.value)})}
+ applyDir();if(lang!=='he')walk(document.body);mo.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:ATTR})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+}catch(e){}})();
+</script><script>(function(){var C=window.CONTACT;if(!C)return;document.querySelectorAll('[data-ct]').forEach(function(a){var k=a.dataset.ct,q=a.dataset.q||'';if(k==='mail'){a.href='mailto:'+C.mail+q;if(a.dataset.t)a.textContent=C.mail}else if(k==='wa'){a.href='https://wa.me/'+C.wa+q}else if(k==='tel'){a.href='tel:+'+C.wa;a.textContent=C.tel||C.wa}})})();</script></body>
+</html>
